@@ -12,6 +12,7 @@ com Trifãa. Na Primeira Apologia, temos a mais antiga descrição da celebraç�
 Selou seu ensinamento com o martírio, que sofreu em Roma sob Marco Aurélio (163-165). Sua
 memória é celebrada neste dia também pelos bizantinos.
 ### Antífona da entrada
+Cf. Sl 118,85-46
 
 Os malvados me contaram coisas vãs
 ignorando vossa lei;
@@ -77,6 +78,7 @@ Cristo (Kampala, 3 de junho de 1886). Outros sofreram o martírio em datas difer
 os 21 companheiros são os primeiros mártires da África negra.
 
 ### Antífona da entrada
+Cf. Sb 3,6-7.9
 
 Como ouro na fornalha o Senhor provou os eleitos
 e aceitou"os como ofertas de holocausto;
@@ -219,6 +221,7 @@ Apresentou Paulo à Igreja, foi companheiro dele na primeira viagem missionária
 Concílio de Jerusalém (cf. At 9,27; 11,27-30; 13,1-15.50). Sua memória celebra-se neste dia
 também nos ritos bizantino e sírio. Seu nome faz parte do Cânon Romano.
 ### Antífona da entrada
+Cf. At 11,24
 
 Feliz este santo,
 que mereceu ser contado entre os Apóstolos:
@@ -247,6 +250,7 @@ a levar a luz do Evangelho às nações.
 Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 ### Antífona da comunhão
+Cf.Jo 1 5, 1 5
 
 Já não vos chamo servos,
 
@@ -320,6 +324,7 @@ pelo espírito de sacrifício e a candura dos costumes, marcou seu breve testemu
 caridade heroica a serviço dos empesteados.
 
 ### Antífona da entrada
+Cf. 5123,4.3
 
 Quem tem mãos limpas e coração puro
 subirá à montanha do Senhor
@@ -351,6 +356,7 @@ Por Cristo, nosso Senhor.
 [p. 732]
 
 ### Antífona da comunhão
+Cf. Sl 77,24-25
 
 O Senhor deu ao seu povo o alimento do céu,
 e o ser humano se nutriu com o pão dos Anjos.
@@ -417,6 +423,7 @@ após a Anunciação e seis antes do Natal, corresponde às indicações de Luca
 ## MISSA DA VIGÍLIA
 Esta Missa celebra-se na tarde do dia 23 de junho, antes ou depois das I Vésperas da Solenidade.
 ### Antífona da entrada
+Lc 1,15.14
 
 Ele vai ser grande diante do Senhor;
 desde o ventre materno, ficará repleto do Espírito Santo,
@@ -449,6 +456,7 @@ Por Cristo, nosso Senhor.
 Prefácio próprio, como na Missa seguinte, p. 735.
 
 ### Antífona da comunhão
+Cf. Lc 1,68
 
 Bendito seja o Senhor, Deus de Israel,
 porque a seu povo visitou e libertou!
@@ -465,6 +473,7 @@ Pode-se usar a fórmula da Bênção Solene, p. 587.
 ## MISSA DO DIA
 
 ### Antífona da entrada
+Jo 1,6-7; Lc 1,17
 
 Surgiu um homem enviado por Deus;
 S€U nome era João.
@@ -530,6 +539,7 @@ Santo, Santo, Santo...
 [p. 736]
 
 ### Antífona da comunhão
+Cf. Lc1,78
 
 Pela bondade e compaixão de nosso Deus,
 que sobre nós fará brilhar o Sol nascente.
@@ -576,6 +586,7 @@ junho, é comemorado pelo Martirológio Jeronimiano (séc. VI).
 [p. 737]
 
 ### Antífona da entrada
+Cf. MI 2,6
 
 A lei da verdade estava em sua boca,
 e maldade não se achava em seus lábios.
@@ -600,6 +611,7 @@ para guardarmos íntegra a fé da Igreja
 e inabalável a sua unidade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. ]o 15,4-5
 
 Permanecei em mim
 e eu permanecerei em vós, diz o Senhor.
@@ -666,6 +678,7 @@ quanto temer pela pobreza dos nossos méritos.
 Por Cristo, nosso Senhor.
 Prefácio próprio, como na Missa seguinte, p. 741.
 ### Antífona da comunhão
+Jo 21,15.17
 
 Simão, filho de João, tu me amas mais do que estes?
 Senhor, tu sabes tudo; tu sabes que eu te amo.
@@ -714,7 +727,7 @@ Por Cristo, nosso Senhor.
 
 Prefácio:
 ## A DUPLA MISSÃO DE PEDRO E PAULO NA IGREJA
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 
 ℟. Ele está no meio de nós.
 
@@ -751,6 +764,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. Mt 16,16.18
 
 Simão Pedro disse a Jesus:
 Tu és o Cristo, o Filho do Deus vivo.

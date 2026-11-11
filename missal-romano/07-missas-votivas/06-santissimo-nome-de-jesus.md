@@ -3,6 +3,7 @@
 [p. 1138]
 
 ### Antífona da comunhão
+Jo 6,51-52
 
 Eu sou o pão vivo descido do céu, diz o Senhor.
 Quem comer deste pão viverá eternamente.
@@ -22,6 +23,7 @@ Corpo e Sangue de Cristo, p. 420.
 Esta Missa celebra-se com vestes sagradas de cor branca.
 
 ### Antífona da entrada
+Fl 2,10-11
 
 Ao nome de Jesus, todo joelho se dobre no céu,
 na terra e abaixo da terra, e toda língua proclame:
@@ -46,6 +48,7 @@ na certeza de receber tudo o que pedirmos,
 como prometeu em sua imensa bondade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+At4,12
 
 Não existe debaixo do céu outro nome
 dado à humanidade, pelo qual possamos ser salvos.

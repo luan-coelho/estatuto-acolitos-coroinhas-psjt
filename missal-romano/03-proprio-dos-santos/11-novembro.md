@@ -57,11 +57,11 @@ Por Cristo, nosso Senhor.
 
 Prefácio:
 ## A GLÓRIA DE JERUSALÉM, NOSSA MÃE
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-V. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
-V. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -83,6 +83,7 @@ nós vos glorificamos,
 cantando (dizendo) o vosso louvor a uma só voz.
 Santo, Santo, Santo...
 ### Antífona da comunhão
+Mt5,8-10
 
 Bem-aventurados os puros no coração,
 porque verão a Deus.
@@ -224,6 +225,7 @@ Pode-SE: usar a fórmula da Bênção Solene, p. 588.
 [p. 848]
 
 ### Antífona da entrada
+Cf. Rm 8,11
 
 Deus, que ressuscitou Jesus dentre os mortos,
 dará vida também aos nossos corpos mortais,
@@ -253,6 +255,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 
 ### Antífona da comunhão
+Fl 3,20-21
 
 Aguardamos como salvador o Senhor Jesus Cristo.
 Ele transformará o nosso corpo, humilhado,
@@ -335,8 +338,10 @@ originariamente só em Roma, comemora-se em todas as comunidades de rito romano.
 Na própria basílica usa-se a Missa do Comum da Dedicação de uma igreja (p. 887-889).
 
 ### Antífona da entrada
+Cf. Ap 21,2
 
 Ou:
+Cf. Ap 21,3
 
 Diz-se o Glória.
 
@@ -416,6 +421,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. 1Pd 2,5
 
 Como pedras vivas,
 formai um edifício espiritual,
@@ -475,6 +481,7 @@ e os pastores, por vós guiados,
 sejam agradáveis aos vossos olhos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt 16,16.18
 
 Simão Pedro disse a Jesus:
 Tu és o Cristo, o Filho do Deus vivo.
@@ -502,6 +509,7 @@ sob o aspecto pastoral, litúrgico e monástico. É o primeiro santo não márti
 com culto litúrgico. Seu sepultamento em 11 de novembro é recordado pelo Martirológio
 Jeronimiano (séc. VI).
 ### Antífona da entrada
+Cf. 1Sm 2,35
 
 Farei surgir para mim um sacerdote fiel
 que agirá segundo o meu coração e a minha vontade,
@@ -529,6 +537,7 @@ em meio às alegrias e provações,
 orientai sempre para vós a nossa vida.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt25,40
 
 Em verdade, eu vos digo:
 tudo o que fizestes a um destes meus irmãos
@@ -572,6 +581,7 @@ e confirmai-nos na fé que São Josafá proclamou
 ao derramar o próprio sangue.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 10,39
 
 Quem perde a sua vida por causa de mim
 vai encontrá-la, diz o Senhor.
@@ -664,6 +674,7 @@ sepulcro dos dois apóstolos. Meta de incessante romaria através dos séculos, 
 unidade e da apostolicidade da Igreja de Roma.
 
 ### Antífona da entrada
+Cf. Sl 44,17-18
 
 Vós os fareis príncipes sobre toda a terra;
 celebrarão vosso nome de geração em geração,
@@ -692,6 +703,7 @@ permaneça intacta em nossos corações.
 Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 ### Antífona da comunhão
+Cf. Jo 6,69-70
 
 Senhor, tu tens palavras de vida eterna;
 cremos que tu és o Cristo, o Filho de Deus.
@@ -743,6 +755,7 @@ a fim de que, pelo sacrifício que vosso Filho ofereceu por todos,
 nos concedais a bênção e a santidade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Lc 22,28-30
 
 Vós ficastes comigo em minhas provações.
 Por isso vos confio o reino.
@@ -897,6 +910,7 @@ e possamos oferecer-nos
 como sacrifício agradável aos vossos olhos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt5,10
 
 Bem-aventurados os que são perseguidos por causa da justiça,
 porque deles é o reino dos céus.
@@ -945,6 +959,7 @@ a tradição, é particularmente venerado na Igreja grega. Sua memória em 30 de
 lembrada por todos os calendários, os orientais e os ocidentais.
 
 ### Antífona da entrada
+Cf. Mt 4,18-19
 
 Às margens do mar da Galileia,
 o Senhor viu dois irmãos: Pedro e André,
@@ -973,6 +988,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 
 ### Antífona da comunhão
+Cf. Jo 1,41-42
 
 Disse André a Simão Pedro, seu irmão:
 Encontramos o Messias, isto é o Cristo.

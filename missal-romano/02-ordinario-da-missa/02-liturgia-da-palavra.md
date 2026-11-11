@@ -72,9 +72,7 @@ O povo aclama:
 
 Glória a vós, Senhor.
 
-V.
-
-O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 
 Proclamação do Evangelho de Jesus Cristo
 

@@ -43,6 +43,7 @@ de oliveira ou outras árvores bentos no ano anterior.
 
 ## RITOS INICIAIS E LITURGIA DA PALAVRA
 ### Antífona da entrada
+Cf. Sb 11,23.24.26
 
 Ó Deus, vós tendes compaixão de todos
 e não rejeitais nada que criastes;
@@ -108,8 +109,11 @@ Cf. Me 1,15
 Ou:
 Lembra-te que és pó, e ao pó hás de voltar.
 
+Cf. Gn 3,19
+
 Enquanto isto, canta-se:
 Antífona 1
+Cf. Jl 2,13
 
 Mudemos nossas vestes por cinzas e cilícios,
 jejuemos e choremos diante do Senhor:
@@ -117,6 +121,7 @@ porque o nosso Deus é rico em misericórdia
 e perdoa os nossos pecados.
 
 Antífona 2
+Cf. Jl 2,17; Est 4,17
 
 Entre o pórtico e o altar
 chorem os sacerdotes,
@@ -125,6 +130,7 @@ poupai, Senhor, poupai o vosso povo
 e não fecheis os lábios dos que vos louvam.
 
 Antífona 3
+Cf. Sl 50,3-4
 
 Apagai, Senhor, a minha iniquidade.
 Na imensidão do vosso amor, purificai-me.
@@ -168,6 +174,7 @@ Que vive, e reina pelos séculos dos séculos.
 Prefácio da Quaresma III ou IV, p. 461-462.
 
 ### Antífona da comunhão
+Cf. Sl 1,2-3
 
 Quem medita dia e noite na lei do Senhor
 dará seu fruto no devido tempo.
@@ -207,6 +214,7 @@ com a oração dos fiéis, a bênção e a despedida dos fiéis.
 ## QUINTA-FEIRA DEPOIS DAS CINZAS
 
 ### Antífona da entrada
+Cf. Sl 54,17-20.23
 
 Quando clamei pelo Senhor, ele escutou minha voz
 diante daqueles que me atacam.
@@ -229,6 +237,7 @@ glorifiquem o vosso nome.
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 Antífona ga comunhão
+Cf. Sl 50,1�
 
 Criai em mim um coração que seja puro,
 dai-me de novo um espírito decidido.
@@ -255,6 +264,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA DEPOIS DAS CINZAS
 
 ### Antífona da entrada
+Cf. Sl 29,11
 
 Escutai-me, Senhor Deus, tende piedade!
 Sede, Senhor, meu abrigo protetor!
@@ -280,6 +290,7 @@ as obras de penitência.
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 Antífona da comunhão Mostrai-me, Senhor, vossos caminhos,
+Cf. Sl 24,4
 e fazei-me conhecer a vossa estrada.
 
 ### Depois da comunhão
@@ -304,6 +315,7 @@ Por Cristo, nosso Senhor.
 ## SÁBADO DEPOIS DAS CINZAS
 
 ### Antífona da entrada
+Cf. Sl 68,17
 
 Atendei-nos, Senhor, porque grande é a vossa misericórdia;
 olhai para nós, Senhor, por vossa imensa bondade.
@@ -327,6 +339,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Mt 9,13
 
 Quero misericórdia e não sacrifício, diz o Senhor.
 De fato, eu não vim para chamar os justos,
@@ -356,6 +369,7 @@ Neste domingo, celebra-se o rito da "eleição" ou "inscrição do nome" dos cat
 na Vigília Pascal serão admitidos aos sacramentos da Iniciação cristã. Rezam-se as orações e
 intercessões próprias, como à p. 961-962.
 ### Antífona da entrada
+Cf. Sl 90,15-16
 
 Ele me invocará e eu o ouvirei;
 hei de livrá-lo e glorificá-lo,
@@ -415,6 +429,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 Antífona qa comunhão
+Mt4,4
 Ou:
 
 Não só de pão vive o homem,
@@ -442,6 +457,7 @@ Por Cristo, nosso Senhor.
 ## SEGUNDA-FEIRA (PRIMEIRO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 122,2-3
 
 Como os olhos dos escravos
 estão fitos nas mãos do seu senhor,
@@ -465,6 +481,7 @@ e nos obtenha o vosso perdão.
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 ### Antífona da comunhão
+Mt25,40-34
 
 Em verdade eu vos digo,
 que todas as vezes que fizestes isso
@@ -495,6 +512,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (PRIMEIRO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 89,1-2
 
 Senhor, vós vos tornastes um refúgio para nós
 de geração em geração;
@@ -519,6 +537,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 4,2
 
 Quando vos invoguei, vós me ouvistes,
 ó Deus, minha justiça,
@@ -548,6 +567,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (PRIMEIRO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 24,6.2.22
 
 Lembrai-vos, Senhor, de vossas misericórdias
 e de vosso amor, pois são eternos.
@@ -574,6 +594,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 5,12
 
 Hão de alegrar-se os que em vós esperam, Senhor,
 exultarão eternamente e neles habitareis.
@@ -600,6 +621,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (PRIMEIRO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 5,2-3
 
 Prestai ouvidos, Senhor, às minhas palavras,
 escutai o meu clamor.
@@ -623,6 +645,7 @@ convertei a vós os nossos corações.
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 ### Antífona da comunhão
+Mt7,8
 
 Todo aquele que pede, recebe;
 quem procura, encontra;
@@ -650,6 +673,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (PRIMEIRO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 24,17-18
 
 Livrai-me, Senhor, das minhas aflições,
 vede minha pequenez e minha fadiga
@@ -673,6 +697,7 @@ dai-nos de novo a salvação.
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 Antífona da comunhão Por minha vida, diz o Senhor:
+Cf. Ez33,11
 não quero a morte do pecador,
 mas que se converta e viva.
 ### Depois da comunhão
@@ -693,6 +718,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (PRIMEIRO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 18,8
 
 A lei do Senhor é perfeita,
 converte os corações.
@@ -715,6 +741,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Mt5,48
 
 Sede perfeitos, diz o Senhor,
 como o vosso Pai celeste é perfeito.
@@ -739,7 +766,9 @@ Por Cristo, nosso Senhor.
 
 ## SEGUNDO DOMINGO DA QUARESMA
 ### Antífona da entrada
+Cf. Sl 26,8-9
 Ou:
+Cf. Sl 24,6.2.22
 
 Não se diz o Glória.
 
@@ -801,6 +830,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Mt 17,5
 
 Este é o meu Filho amado,
 no qual eu pus todo meu agrado. Escutai-o!
@@ -826,6 +856,7 @@ Por Cristo, nosso Senhor.
 ## SEGUNDA-FEIRA (SEGUNDO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 25,11-12
 
 Salvai-me, Senhor, e tende compaixão de mim!
 Meu pé está firme no caminho reto,
@@ -847,6 +878,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Lc 6,36
 
 Sede misericordiosos, diz o Senhor,
 como o vosso Pai é misericordioso.
@@ -873,6 +905,7 @@ Por Cristo, nosso Senhor.
 ## TERÇA-FEIRA (SEGUNDO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 12,4-5
 
 Iluminai meus olhos, Senhor,
 para que eu não adormeça no sono da morte.
@@ -897,6 +930,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 9,2-3.
 
 Senhor, de coração vos darei graças,
 as vossas maravilhas cantarei!
@@ -924,6 +958,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (SEGUNDO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 37,22-23
 
 Não me abandoneis, Senhor, meu Deus,
 nem fiqueis longe de mim!
@@ -948,6 +983,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Mt 20,28
 
 O Filho do homem não veio para ser servido,
 mas para servir e dar a sua vida
@@ -974,6 +1010,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (SEGUNDO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 138,23-24
 
 Provai-me, ó Deus, e conhecei meus pensamentos:
 vede se ando pela vereda do mal
@@ -996,6 +1033,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 118,1.
 
 Felizes aqueles cuja vida é pura,
 que andam na lei do Senhor!
@@ -1020,6 +1058,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (SEGUNDO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 30,2.5
 
 Senhor, eu ponho em vós minha esperança;
 que eu não figue envergonhado eternamente!
@@ -1044,6 +1083,7 @@ e os leve, por uma vida santa,
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 ### Antífona da comunhão
+1)0 4,10
 
 Deus nos amou e enviou o seu Filho
 como vítima de reparação pelos nossos pecados.
@@ -1069,6 +1109,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (SEGUNDO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 144,8-9
 
 Misericórdia e piedade é o Senhor,
 ele é amor, é paciência, é compaixão.
@@ -1093,6 +1134,7 @@ e nos conduzam aos dons da salvação.
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 Antífona da comunhão Filho, era preciso festejar e alegrar-nos,
+Lc 15,32 1
 porque este teu irmão estava morto e tornou a viver,
 estava perdido e foi encontrado.
 ### Depois da comunhão
@@ -1118,8 +1160,10 @@ Neste domingo, celebra-se o primeiro escrutínio em preparação ao Batismo dos 
 que na Vigília Pascal serão admitidos aos sacramentos da Iniciação cristã. Rezam-se as orações
 próprias, como à p. 962-964.
 ### Antífona da entrada
+Cf. Sl 24,15-16
 
 Ou:
+Cf. Ez 36,23-26
 
 Tenho os olhos sempre fitas no Senhor,
 pois ele tira os meus pés das armadilhas.
@@ -1192,12 +1236,14 @@ Hosana nas alturas!
 Quando for proclamado
 o Evangelho da
 Samaritana:
+Cf. ]o 4,14
 
 Daquele que beber da água que eu darei,
 diz o Senhor, brotará uma fonte que jorra para a vida eterna.
 
 Quando for proclamado
 outro Evangelho:
+Cf. Sl 83,4-5
 
 O pássaro encontra abrigo
 e a andorinha um ninho para pôr os seus filhotes:
@@ -1229,6 +1275,7 @@ Por Cristo, nosso Senhor.
 ## SEGUNDA-FEIRA (TERCEIRO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 83,3
 
 Minha alma desfalece de saudades e anseia pelos átrios do
 Senhor!
@@ -1252,6 +1299,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 116,1-2
 
 Cantai louvores ao Senhor, todas as gentes,
 pois comprovado é seu amor para conosco.
@@ -1277,6 +1325,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (TERCEIRO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 16,6.8
 
 Eu vos chamo, ó meu Deus, porque me ouvis,
 inclinai o vosso ouvido e escutai-me!
@@ -1298,6 +1347,7 @@ e faça de nós um louvor da vossa glória.
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 ### Antífona da comunhão
+Cf. Sl 14,1-2
 
 Senhor, quem morará em vossa casa,
 e em vosso monte santo habitará?
@@ -1326,6 +1376,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (TERCEIRO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 118,133
 
 Guiai os meus passos, Senhor, segundo a vossa palavra,
 e que nenhuma injustiça domine sobre mim!
@@ -1348,6 +1399,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 15,11.
 
 Vós me ensinais vosso caminho para a vida,
 junto a vós, Senhor, felicidade sem limites.
@@ -1398,6 +1450,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 118,4-5
 
 Os vossos mandamentos vós nos destes,
 para serem fielmente observados.
@@ -1427,6 +1480,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (TERCEIRO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 85,8.10
 
 Não existe entre os deuses nenhum
 que convosco se possa igualar;
@@ -1479,6 +1533,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (TERCEIRO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 102,2-3
 
 Bendize, ó minha alma, ao Senhor,
 não te esgueças de nenhum de seus favores!
@@ -1503,6 +1558,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Lc 18,13
 
 O cobrador de impostos, porém, ficou à distância
 e nem se atrevia a levantar os olhos para o céu;
@@ -1535,6 +1591,7 @@ Neste domingo celebra-se o segundo escrutínio em preparação ao Batismo dos ca
 que na Vigília Pascal serão admitidos aos sacramentos de Iniciação cristã. Rezam-se as orações
 e intercessões próprias, como à p. 964-965.
 ### Antífona da entrada
+Cf. Is 66,10-n
 
 Alegra-te, Jerusalém!
 Reuni-vos, vós todos que a amais!
@@ -1620,6 +1677,7 @@ estava perdido e foi encontrado.
 
 Quando for proclamado
 outro Evangelho:
+Cf. Sl 121,3-4
 
 Jerusalém, cidade bem edificada,
 num conjunto harmonioso;
@@ -1649,6 +1707,7 @@ Por Cristo, nosso Senhor.
 ## SEGUNDA-FEIRA (QUARTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 30,7-8
 
 Confio em vós, Senhor.
 Exultarei e me alegrarei em vossa misericórdia,
@@ -1671,6 +1730,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 Antífona da comunhão Assim diz o Senhor:
+Ez36,27
 Porei o meu espírito dentro de vós
 e farei com que sigais a minha lei
 e cuideis de observar os meus mandamentos.
@@ -1693,6 +1753,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (QUARTO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Is 55,1
 
 Todos os que estais com sede vinde buscar água, diz o Senhor;
 quem não tem dinheiro venha também
@@ -1716,6 +1777,7 @@ e sejam remédio de imortalidade.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. Sl 22,1-2
 
 O Senhor é o pastor que me conduz;
 não me falta coisa alguma.
@@ -1745,6 +1807,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (QUARTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 68,14
 
 Para vós elevo minha oração,
 neste tempo favorável, Senhor Deus!
@@ -1768,6 +1831,8 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+
+Jo 3, 17
 
 Deus não enviou o seu Filho ao mundo
 para condenar o mundo,
@@ -1793,6 +1858,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (QUARTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 104,3-4
 
 Exulte o coração que busca a Deus!
 Procurai o Senhor Deus e seu poder,
@@ -1817,6 +1883,8 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+
+Jr 31,33
 
 Imprimirei minha lei em suas entranhas
 e hei de inscrevê-la em seu coração;
@@ -1845,6 +1913,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (QUARTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 53,3-4
 
 Por vosso nome, salvai-me, Senhor;
 e dai-me a vossa justiça!
@@ -1869,6 +1938,7 @@ e nos faça chegar, de coração purificado,
 Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 ### Antífona da comunhão
+Ef 1,7
 
 Em Cristo, pelo seu sangue, nós somos libertados.
 Nele, as nossas faltas são perdoadas,
@@ -1894,6 +1964,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (QUARTO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 17,5-7
 
 Ondas da morte me envolveram totalmente,
 e as torrentes da maldade me aterraram;
@@ -1916,6 +1987,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Quaresma, p. 459-463.
 
 ### Antífona da comunhão
+Cf. 1Pd 1,18-19
 
 Pelo precioso sangue de Cristo,
 cordeiro sem defeito e sem mancha,
@@ -1949,6 +2021,7 @@ que na Vigília Pascal serão admitidos aos sacramentos de Iniciação cristã. 
 e intercessões próprias, como à p. 965-966.
 
 ### Antífona da entrada
+Cf. Sl 42,1-2
 
 Fazei justiça, ó Deus, e defendei-me
 contra a gente impiedosa;
@@ -2010,6 +2083,7 @@ Hosana nas alturas!
 Antífona da comunhão Todo aquele que vive e crê em mim
 Quando for proclamado o não morrerá jamais, diz o Senhor.
 Evangelho de Lázaro:
+Jo 11,26
 Quando for proclamado
 o Evangelho da mulher
 adúltera: Jo 8,10-11
@@ -2021,6 +2095,7 @@ Podes ir, e de agora em diante não peques mais.
 Quando for proclamado Em verdade, em verdade, vos digo:
 outro Evangelho:
 se o grão de trigo que cai na terra não morre, fica só;
+Cf. Jo 12,24
 mas, se morre, produz muito fruto.
 
 [p. 206]
@@ -2042,6 +2117,7 @@ Por Cristo, nosso Senhor.
 ## SEGUNDA-FEIRA (QUINTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 55,2
 
 Tende pena e compaixão de mim, ó Deus,
 pois há tantos que me calcam sob os pés,
@@ -2101,6 +2177,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (QUINTO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 26,14
 
 Espera no Senhor e tem coragem, espera no Senhor!
 
@@ -2121,6 +2198,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor I, p. 464.
 
 ### Antífona da comunhão
+Jo 12,32
 
 Quando eu for elevado da terra, diz o Senhor,
 atrairei todos a mim.
@@ -2145,6 +2223,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (QUINTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 17,48-49
 
 Vós me libertais, Senhor, da ira dos meus inimigos;
 vós me fazeis triunfar sobre os meus agressores
@@ -2169,6 +2248,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor I, p. 464.
 
 ### Antífona da comunhão
+Cf. CI 1,13-14
 
 Deus nos transferiu para o reino do seu Filho amado,
 no qual temos a redenção, o perdão dos pecados.
@@ -2195,6 +2275,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (QUINTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Hb 9,15
 
 Cristo é mediador de uma nova aliança.
 Pela sua morte, aqueles que são chamados
@@ -2220,6 +2301,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor I, p. 464.
 
 Antífona da comunhão Deus não poupou seu próprio Filho,
+Cf. Rm 8,3�
 mas o entregou por todos nós:
 com ele nos concedeu todas as coisas.
 
@@ -2245,6 +2327,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (QUINTO DOMINGO DA QUARESMA)
 
 ### Antífona da entrada
+Cf. Sl 30,10.16.18
 
 Tende piedade, estou sofrendo.
 Libertai-me do inimigo e do opressor!
@@ -2280,6 +2363,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor I, p. 464.
 
 ### Antífona da comunhão
+Cf. 1Pd 2,24
 
 Jesus carregou nossos pecados em seu próprio corpo,
 sobre o lenho da cruz, a fim de que,
@@ -2307,6 +2391,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (QUINTO DOMINGO DA QUARESMA)
 ### Antífona da entrada
+Cf. Sl 21,20-7
 
 Senhor, não afasteis de mim o vosso auxílio;
 olhai para mim em minha defesa,
@@ -2332,6 +2417,7 @@ e nos conduzam às promessas eternas.
 Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor I, p. 464.
 ### Antífona da comunhão
+Cf. Jo 11,52
 
 O Cristo foi entregue
 para congregar na unidade os filhos de Deus,

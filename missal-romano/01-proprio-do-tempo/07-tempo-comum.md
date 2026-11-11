@@ -60,7 +60,9 @@ ela nos obtenha a santificação
 e o que confiantes vos pedimos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 35,10
 Ou:
+Jo 10,10
 
 Junto de vós, Senhor, está a fonte da vida,
 e em vossa luz veremos a luz.
@@ -78,6 +80,7 @@ Por Cristo, nosso Senhor.
 
 ## 2º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 65,4
 
 Toda a terra vos adore com respeito,
 e proclame o louvor do vosso nome, ó Altíssimo.
@@ -100,7 +103,9 @@ do sacrifício do vosso Filho,
 realiza-se em nós a obra da redenção.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 22,5
 Ou:
+1)0 4,16
 
 Preparastes à minha frente uma mesa,
 o meu cálice transborda!
@@ -118,6 +123,7 @@ Por Cristo, nosso Senhor.
 
 ## 3º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 95,1.6
 
 Cantai ao Senhor um cântico novo,
 cantai ao Senhor, terra inteira.
@@ -138,7 +144,9 @@ para que sejam santificadas
 e nos tragam a salvação.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 33,6
 Ou:
+Jo 8,12
 
 Aproximai-vos do Senhor e sereis iluminados
 e vosso rosto não se cubra de vergonha.
@@ -156,6 +164,7 @@ Por Cristo, nosso Senhor.
 
 ## 4º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 105,47
 
 Salvai-nos, Senhor nosso Deus,
 e do meio das nações nos congregai,
@@ -178,7 +187,9 @@ Acolhei-os com bondade
 e transformai-os em sacramento da nossa redenção.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 30,17-18
 Ou:
+Mt5,3.5
 
 Mostrai serena a vossa face ao vosso servo
 e salvai-me pela vossa compaixão.
@@ -200,6 +211,7 @@ Por Cristo, nosso Senhor.
 
 ## 5º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 94,6-7
 
 Vinde, adoremos e prostremo-nos por terra,
 e ajoelhemo-nos ante o Deus que nos criou!
@@ -223,8 +235,10 @@ concedei, nós vos pedimos,
 que se tornem para nós sacramento de vida eterna.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 106,8-9
 
 Ou:
+Mt 5,4.6
 
 Agradeçam ao Senhor por seu amor
 e por suas maravilhas entre os homens!
@@ -246,6 +260,7 @@ Por Cristo, nosso Senhor.
 
 ## 6º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 30,3-4
 
 Sede para mim um Deus protetor
 e um lugar de refúgio, para me salvar.
@@ -265,7 +280,9 @@ e seja causa de recompensa eterna
 para os que fazem a vossa vontade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 77,29-30
 Ou:
+Jo 3,16
 
 Eles comeram e beberam à vontade.
 O Senhor satisfizera os seus desejos.
@@ -285,6 +302,7 @@ Por Cristo, nosso Senhor.
 
 ## 7º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 12,6
 
 Confiei no vosso amor, Senhor.
 Meu coração por vosso auxílio rejubile,
@@ -304,10 +322,12 @@ que o sacrifício oferecido em vossa honra
 nos seja útil para a salvação.
 Por Cristo, nosso Senhor.
 Antífona da comunhão Senhor, de coração vos darei graças,
+Cf. Sl 9,2-3
 as vossas maravilhas cantarei!
 Em vós exultarei de alegria,
 cantarei ao vosso nome, Deus Altíssimo!
 Ou:
+Jo 11,27
 Senhor, eu creio que tu és o Messias,
 o Filho de Deus, que devia vir ao mundo.
 
@@ -321,6 +341,7 @@ Por Cristo, nosso Senhor.
 
 ## 8º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 17,19-20
 
 O Senhor tornou-se meu protetor
 e me conduziu para um lugar espaçoso;
@@ -347,7 +368,9 @@ frutifiquem para nós em prêmio eterno.
 Por Cristo, nosso Senhor.
 Antífona da comunhão Cantarei ao Senhor pelo bem que ele me fez,
 entoarei salmos ao nome do Senhor, o Altíssimo.
+Cf. Sl 12,6
 Ou:
+Mt 28,20
 Eis que estarei convosco todos os dias
 até o fim do mundo, aleluia.
 
@@ -364,6 +387,7 @@ Por Cristo, nosso Senhor.
 
 ## 9º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 24,16.18
 
 Olhai para mim, Senhor, e tende compaixão,
 porque sou pobre e estou sozinho.
@@ -387,6 +411,7 @@ Concedei-nos que, ao celebrarmos os vossos mistérios,
 sejamos purificados por vossa graça santificadora.
 Por Cristo, nosso Senhor.
 Antífona da comunhão Eu vos chamo, ó meu Deus, porque me ouvis,
+Cf. Sl 16,6
 inclinai o vosso ouvido e escutai-me!
 Ou:
 Me 11, 23.24
@@ -409,6 +434,7 @@ Por Cristo, nosso Senhor.
 
 ## 10º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 26,1-2
 
 O Senhor é minha luz e salvação,
 de quem eu terei medo?
@@ -433,7 +459,9 @@ para que nossa oferenda vos seja agradável
 e nos faça crescer no amor.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 17,3
 Ou:
+1)0 4,16
 
 Ó meu Deus, sois o rochedo que me abriga,
 minha força e poderosa salvação,
@@ -453,6 +481,7 @@ Por Cristo, nosso Senhor.
 
 ## 11º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 26,7.9
 
 Escutai, Senhor, a voz do meu apelo.
 Sede meu amparo;
@@ -478,8 +507,10 @@ que nunca falte este auxílio
 ao nosso corpo e à nossa alma.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 26,4
 
 Ou:
+Cf. Jo 17,11
 
 Ao Senhor eu peço apenas uma coisa,
 e é só isto que eu desejo:
@@ -500,6 +531,7 @@ Por Cristo, nosso Senhor.
 
 ## 12 º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 27,8-9
 
 O Senhor é a força do seu povo,
 é a fortaleza de salvação do seu Ungido.
@@ -521,7 +553,9 @@ e fazei que, por ele purificados,
 vos ofereçamos o afeto de um coração que vos agrade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 144,15
 Ou:
+Jo 10, 11.15
 
 Os olhos de todos esperam em vós, Senhor,
 e vós lhes dais alimento no tempo oportuno.
@@ -541,6 +575,7 @@ Por Cristo, nosso Senhor.
 
 ## 13 º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 46,2
 
 Povos todos do universo, batei palmas,
 gritai a Deus aclamações de alegria.
@@ -561,8 +596,10 @@ fazei que nosso serviço
 corresponda à santidade dos vossos dons.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 102,1
 
 Ou:
+Cf. Jo 17,20-21
 
 Bendize, ó minha alma, ao Senhor,
 não te esqueças de nenhum de seus favores!
@@ -584,6 +621,7 @@ Por Cristo, nosso Senhor.
 
 ## 14º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 47,10-11
 
 Recebemos, Senhor, vossa misericórdia
 no meio do vosso templo.
@@ -607,8 +645,10 @@ nos purifique e nos leve, cada vez mais,
 a viver a vida do vosso reino.
 Por Cristo, nosso Senhor.
 Antífona da comunhão Provai e vede quão suave é o Senhor.
+Cf. Sl 33,9
 Feliz o homem que tem nele o seu refúgio!
 Ou:
+Mt 11,28
 Vinde a mim todos vós que estais cansados e fatigados,
 e eu vos darei descanso, diz o Senhor.
 
@@ -623,6 +663,7 @@ Por Cristo, nosso Senhor.
 
 ## 15º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 16,15
 
 Contemplarei, justificado, a vossa face;
 e ficarei saciado quando se manifestar vossa glória.
@@ -644,8 +685,10 @@ e concedei que os fiéis que os recebem
 possam crescer em santidade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 83,4-5
 
 Ou:
+Jo 6,56
 
 O pássaro encontra abrigo
 e a andorinha um ninho para pôr os seus filhotes:
@@ -666,6 +709,7 @@ Por Cristo, nosso Senhor.
 
 ## 16º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 53,6.8
 
 Quem me protege e me ampara é meu Deus;
 é o Senhor quem sustenta minha vida.
@@ -692,7 +736,9 @@ a fim de que sirva para a salvação de todos
 o que cada um trouxe em vossa honra.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 110,4-5
 Ou:
+Ap 3,20
 
 O Senhor bom e clemente nos deixou
 o memorial de suas grandes maravilhas.
@@ -714,6 +760,7 @@ Por Cristo, nosso Senhor.
 
 ## 17 º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 67,6-7-36
 
 Deus habita em seu santuário,
 reúne os fiéis em sua casa;
@@ -740,7 +787,9 @@ nos santifiquem na vida presente
 e nos conduzam à felicidade eterna.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 102,2
 Ou:
+Mt5, 7-8
 
 Bendize, ó minha alma, ao Senhor,
 não te esqueças de nenhum de seus favores!
@@ -762,6 +811,7 @@ Por Cristo, nosso Senhor.
 
 ## 18º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 69,2.6
 
 Vinde ó Deus em meu auxílio,
 apressai-vos, ó Senhor, em socorrer-me.
@@ -786,7 +836,9 @@ e, aceitando a oblação do sacrifício espiritual,
 fazei de nós mesmos uma eterna oferenda para vós.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sb 16,20
 Ou:
+Jo 6,35
 
 Vós nos destes, Senhor, o pão do Céu,
 que contém toda delícia e suave sabor.
@@ -806,6 +858,7 @@ Por Cristo, nosso Senhor.
 
 ## 19º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 73,20.19.22.23
 
 Lembrai-vos, Senhor, da vossa aliança,
 e nunca esgueçais a vida dos vossos pobres.
@@ -831,8 +884,10 @@ Transformai-os por vosso poder
 em sacramento da nossa salvação.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 147,12.14
 
 Ou:
+Jo 6,51
 
 Glorifica o Senhor, Jerusalém,
 ele te dá como alimento a flor do trigo.
@@ -850,6 +905,7 @@ Por Cristo, nosso Senhor.
 
 ## 20º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 83,10-n
 
 Olhai, ó Deus, que sois a nossa proteção,
 vede a face do eleito, vosso Ungido!
@@ -875,7 +931,9 @@ oferecendo-vos o que nos destes,
 esperamos receber-vos em nós.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 129,7
 Ou:
+Jo 6,51
 
 No Senhor se encontra toda graça
 e copiosa redenção.
@@ -894,6 +952,7 @@ Por Cristo nosso Senhor.
 
 ## 21º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 85,1-3
 
 Inclinai, Senhor, vosso ouvido para mim e escutai-me.
 Salvai, vosso servo que confia em vós, meu Deus.
@@ -918,7 +977,10 @@ concedei-nos benigno, na vossa Igreja,
 os dons da unidade e da paz.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 103,13-15
 Ou:
+
+Jo 6,54
 
 Com vossos frutos, Senhor, saciais a terra inteira.
 Da terra fazeis brotar o pão
@@ -940,6 +1002,7 @@ Por Cristo, nosso Senhor.
 
 ## 22º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 85,3.5
 
 Piedade de mim, ó Senhor,
 porque clamo por vós todo o dia!
@@ -967,7 +1030,9 @@ e vosso poder leve à plenitude
 o que celebramos no sacramento.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 30,20
 Ou:
+Mt 5,9-10
 
 Como é grande, ó Senhor, a riqueza da vossa bondade,
 que reservais para aqueles que vos temem.
@@ -1010,8 +1075,10 @@ e, pela fiel participação nos sagrados mistérios,
 sejam reforçados os laços que nos unem.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 41,2-3
 
 Ou:
+Jo 8,12
 
 Assim como a corça suspira pelas águas correntes,
 suspira igualmente minh'alma por vós, ó meu Deus!
@@ -1056,6 +1123,7 @@ que cada um trouxe em vossa honra,
 sirvam à salvação de todos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 35,18
 Ou:
 Cf. 1Cor 10,16
 
@@ -1101,6 +1169,8 @@ Por Cristo, nosso Senhor.
 
 Ou:
 
+Jo 10,14
+
 Os vossos mandamentos vós nos destes,
 para serem fielmente observados.
 Que seja bem firme a minha vida
@@ -1121,6 +1191,7 @@ Por Cristo, nosso Senhor.
 
 ## 26º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Dn 3,31.29.30-43-42
 
 Tudo quanto nos fizestes, Senhor,
 com verdadeira justiça o fizestes,
@@ -1144,8 +1215,10 @@ que vos agrade esta nossa oblação
 e que ela nos abra a fonte de toda bênção.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 118,49-50
 
 Ou:
+1]0 3,16
 
 Lembrai-vos, Senhor,
 da vossa palavra a vosso servo,
@@ -1166,6 +1239,7 @@ Ele, que vive e reina pelos séculos dos séculos.
 
 ## 27 º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Est 4,17
 
 Ao vosso poder, Senhor, tudo está sujeito,
 e não há quem possa resistir à vossa vontade,
@@ -1191,6 +1265,7 @@ dignai-vos completar a santificação
 daqueles que salvastes.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Lm3,25
 Ou:
 Cf. 1Cor 10,17
 
@@ -1210,6 +1285,7 @@ Por Cristo, nosso Senhor.
 
 ## 28 º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 129,3-4
 
 Se levardes em conta, Senhor, nossas faltas,
 quem haverá de subsistir?
@@ -1233,7 +1309,9 @@ por este serviço da nossa piedosa devoção,
 alcançar a glória do céu.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 33,11
 Ou:
+Cf. lJo 3,2
 
 Os ricos empobrecem e passam fome,
 mas nada falta aos que procuram o Senhor.
@@ -1253,6 +1331,7 @@ Por Cristo, nosso Senhor.
 
 ## 29º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 16,6.8
 
 Eu vos chamo, ó meu Deus, porque me ouvis,
 inclinai o vosso ouvido e escutai-me!
@@ -1277,6 +1356,7 @@ e nos renovem estes mistérios
 que celebramos em vossa honra.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 32,18-19
 
 Ou:
 Me 10,45
@@ -1300,6 +1380,7 @@ Por Cristo, nosso Senhor.
 
 ## 30º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 104,3-4
 
 Exulte o coração que busca a Deus!
 Procurai o Senhor Deus e seu poder,
@@ -1322,7 +1403,10 @@ e nossa celebração seja, antes de tudo,
 para a vossa glória.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 19,6
 Ou:
+
+Ef 5, 2
 
 Nós nos alegraremos na vossa salvação
 e no nome do nosso Deus exultaremos.
@@ -1343,6 +1427,7 @@ Por Cristo, nosso Senhor.
 
 ## 31 º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 37,22-23
 
 Não me abandoneis, Senhor, meu Deus,
 nem figueis longe de mim!
@@ -1366,7 +1451,9 @@ uma oferenda pura e, para nós,
 fonte generosa de vossa santa misericórdia.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 15,11
 Ou:
+Cf. Jo 6, 57
 
 Vós me ensinastes o caminho para a vida,
 junto a vós, Senhor, felicidade sem limites.
@@ -1387,6 +1474,7 @@ Por Cristo, nosso Senhor.
 
 ## 32º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Sl 87,3
 
 Chegue à vossa presença, Senhor, a minha oração;
 inclinai vosso ouvido à minha prece.
@@ -1408,8 +1496,10 @@ a fim de que participemos com amor
 do mistério da paixão do vosso Filho.
 Que vive e reina pelos séculos dos séculos.
 ### Antífona da comunhão
+Cf. Sl 22,1-2
 
 Ou:
+Cf. Lc 24, 35
 
 O Senhor é o pastor que me conduz;
 não me falta coisa alguma.
@@ -1433,6 +1523,7 @@ Por Cristo, nosso Senhor.
 
 ## 33º DOMINGO DO TEMPO COMUM
 ### Antífona da entrada
+Cf. Jr 29,11.12.14
 
 Meus pensamentos são de paz e não de aflição,
 diz o Senhor.
@@ -1458,6 +1549,7 @@ nos obtenha a graça de vos servir
 e alcançar um dia a eternidade feliz.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 72,28
 Ou:
 
 Me 11,23.24
@@ -1483,6 +1575,7 @@ Por Cristo, nosso Senhor.
 No último domingo do Tempo comum celebra-se a Solenidade de Nosso Senhor Jesus Cristo,
 Rei do Universo, p. 425-427.
 ### Antífona da entrada
+Cf. Sl 84,9
 
 É de paz que o Senhor vai falar a seu povo e seus fiéis,
 e aos que a ele se converterem.
@@ -1506,6 +1599,7 @@ aos olhos da vossa paternal bondade,
 fazei-nos sempre obedecer a vossos mandamentos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 116,12
 Ou:
 
 Cantai louvores ao Senhor, todas as gentes,

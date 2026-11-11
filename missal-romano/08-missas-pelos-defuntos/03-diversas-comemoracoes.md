@@ -81,6 +81,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 
 ### Antífona da comunhão
+Jo 6,37
 
 Todos os que o Pai me confia virão a mim, diz o Senhor,
 e quando vierem, não os afastarei.
@@ -96,6 +97,7 @@ possa ser purificado pela força deste sacramento
 e alegrar-se eternamente na paz de Cristo.
 Que vive e reina pelos séculos dos séculos.
 ### Antífona da entrada
+Jó 19,25.26
 
 Eu sei que o meu Redentor está vivo
 e que, por último, se levantará sobre o pó;
@@ -120,6 +122,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 
 ### Antífona da comunhão
+Cf.Jo 6,50
 
 Este é o pão que desce do céu, diz o Senhor;
 quem dele comer, não morrerá para sempre.
@@ -249,6 +252,7 @@ aos que enriquecestes com o dom da fé cristã.
 Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 ### Antífona da comunhão
+iJo 4,9
 
 Deus enviou o seu Filho único ao mundo,
 para que tenhamos vida por meio dele.
@@ -265,6 +269,7 @@ aos que agraciastes com o dom do Batismo.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Jo 3,16
 
 Pois Deus amou tanto o mundo,
 que deu o seu Filho unigênito,
@@ -293,6 +298,7 @@ mereçam a vida eterna.
 Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 ### Antífona da comunhão
+Fl 3,20-21
 
 Aguardamos o nosso Salvador, o Senhor, Jesus Cristo.
 Ele transformará o nosso corpo humilhado
@@ -309,6 +315,7 @@ e obtenha o perdão para os vossos servos
 pelos quais imploramos a vossa clemência.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Ap 14,13
 
 Bem-aventurados os que morrem no Senhor.
 Descansem agora de suas fadigas,
@@ -352,6 +359,7 @@ e para os nossos defuntos o perdão eterno.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Sl 30,2
 
 Senhor, eu ponho em vós minha esperança;
 que eu não fique envergonhado eternamente!
@@ -378,6 +386,8 @@ Prefácio dos defuntos, p. 518-522.
 
 ### Antífona da comunhão
 
+Jo 8,12
+
 Eu sou a luz do mundo, diz o Senhor.
 Quem me segue não andará nas trevas,
 mas terá a luz da vida.
@@ -392,6 +402,7 @@ para que, por este sacrifício, libertos de todos os pecados,
 participem da eterna salvação.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Sl 104,3-4
 
 Exulte o coração que busca a Deus!
 Procurai o Senhor Deus e seu poder,
@@ -420,6 +431,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 
 ### Antífona da comunhão
+Cf. Sl 30,17-18
 
 Mostrai serena a vossa face ao vosso servo,
 e salvai-me pela vossa compaixão.
@@ -437,6 +449,7 @@ concedei também aos vossos fiéis (N. e N.)
 a alegria da vida imortal.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Sl 83,10-11
 
 Ó Deus, vede a face do eleito, vosso Ungido!
 Na verdade, um só dia em vosso templo
@@ -460,6 +473,7 @@ tirou todos os pecados do mundo.
 Ele, que vive e reina pelos séculos dos séculos.
 Prefácio dos defuntos, p. 518-522.
 ### Antífona da comunhão
+Cf. Sl 41,2-3
 
 Assim como a corça suspira pelas águas correntes,
 suspira igualmente minh'alma por vós, ó meu Deus!

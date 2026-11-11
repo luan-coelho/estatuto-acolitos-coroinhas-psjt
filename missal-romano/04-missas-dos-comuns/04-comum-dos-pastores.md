@@ -52,6 +52,7 @@ o sacrifício que, na memória de São N.,
 oferecemos para a vossa glória.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jo 10,11
 
 O bom pastor deu a vida
 por suas ovelhas (T.P. aleluia).
@@ -114,6 +115,7 @@ por cuja imolação concedestes
 o perdão dos pecados do mundo inteiro.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jo 21,17
 
 Senhor, tu sabes tudo:
 Tu sabes que te amo (T.P. aleluia).
@@ -132,8 +134,10 @@ Por Cristo, nosso Senhor.
 II. Para um bispo
 
 ### Antífona da entrada
+Cf. Ez 34,11.23-24
 
 Ou:
+Cf. Lc 12,42
 
 Visitarei minhas ovelhas, diz o Senhor,
 e suscitarei um pastor que as apascentará;
@@ -176,8 +180,10 @@ Por Cristo, nosso Senhor.
 [p. 925]
 
 ### Antífona da comunhão
+Jo 15,16
 
 Ou:
+Cf. Lc 12,36-37
 
 Não fostes vós que me escolhestes, diz o Senhor,
 fui eu que vos escolhi e vos designei
@@ -196,8 +202,10 @@ e realizar por obras o que ensinou.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. 1Sm 2,35
 
 Ou:
+Cf. Lc 12,42
 
 Farei surgir para mim um sacerdote fiel
 que agirá segundo o meu coração e a minha vontade,
@@ -241,6 +249,7 @@ para que nos façam experimentar, como confiamos,
 o vosso paternal auxílio.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 10,10
 Ou:
 Cf. Me 16,17-18
 
@@ -261,7 +270,9 @@ III. Para pastores
 
 A. Para vários pastores
 ### Antífona da entrada
+Jr 3,15
 Ou:
+Cf. Dn 3,84.87
 
 Eu vos darei pastores segundo o meu coração,
 que vos apascentarão com clarividência e sabedoria
@@ -290,6 +301,7 @@ por ele confiamos ser libertos
 dos males presentes e futuros.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt20,28
 
 O Filho do homem não veio para ser servido,
 mas para servir e dar a sua vida
@@ -305,6 +317,7 @@ Por Cristo, nosso Senhor.
 B. Para um pastor
 
 ### Antífona da entrada
+Cf. Sl 131,9
 
 Vossos sacerdotes, Senhor, se vistam de justiça
 e vossos santos exultem de alegria (T.P. aleluia).
@@ -328,8 +341,10 @@ e, como por estes santos mistérios lhe destes a glória,
 concedei-nos agora o vosso perdão.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt 24,46-47
 
 Ou:
+Cf. Lc 12,42
 
 Feliz o servo que o Senhor, ao chegar, encontrar acordado;
 em verdade vos digo:
@@ -352,6 +367,7 @@ Por Cristo, nosso Senhor.
 [p. 929]
 
 ### Antífona da entrada
+Cf. Lc 4,18
 
 Ou:
 Cf. Eclo 45,20
@@ -383,6 +399,7 @@ como manifestam a glória do poder divino,
 assim nos obtenham os frutos da vossa salvação.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt28,20
 
 Eis que estarei convosco todos os dias,
 até o fim do mundo, diz o Senhor (T.P. aleluia).
@@ -406,6 +423,7 @@ Por Cristo, nosso Senhor.
 IV. Para fundadores de Igrejas
 A. Para um fundador
 ### Antífona da entrada
+Cf. Is 59,21; 56,7
 
 As minhas palavras, que pus em teus lábios,
 de teus lábios jamais se afastarão,
@@ -500,8 +518,10 @@ e, na vossa bondade, fazei que vos agrademos
 pela sinceridade do coração.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jo 15,15
 
 Ou:
+1Pd 2,9
 
 Assim diz o Senhor:
 Já não vos chamo servos,
@@ -531,6 +551,7 @@ Para missionários mártires, p. 917.
 ### Antífona da entrada
 
 Ou:
+Cf. Sl 17,50; 21,23
 
 Estes são homens santos,
 que se tornaram amigos de Deus,
@@ -573,8 +594,10 @@ Por Cristo, nosso Senhor.
 [p. 934]
 
 ### Antífona da comunhão
+Ez34, 15
 
 Ou:
+Mt 10,27
 
 Eu mesmo vou apascentar as minhas ovelhas
 e fazê-las repousar, diz o Senhor (T.P. aleluia).
@@ -595,6 +618,7 @@ consagrando-lhe a sua vida.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Is 52,7
 
 Como são belos sobre os montes
 os pés do mensageiro que anuncia a paz,
@@ -624,6 +648,7 @@ Por Cristo, nosso Senhor.
 Me 16,15; Mt 28,20
 
 Ou:
+Jo 15,4-5
 
 Ide pelo mundo inteiro e anunciai o Evangelho!
 Eis que estarei convosco todos os dias, diz o Senhor
@@ -641,6 +666,7 @@ transmitida pela pregação apostólica
 e que São N. guardou com solicitude.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. 51 95,3-4
 
 Manifestai a sua glória entre as nações
 e entre os povos do universo seus prodígios!

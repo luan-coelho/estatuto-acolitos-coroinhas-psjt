@@ -8,7 +8,9 @@ permitidas Missas rituais.
 
 Na Bênção de um Abade
 ### Antífona da entrada
+Jo 15,16
 Ou:
+Cf. Cl 3,14-15
 
 Não fostes vós que me escolhestes, diz o Senhor,
 mas fui eu que vos escolhi e vos designei
@@ -106,6 +108,7 @@ se unem à nossa oferta,
 o povo que vos pertence
 e aqueles que vos procuram de coração sincero.
 ### Antífona da comunhão
+Mt20,28
 
 O Filho do homem não veio para ser servido,
 mas para servir e dar a sua vida
@@ -175,8 +178,10 @@ Pai + e Filho + e Espírito + Santo.
 
 Na Bênção de uma Abadessa
 ### Antífona da entrada
+Jo 15,16
 
 Ou:
+Cf. Cl 3,14-15
 
 Não fostes vós que me escolhestes, diz o Senhor,
 mas fui eu que vos escolhi e vos designei
@@ -265,6 +270,7 @@ A assembleia aclama:
 
 Lembrai-vos, ó Pai, da vossa Igreja!
 ### Antífona da comunhão
+Mt20,28
 
 Ou:
 

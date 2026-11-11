@@ -28,7 +28,9 @@ Para uma virgem mártir, p. 919.
 
 1. Para várias virgens
 ### Antífona da entrada
+Cf. Sl 148,12-14
 Ou:
+Cf. Sl 44,16
 
 Louvem as virgens o nome do Senhor,
 porque somente o seu nome é excelso.
@@ -59,8 +61,10 @@ como vos foram agradáveis os méritos de suas vidas,
 assim vos agrade o serviço do nosso culto.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt25,10
 
 Ou:
+Jo14,21.23
 
 O noivo chegou,
 e as virgens que estavam preparadas
@@ -109,7 +113,9 @@ como vos foram agradáveis os méritos da sua vida,
 assim vos agrade o serviço do nosso culto.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt25,6
 Ou:
+Cf. 5126,4
 
 Eis, o Noivo está chegando:
 ide ao encontro do Cristo Senhor (T.P. aleluia).
@@ -171,6 +177,7 @@ purificados do velho fermento do mal,
 cresçamos numa vida nova.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt 25,4.6
 
 As cinco virgens prudentes,
 ao tomarem suas lâmpadas, levaram óleo consigo.

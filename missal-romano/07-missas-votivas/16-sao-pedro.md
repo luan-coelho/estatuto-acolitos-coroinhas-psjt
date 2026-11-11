@@ -3,6 +3,7 @@
 [p. 1160]
 
 ### Antífona da comunhão
+Jo 21,15.17
 
 Simão, filho de João, tu me amas mais do que estes?
 Senhor, tu sabes tudo; tu sabes que eu te amo.
@@ -16,6 +17,7 @@ Por Cristo, nosso Senhor.
 ## 16. SÃO PEDRO, APÓSTOLO
 Esta Missa celebra-se com vestes sagradas de cor vermelha.
 ### Antífona da entrada
+Lc 22,32
 
 O Senhor disse a Simão Pedro:
 Eu rezei por ti, para que tua fé não se apague.

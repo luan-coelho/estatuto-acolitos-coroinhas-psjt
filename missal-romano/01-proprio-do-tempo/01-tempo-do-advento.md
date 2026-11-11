@@ -12,6 +12,7 @@ Profeta Isaías e São João Batis at
 
 ## PRIMEIRO DOMINGO DO ADVENTO
 ### Antífona da entrada
+Cf. Sl 24,1-3
 
 A vós, meu Deus, elevo a minha alma,
 e confio em vós. Que eu não seja envergonhado,
@@ -40,6 +41,7 @@ se convertam para nós em prêmio de redenção eterna.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf. Sl 84,13
 
 O Senhor nos dará tudo o que é bom,
 e a nossa terra nos dará suas colheitas.
@@ -58,6 +60,7 @@ Pode-se usar a fórmula da Bênção Solene, p. 578.
 ## SEGUNDA-FEIRA (PRIMEIRO DOMINGO DO ADVENTO)
 
 ### Antífona da entrada
+Cf. Jr 31,10; Is 35,4
 
 Ó nações, escutai a palavra do Senhor
 e levai-a até os confins da terra:
@@ -83,6 +86,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 Antífona dr, comunhão
+Cf. Sl 105,4-5; Is 38,3
 
 Vinde, Senhor, visitai-nos na paz,
 para que nos alegremos de todo o coração na vossa presença.
@@ -100,6 +104,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (PRIMEIRO DOMINGO DO ADVENTO)
 ### Antífona da entrada
+Cf. Zc 14,5.7
 
 Eis que o Senhor virá e com ele todos os seus santos,
 e naquele dia brilhará uma grande luz.
@@ -120,6 +125,7 @@ socorrei-nos com o remédio da vossa misericórdia.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf.2Tm4,8
 
 O Senhor, justo juiz, dará a coroa da justiça
 aos que esperam com amor a sua vinda.
@@ -164,6 +170,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Is 40,10i 35,5
 
 Eis que vem o Senhor com seu poder
 e iluminará os olhos de seus servos.
@@ -206,6 +213,7 @@ se convertam para nós em prêmio de redenção eterna.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Tt 2,12-13
 
 Vivamos neste mundo com justiça e piedade,
 aguardando a feliz esperança
@@ -246,6 +254,7 @@ socorrei-nos com o remédio da vossa misericórdia.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf. Fl 3,20-�1
 
 Aguardamos como salvador o Senhor Jesus Cristo.
 Ele transformará o nosso corpo, humilhado,
@@ -263,6 +272,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (PRIMEIRO DOMINGO DO ADVENTO)
 ### Antífona da entrada
+Cf. Sl 79,4.2
 
 Vinde, Senhor, que estais sentado acima dos querubins;
 mostrai-nos a vossa face, e seremos salvos.
@@ -286,6 +296,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Ap 22,12
 
 Eis que venho logo, diz o Senhor,
 e trago comigo a recompensa;
@@ -303,6 +314,7 @@ Por Cristo, nosso Senhor.
 
 ## SEGUNDO DOMINGO DO ADVENTO
 ### Antífona da entrada
+Cf. Is 30,19-30
 
 Povo de Sião, o Senhor vem para salvar as nações;
 e, na alegria do vosso coração, soará majestosa a sua voz.
@@ -329,6 +341,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Br 5,5; 4,36
 
 Levanta-te, Jerusalém, põe-te no alto e vê:
 vem a ti a alegria do teu Deus.
@@ -346,6 +359,7 @@ Pode-se usar a fórmula da Bênção Solene, p. 578.
 
 ## SEGUNDA-FEIRA (SEGUNDO DOMINGO DO ADVENTO)
 ### Antífona da entrada
+Cf. )r 31,10; Is 35,4
 
 Ó nações, escutai a palavra do Senhor
 e levai-a até os confins da terra:
@@ -370,6 +384,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Sl 105,4-5; Is 38,3
 
 Vinde, Senhor, visitai-nos na paz,
 para que nos alegremos de todo o coração na vossa presença.
@@ -387,6 +402,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (SEGUNDO DOMINGO DO ADVENTO)
 ### Antífona da entrada
+Cf. Zc 14,5.7
 
 Eis que o Senhor virá e com ele todos os seus santos,
 e naquele dia brilhará uma grande luz.
@@ -409,6 +425,7 @@ socorrei-nos com o remédio da vossa misericórdia.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf. 2Tm4,8
 
 O Senhor, justo juiz, dará a coroa da justiça
 aos que esperam com amor a sua vinda.
@@ -453,6 +470,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento 1, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Is 40,10; 35,5
 
 Eis que vem o Senhor com seu poder
 e iluminará os olhos de seus servos.
@@ -470,6 +488,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (SEGUNDO DOMINGO DO ADVENTO)
 
 ### Antífona da entrada
+Cf. Sl 118,151-152
 
 Estais perto, Senhor,
 e todos os vossos caminhos são verdade.
@@ -494,6 +513,7 @@ se convertam para nós em prêmio de redenção eterna.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf. Tt 2,12-13;
 
 Vivamos neste mundo com justiça e piedade,
 aguardando a feliz esperança
@@ -537,6 +557,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Fl 3,20-21
 
 Aguardamos como salvador o Senhor Jesus Cristo.
 Ele transformará o nosso corpo, humilhado,
@@ -554,6 +575,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (SEGUNDO DOMINGO DO ADVENTO)
 ### Antífona da entrada
+Cf. Sl 79,4.2
 
 Vinde, Senhor, que estais acima dos querubins;
 mostrai-nos a vossa face, e seremos salvos.
@@ -579,6 +601,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 Antífona Cijl. comunhão
+Cf. Ap 22,12,
 
 Eis que venho logo, diz o Senhor,
 e trago comigo a recompensa;
@@ -598,6 +621,7 @@ Por Cristo, nosso Senhor.
 A cor litúrgica desta Missa é roxa ou rósea.
 
 ### Antífona da entrada
+Cf. Fl 4,4-5
 
 Alegrai-vos sempre no Senhor!
 Repito, alegrai-vos!
@@ -626,6 +650,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I ou II, p. 451-454.
 
 ### Antífona da comunhão
+Cf. Is 35,4
 
 Dizei aos desanimados: coragem, não temais;
 eis que chega o nosso Deus,
@@ -648,6 +673,7 @@ a não ser que ela ocorra entre os dias 17 e 24 de dezembro.
 ## SEGUNDA-FEIRA (TERCEIRO DOMINGO DO ADVENTO)
 
 ### Antífona da entrada
+Cf. Jr 31,10; Is 35,4
 
 Ó nações, escutai a palavra do Senhor
 e levai-a até os confins da terra:
@@ -672,6 +698,7 @@ Por Cristo, nosso Senhor.
 Prefácio do' Advento I, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Sl 105,4-5; Is 38,3
 
 Vinde, Senhor, visitai-nos na paz,
 para que nos alegremos de todo o coração na vossa presença.
@@ -689,6 +716,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (TERCEIRO DOMINGO DO ADVENTO)
 ### Antífona da entrada
+Cf. Zc 14,5.7
 
 Eis que o Senhor virá e com ele todos os seus santos,
 e naquele dia brilhará uma grande luz.
@@ -710,6 +738,7 @@ socorrei-nos com o remédio da vossa misericórdia.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf. 2Tm4,8
 
 O Senhor, justo juiz, dará a coroa da justiça
 aos que esperam com amor a sua vinda.
@@ -752,6 +781,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 
 ### Antífona da comunhão
+Cf. Is 40,1q; 35,5
 
 Eis que vem o Senhor com seu poder
 e iluminará os olhos de seus servos.
@@ -769,6 +799,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (TERCEIRO DOMINGO DO ADVENTO)
 
 ### Antífona da entrada
+Cf. Sl 118,151-152
 
 Estais perto, Senhor,
 e todos os vossos caminhos são verdade.
@@ -793,6 +824,7 @@ se convertam para nós em prêmio de redenção eterna.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf. Tt 2,12-13
 
 Vivamos neste mundo com justiça e piedade,
 aguardando a feliz esperança
@@ -834,6 +866,7 @@ venha em nosso socorro a vossa misericórdia.
 Por Cristo, nosso Senhor.
 Prefácio do Advento I, p. 451-452.
 ### Antífona da comunhão
+Cf. Fl 3,20-h
 
 Aguardamos como salvador o Senhor Jesus Cristo.
 Ele transformará o nosso corpo, humilhado,
@@ -851,6 +884,7 @@ Por Cristo, nosso Senhor.
 
 ## QUARTO DOMINGO DO ADVENTO
 ### Antífona da entrada
+Cf. Is 45,8
 
 Céus, deixai cair o orvalho,
 as nuvens façam chover o justo;
@@ -877,6 +911,7 @@ colocadas sobre o vosso altar.
 Por Cristo, nosso Senhor.
 Prefácio do Advento II, p. 453-454.
 ### Antífona da comunhão
+Is 7,14
 
 Eis que uma virgem conceberá e dará à luz um filho;
 e lhe porá o nome de Emanuel.
@@ -898,6 +933,7 @@ Os seguintes textos são usados nos respectivos dias, exceto no domingo cuja Mis
 
 ## 17 DE DEZEMBRO
 ### Antífona da entrada
+Cf. Is 49,13
 
 Alegrem-se os céus e exulte a terra,
 porque o Senhor virá
@@ -924,6 +960,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento II, p. 453-454.
 
 ### Antífona da comunhão
+Cf.Ag2,8
 
 Eis que vem o desejado de todas as nações
 e a casa do Senhor será repleta de glória.
@@ -967,6 +1004,7 @@ Ele, que convosco vive e reina para sempre.
 Prefácio do Advento II, p. 453-454.
 
 ### Antífona da comunhão
+Cf. Mt 1,23
 
 O seu nome será Emanuel,
 que significa Deus conosco.
@@ -983,6 +1021,7 @@ Por Cristo, nosso Senhor.
 
 ## 19 DE DEZEMBRO
 ### Antífona da entrada
+Cf. Hb 10,37
 
 Aquele que há de vir, chegará sem demora,
 e já não haverá mais temor entre nós,
@@ -1008,6 +1047,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento II, p. 453-454.
 
 Antífona d.a comunhão
+Cf. Lc 1,78-79
 
 O Sol nascente nos veio visitar,
 para guiar os nossos passos no caminho da paz.
@@ -1025,6 +1065,7 @@ Que vive e reina pelos séculos dos séculos.
 
 ## 20 DE DEZEMBRO
 ### Antífona da entrada
+Cf. Is11,1; 40,5; Lc 3,6
 
 Um ramo brotará da raiz de Jessé;
 a glória do Senhor encherá a terra inteira,
@@ -1051,6 +1092,7 @@ que a fé nos faz esperar.
 Por Cristo, nosso Senhor.
 Prefácio do Advento II, p. 453-454.
 ### Antífona da comunhão
+Lc 1,31
 
 O Anjo disse a Maria:
 Eis que conceberás e darás à luz um filho,
@@ -1068,6 +1110,7 @@ Por Cristo, nosso Senhor.
 
 ## 21 DE DEZEMBRO
 ### Antífona da entrada
+Cf. Is 7,14; 8,10
 
 Eis que chega o Senhor dos senhores;
 e ele será chamado Emanuel, Deus conosco.
@@ -1095,6 +1138,8 @@ Prefácio do:Advento II, p. 453-454.
 
 ### Antífona da comunhão
 
+Cf. Lc 1,45
+
 Feliz és tu que acreditaste,
 porque se cumprirá o que te foi dito da parte do Senhor.
 
@@ -1110,6 +1155,7 @@ Por Cristo, nosso Senhor.
 
 ## 22 DE DEZEMBRO
 ### Antífona da entrada
+Cf. Sl 23,7
 
 Ó portas, levantai vossos frontões!
 Elevai-vos bem mais alto, antigas portas,
@@ -1135,6 +1181,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Advento II, p. 453-454.
 
 ### Antífona da comunhão
+Cf. Lc 1,46-49
 
 A minha alma engrandece o Senhor,
 porque o Poderoso fez em mim maravilhas.
@@ -1153,6 +1200,7 @@ de 17 a 24 de dezembro
 
 ## 23 DE DEZEMBRO
 ### Antífona da entrada
+Cf. Is 9,6; Sl 71,17
 
 Nascerá para nós um pequenino:
 ele será chamado Deus Forte;
@@ -1181,6 +1229,7 @@ Que vive e reina pelos séculos dos séculos.
 Prefácio do Advento II, p. 453-454.
 
 ### Antífona da comunhão
+Ap 3,20
 
 Eis que estou à porta e bato;
 se alguém ouvir minha voz e abrir a porta,
@@ -1200,6 +1249,7 @@ Ele, que vive e reina pelos séculos dos séculos.
 ## MISSA DA MANHÃ
 
 ### Antífona da entrada
+Cf. Gl 4,4
 
 Eis que já chegou a plenitude do tempo,
 em que Deus mandou à terra o seu Filho.
@@ -1224,6 +1274,7 @@ Que vive e reina pelos séculos dos séculos.
 Prefácio do Advento II, p. 453-454.
 
 ### Antífona da comunhão
+Cf. Lc 1,68
 
 Bendito seja o Senhor, Deus de Israel,
 porque a seu povo visitou e libertou!

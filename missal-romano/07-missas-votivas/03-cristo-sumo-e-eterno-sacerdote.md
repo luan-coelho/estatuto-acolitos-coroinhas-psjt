@@ -11,7 +11,9 @@ cheguemos à vida eterna,
 confiando sempre em Cristo.
 Que vive e reina pelos séculos dos séculos.
 ### Antífona da comunhão
+Cf. Sl 102,17
 Ou:
+Jo 19,34
 
 O amor do Senhor Deus por quem o teme
 é de sempre e perdura para sempre.
@@ -30,6 +32,7 @@ Por Cristo, nosso Senhor.
 Esta Missa celebra-se com vestes sagradas de cor branca.
 
 ### Antífona da entrada
+Cf. Sl 109,4
 
 ### Coleta
 

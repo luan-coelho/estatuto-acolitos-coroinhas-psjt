@@ -70,7 +70,9 @@ Esta Missa pode ser celebrada nos primeiros dias do ano, exceto 1º de janeiro, 
 santa Maria, Mãe de Deus.
 
 ### Antífona da entrada
+Cf. Sl 64,12
 Ou:
+Mt28,20
 
 O ano todo coroais com vossos dons,
 os vossos passos são fecundos;
@@ -98,6 +100,7 @@ ao celebrarmos com alegria o início deste ano,
 mereçamos vivê-lo todos os dias na caridade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Hb 13,8
 
 Jesus Cristo é o mesmo,
 ontem e hoje e por tada a eternidade.
@@ -111,8 +114,11 @@ os que confiam sempre em vossa proteção.
 Por Cristo, nosso Senhor.
 ## 26. PELA SANTIFICAÇÃO DO TRABALHO HUMANO
 ### Antífona da entrada
+Cf. Gn 1,1.27-31
 
 Ou:
+
+Cf. Sl 89,17
 
 No princípio, Deus criou o céu e a terra.
 E Deus criou o ser humano à sua imagem.
@@ -160,6 +166,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Domingos do Tempo Comum V, p. 478.
 
 Antífona da comunhão Tudo o que fizerdes, em palavras ou obras,
+Cl 3,17
 seja feito em nome do Senhor Jesus Cristo.
 Por meio dele, dai graças a Deus, o Pai.
 
@@ -199,6 +206,7 @@ Por Cristo, nosso Senhor.
 
 ## 27- NO TEMPO DE SEMEAR
 ### Antífona da entrada
+Cf. Sl 89,17
 
 Vossa bondade, Senhor, repouse sobre nós
 e fazei dar frutos o labor de nossas mãos.
@@ -226,6 +234,7 @@ coopere sempre para a vossa glória.
 Por Cristo, nosso Senhor.
 Prefácio dos Domingos do Tempo Comum V, p. 478.
 ### Antífona da comunhão
+Cf. Sl 84,13
 
 O Senhor nos dará tudo o que é bom,
 e a nossa terra nos dará suas colheitas.
@@ -272,6 +281,7 @@ Por Cristo, nosso Senhor.
 
 ## 28. APÓS A COLHEITA
 ### Antífona da entrada
+.cf. Sl 66,7
 
 A terra produziu sua colheita:
 o Senhor e nosso Deus nos abençoa.
@@ -307,6 +317,7 @@ fecundai nossos corações com a graça celestial.
 Por Cristo, nosso Senhor.
 Prefácio dos Domingos do Tempo Comum V, p. 478.
 ### Antífona da comunhão
+Cf. Sl 103,13-15
 
 Com vossos frutos, Senhor, saciais a terra inteira.
 Da terra fazeis brotar o pão
@@ -322,6 +333,7 @@ fazei que mereçamos alcançar bens ainda maiores.
 Por Cristo, nosso Senhor.
 ## 29. PELO PROGRESSO DOS POVOS
 ### Antífona da entrada
+1)0 3,17
 
 Se alguém possui riquezas neste mundo
 e vê o seu irmão passar necessidade,
@@ -350,6 +362,7 @@ e, vencida pelo amor toda desigualdade,
 os povos formem uma só família na vossa paz.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 103,13-15
 
 Com vossos frutos, Senhor, saciais a terra inteira.
 Da terra fazeis brotar o pão
@@ -362,6 +375,8 @@ Ou:
 Pedi e recebereis;
 procurai e encontrareis;
 batei e vos será aberto, diz o Senhor.
+
+Lc 11,9
 
 ### Depois da comunhão
 
@@ -416,7 +431,10 @@ símbolos da paz e da unidade,
 promova a concórdia entre todos os vossos filhos e filhas.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt5,9
 Ou:
+
+Jo 14,27
 
 Bem-aventurados os que promovem a paz,
 porque serão chamados filhos de Deus.
@@ -462,8 +480,11 @@ Pode celebrar-se também a Missa para promover a concórdia, p. 1081 -1082.
 
 ## 31. EM TEMPO DE GUERRA OU CONFLITO
 ### Antífona da entrada
+Cf. Jr 29,11-12.14
 
 Ou:
+
+Cf. Sl 17,5-7
 
 Meus pensamentos são de paz e não de aflição,
 diz o Senhor.
@@ -507,6 +528,7 @@ e, aos que tanto amais, concedei que este sacrifício
 devolva a tranquilidade e a paz.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 14, 27
 
 Deixo-vos a paz, a minha paz vos dou;
 mas não a dou como o mundo, diz o Senhor.
@@ -524,9 +546,12 @@ Por Cristo, nosso Senhor.
 
 ## 32. PELOS REFUGIADOS E EXILADOS
 ### Antífona da entrada
+Cf. Sl 90,11
 
 O Senhor deu uma ordem a seus Anjos
 para em todos os caminhos te guardarem.
+
+Cf. Jr 29,11-12.14
 
 Meus pensamentos são de paz e não de aflição,
 diz o Senhor.
@@ -554,6 +579,7 @@ obtenha a comunhão dos corações
 e aumente a caridade fraterna.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 90,2.
 
 Sois meu refúgio e proteção,
 sois o meu Deus, no qual confio inteiramente.
@@ -571,6 +597,7 @@ Por Cristo, nosso Senhor.
 
 ## 33. EM TEMPO DE FOME OU PELOS QUE PASSAM FOME
 ### Antífona da entrada
+Cf. Sl 73,20.19
 
 Recordai, Senhor, vossa aliança,
 e não esqueçais até o fim a humilhação dos vossos pobres.

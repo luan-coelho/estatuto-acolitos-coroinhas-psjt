@@ -48,6 +48,7 @@ e a nós, vossos servos e servas,
 concedei a graça de permanecer firmes na confissão do vosso nome.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Lc 22,28-30
 
 Ou:
 
@@ -69,8 +70,10 @@ e trabalhemos na Igreja para a salvação de todos.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Sl 33,20-21
 
 Ou:
+Cf. Ap 7,14; Dn 3,95
 
 Muitos males se abatem sobre os justos,
 mas o Senhor de todos eles os liberta.
@@ -101,7 +104,9 @@ para que nos purifique de nossos pecados
 e vos torne propício às nossas preces.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jo 15, 13
 Ou:
+Cf. Lc 12,4
 
 Ninguém tem maior amor
 do que aquele que dá a vida
@@ -119,7 +124,9 @@ tudo superar por aquele que nos amou até o fim.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Sl 36,39
 Ou:
+Cf. Sb 3,6-7.9
 
 A salvação dos justos vem do Senhor,
 é ele o seu refúgio no tempo da aflição.
@@ -158,6 +165,7 @@ Por Cristo, nosso Senhor.
 Me 8,35
 
 Ou:
+Cf. Sb 3,4
 
 Quem perder a sua vida
 por causa de mim e do Evangelho,
@@ -176,6 +184,7 @@ Por Cristo, nosso Senhor.
 [p. 908]
 
 ### Antífona da entrada
+Cf. Sl 33,18
 
 Ou:
 
@@ -220,6 +229,8 @@ Cf. 2Cor 4,11
 
 Ou:
 
+Mt 10,28
+
 Somos sem cessar entregues à morte
 por causa de Jesus,
 a fim de que a sua vida
@@ -239,6 +250,8 @@ Por Cristo, nosso Senhor.
 ### Antífona da entrada
 
 Ou:
+
+Cf. Sb 3,1-2-3
 
 ### Coleta
 
@@ -278,8 +291,10 @@ e disponha para a recompensa prometida
 os que perseverarem até o fim.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Rm 8,38-39
 
 Ou:
+Mt10,30-31
 
 Nem a morte, nem a vida,
 nem criatura alguma
@@ -309,6 +324,7 @@ e não teve medo das ameaças dos ímpios,
 sua casa estava fundada sobre a rocha.
 
 Ou:
+Cf. Sb 10,12
 
 Um duro combate o Senhor deu-lhe enfrentar
 para que aprendesse a vencer,
@@ -340,7 +356,9 @@ como foi preciosa diante de vós a efusão do seu sangue,
 assim também vos agrade a nossa oblação.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 16,24
 Ou:
+Cf. Mt10,39
 
 Se alguém guer me seguir, renuncie a si mesmo,
 tome a sua cruz e me siga, diz o Senhor.
@@ -360,6 +378,8 @@ Por Cristo, nosso Senhor.
 ### Antífona da entrada
 
 Ou:
+
+Cf. Fl 3,8.10
 
 Eis uma verdadeira testemunha
 que derramou seu sangue pelo nome de Cristo;
@@ -399,7 +419,9 @@ a quem nenhuma tentação conseguiu separar
 da unidade do Corpo de Cristo.
 Que vive e reina pelos séculos dos séculos.
 ### Antífona da comunhão
+Cf. Jo 15,1.5
 Ou:
+Jo 8,12
 
 Eu sou a verdadeira videira
 e vós sois os ramos, diz o Senhor;
@@ -420,7 +442,9 @@ II. Tempo Pascal
 A. Para vários mártires
 
 ### Antífona da entrada
+Cf. Mt 25,34
 Ou:
+Cf. Ap 7,13-14
 
 Vinde, benditos do meu Pai:
 tomai posse do reino preparado para vós
@@ -460,8 +484,11 @@ oferecemos, Senhor, aquele sacrifício
 no qual todo martírio tem sua origem.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf.Ap 2,7
 
 Ou:
+
+Cf. Sl 32,1
 
 Darei ao vencedor comer da árvore da vida
 que está no paraíso do meu Deus, aleluia.
@@ -481,8 +508,10 @@ Por Cristo, nosso Senhor.
 [p. 915]
 
 ### Antífona da entrada
+Cf. Ap12,11
 
 Ou:
+Cf. Mt25,34
 
 Estes são os santos que venceram
 graças ao sangue do Cordeiro
@@ -510,7 +539,9 @@ que levou os santos mártires N. e N.
 a vencer os sofrimentos corporais.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. 2Tm 2,11-12
 Ou:
+Cf. Mt 5,12
 
 Se morremos com Cristo, com ele viveremos;
 se resistimos com ele, com ele reinaremos, aleluia.
@@ -561,8 +592,10 @@ para que nos obtenha o perdão
 e nos faça viver em contínua ação de graças.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 12,24
 
 Ou:
+Cf. Sl 115,15
 
 Se o grão de trigo que cai na terra não morre,
 ele continua só um grão de trigo;
@@ -617,7 +650,9 @@ Por Cristo, nosso Senhor.
 [p. 918]
 
 ### Antífona da comunhão
+Mt5,10
 Ou:
+Mt10,32
 
 Bem-aventurados os que são perseguidos por causa da justiça,
 porque deles é o reino dos céus (T.P. aleluia).
@@ -637,6 +672,7 @@ e mereçamos saborear os frutos da perpétua paz.
 Por Cristo, nosso Senhor.
 B. Para um missionário mártir
 ### Antífona da entrada
+Cf. Fl 2,30
 
 Este santo, pela causa do Cristo,
 arriscou a própria vida até à morte (T.P. aleluia).
@@ -700,6 +736,7 @@ sejam do vosso agrado,
 como vos foi precioso o combate do vosso martírio.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Ap 7,17
 
 O Cordeiro, que está no meio do trono,
 os conduzirá às fontes da água da vida (T.P. aleluia).
@@ -738,6 +775,7 @@ proclamamos vossas maravilhas
 e nos alegramos com sua gloriosa intercessão.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Ap 12,11-12
 
 Não se apegaram à vida, mesmo diante da morte.
 Por isso, alegra-te, ó céu, e todos os que viveis nele

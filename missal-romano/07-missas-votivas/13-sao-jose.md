@@ -18,6 +18,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf Lc 1,68
 
 Bendito seja o Senhor, Deus de Israel,
 porque a seu povo visitou e libertou.
@@ -34,6 +35,7 @@ Ele, que vive e reina pelos séculos dos séculos.
 Esta Missa celebra-se com vestes sagradas de cor branca.
 
 ### Antífona da entrada
+Cf. Lc 12,42
 
 ### Coleta
 

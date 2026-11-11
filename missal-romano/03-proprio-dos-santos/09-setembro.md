@@ -40,6 +40,7 @@ por cuja imolação concedestes
 o perdão dos pecados do mundo inteiro.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Lc 12,42
 
 Servo fiel e prudente,
 a quem o Senhor confiou a sua família
@@ -102,6 +103,7 @@ Ele que vive e reina pelos séculos dos séculos.
 Prefácio da Bem-aventurada Virgem Maria I (E na Natividade), p. 493 ou II, p. 494.
 
 ### Antífona da comunhão
+Cf. Is 7,14; Mt 1,21
 
 A Virgem dará à luz um filho,
 que salvará o seu povo dos seus pecados.
@@ -147,6 +149,7 @@ evoca o inefável amor da Mãe de Deus por seu amado Filho e propõe aos fiéis 
 para ser piedosamente invocado.
 
 ### Antífona da entrada
+Cf. JL 13,18-19
 
 O Senhor Dem vos abençoou, Virgem Maria,
 mais que a todas as mulheres da terra.
@@ -173,6 +176,7 @@ Prefácio da Bem-aventurada Virgem Maria I, p. 493 ou II, p. 494.
 [p. 799]
 
 ### Antífona da comunhão
+Cf. Lc 1,48
 
 Desde agora as gerações hão de chamar-me de bendita
 pois ele viu a pequenez de sua serva.
@@ -196,6 +200,7 @@ o desterro (404-407), onde faleceu. Em sua obra de mestre e doutor, destaca-se o
 Escrituras, especialmente às cartas paulinas, e seu contributo à doutrina eucarística.
 
 ### Antífona da entrada
+Cf. Dn 12,3
 
 Os sábios brilharão como o esplendor do firmamento;
 e os que ensinam a justiça para muitos
@@ -244,6 +249,7 @@ Filho do Homem que comparecerá no fim dos tétnpos (cf. Mt 24,30). A festa da E
 Cruz, que no Oriente é comparada àquela da Páscoa, relaciona-se com a dedicação das basílicas
 constantinianas construídas no Gólgota e sobre o sepulcro de Cristo.
 ### Antífona da entrada
+Cf Gl 6,14
 
 Nós, porém, devemos gloriar-nos
 na cruz de nosso Senhor Jesus Cristo;
@@ -303,6 +309,7 @@ cantando (dizendo) a uma só voz:
 Santo, Santo 1 Santo ...
 Pode-se dizer também o Prefácio da Paixão do Senhor I, p. 464.
 ### Antífona da comunhão
+)o 12,32
 
 Quando eu for elevado da terra, diz o Senhor,
 atrairei todos a mim.
@@ -324,6 +331,7 @@ universais (São Paulo VI, ibidem, 37). Esta memória de origem devocional foi i
 calendário romano pelo Papa Pio VII (1814).
 
 ### Antífona da entrada
+Cf. Lc 2,34-35
 
 Simeão disse a Maria:
 Este menino será motivo de queda
@@ -354,6 +362,7 @@ Prefácio da Bem-aventurada Virgem Maria I (E na memória), p. 493 ou II, p. 494
 [p. 803]
 
 ### Antífona da comunhão
+Cf. 1Pd 4,13
 
 Alegrai-vos,
 vós que participais dos sofrimentos de Cristo,
@@ -513,6 +522,7 @@ concedei que nos tornemos um agradável sacrifício
 para a salvação do mundo inteiro.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt10,32
 
 Todo aquele que se declarar a meu favor diante dos homens,
 também eu me declararei em favor dele
@@ -539,6 +549,7 @@ a fé de Pedro, chamada a ser sacramento de reconciliação e de encontro entre 
 homens. Sua memória em 21 de setembro é feita pelo Martirológio Jeronimiano (séc. VI).
 
 ### Antífona da entrada
+Cf. Mt 28,19-zo
 
 Ide e fazei discípulos todos os povos, batizando-os
 e ensinando-lhes a observar tudo o que vos mandei, diz o Senhor.
@@ -569,6 +580,7 @@ Prefácio dos Apóstolos I ou II, p. 498-499.
 [p. 808]
 
 ### Antífona da comunhão
+Mt 9,13
 
 Eu não vim chamar os justos,
 mas os pecadores, diz o Senhor.
@@ -655,6 +667,7 @@ Fundou os Padres da Missão (Lazaristas) em 1625 e, junto com Santa Luísa de Ma
 da Caridade em 1633.
 
 ### Antífona da entrada
+Cf. Lc 4,18
 
 O Espírito do Senhor repousa sobre mim;
 ele me consagrou com a unção,
@@ -681,6 +694,7 @@ concedei-nos, pela força deste sacrifício,
 ser uma oferenda agradável aos vossos olhos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 106,8-9
 
 Agradeçam ao Senhor por seu amor,
 e por suas maravilhas entre os homens 1
@@ -752,6 +766,7 @@ setembro o Martirológio Jeronimiano (séc. VI) recorda a dedicação da basíli
 (séc. V) na Via Salária (Roma).
 
 ### Antífona da entrada
+Cf. Sl 102,20
 
 Bendizei ao Senhor, todos os seus Anjos,
 poderosos executores de -;ua-; ordens,
@@ -783,11 +798,11 @@ Por Cristo, nosso Senhor.
 
 Prefácio:
 ## A GLORIFICAÇÃO DE DEUS PELA VENERAÇÃO DOS ANJOS
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ij:. Ele está no meio de nós.
 V Corações ao alto.
 ij:. O nosso coração está em Deus.
-V. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -814,6 +829,7 @@ Hosana nas alturas!
 [p. 814]
 
 ### Antífona da comunhão
+Cf. Sl 137,1
 
 Ó Senhor, de coração eu vos dou graças,
 perante os vossos Anjos vou cantar-vos, ó meu Deus!
@@ -837,6 +853,7 @@ revisão das traduções latinas da Bíblia a partir dos textos originais. Os te
 (Vulgata) entraram no uso litúrgico da Igreja Latina. Seu sepultamento aos 30 de setembro é
 lembrado nas "Crônicas" de Próspero de Aguitania e no Martirológio Jeronimiano (séc. VI).
 ### Antífona da entrada
+Cf. Sl 1, 2-3
 
 Feliz o homem que medita a lei do Senhor
 dia e noite sem cessar: dará seu fruto no devido tempo.
@@ -862,6 +879,7 @@ sejamos mais solícitos em vos oferecer
 a oblação que nos salva.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jr 15,16
 
 Senhor Deus, quando encontrei tuas palavras, alimentei-me,
 elas se tornaram para mim uma delícia e a alegria do coração.

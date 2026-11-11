@@ -3,6 +3,7 @@
 [p. 1162]
 
 ### Antífona da comunhão
+Gl 2,20
 
 Vivo na fé, crendo no Filho de Deus,
 que me amou e por mim se entregou
@@ -21,6 +22,7 @@ Esta Missa celebra-se com vestes sagradas de cor vermelha.
 Usam-se os textos da Missa da festa do Apóstolo Se, porém, este for comemorado juntamente
 com outro, e os textos da Missa não lhe convierem, celebra-se a seguinte Missa.
 ### Antífona da entrada
+Cf. Sl 95,2-3
 
 Proclamai todos os dias a salvação de Deus,
 anunciai entre as nações a glória do Senhor.

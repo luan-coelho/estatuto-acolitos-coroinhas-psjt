@@ -2384,7 +2384,9 @@ E assim se faz durante toda a oitava da Páscoa.
 ## MISSA DO DIA
 69.
 ### Antífona da entrada
+Cf. Sl 138,18.5-6
 Ou:
+Lc 24,34; d. Ap 1,6
 
 Ressuscitei, e sempre estou contigo, aleluia;
 pousaste tua mão sobre mim, aleluia;
@@ -2464,6 +2466,7 @@ Ide em paz e o Senhor vos acompanhe, aleluia, aleluia.
 ## SEGUNDA-FEIRA NA OITAVA DA PÁSCOA
 
 ### Antífona da entrada
+Cf. Ex 13,5.9
 
 Ou:
 
@@ -2542,6 +2545,7 @@ Prefácio da Páscoa I (neste dia), p. 466.
 Quando se usa o Cânon Romano, dizem-se o Em Comunhão e o Aceitai, ó Pai próprios.
 
 ### Antífona da comunhão
+Cl3,1-2
 
 Se ressuscitastes com Cristo,
 esforçai-vos por alcançar as coisas do alto,
@@ -2560,6 +2564,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA NA OITAVA DA PÁSCOA
 
 ### Antífona da entrada
+Cf. Mt 25,34
 
 Vinde, benditos do meu Pai:
 tomai posse do reino preparado para vós
@@ -2586,6 +2591,7 @@ Prefácio da Páscoa I (neste dia), p. 466.
 Quando se usa o Cânon Romano, dizem-se o Em Comunhão e o Aceitai, ó-Pai próprios.
 
 ### Antífona da comunhão
+Cf. Lc 24,35
 
 Os discípulos reconheceram o Senhor Jesus
 na fração do pão, aleluia.
@@ -2602,6 +2608,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA NA OITAVA DA PÁSCOA
 
 ### Antífona da entrada
+Cf. Sb 10,20-21
 
 Celebraram, Senhor, teu santo Nome,
 louvando em coro tua mão vitoriosa.
@@ -2629,6 +2636,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa I (neste dia), p. 466.
 Quando se usa o Cânon Romano, dizem-se o Em Comunhão e o Aceitai, ó Pai próprios.
 ### Antífona da comunhão
+Cf. 1Pd 2,9
 
 Povo adquirido por Deus,
 anunciai os grandes feitos
@@ -2649,6 +2657,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA NA OITAVA DA PÁSCOA
 
 ### Antífona da entrada
+Cf. Sl 77,53
 
 O Senhor conduziu o seu povo na esperança,
 e o mar cobriu seus inimigos, aleluia.
@@ -2675,6 +2684,7 @@ Prefácio da Páscoa I (neste dia), p. 466.
 Quando se usa o Cânon Romano, dizem-se o Em Comunhão e o Aceitai, ó Pai próprios.
 
 ### Antífona da comunhão
+Cf. Jo 21,12-13
 
 Disse Jesus a seus discípulos: Vinde, comei!
 E tomou o pão e lhes deu, aleluia.
@@ -2691,6 +2701,7 @@ Por Cristo, nosso Senhor.
 ## SÁBADO NA OITAVA DA PÁSCOA
 
 ### Antífona da entrada
+Cf. Sl 104,43
 
 O Senhor fez sair com grande júbilo o seu povo,
 e seus eleitos entre gritos de alegria, aleluia.
@@ -2718,6 +2729,7 @@ Prefácio da Páscoa I (neste dia), p. 466.
 Quando se usa o Cânon Romano, dizem-se o Em Comunhão e o Aceitai, ó Pai próprios.
 
 ### Antífona da comunhão
+Gl3,27
 
 Vós todos que fostes batizados em Cristo
 vos revestistes de Cristo, aleluia.
@@ -2736,6 +2748,7 @@ Por Cristo, nosso Senhor.
 ## OU DOMINGO DA DIVINA MISERICÓRDIA
 
 ### Antífona da entrada
+1Pd 2,2
 
 Como criancinhas recém-nascidas,
 desejai o leite legítimo e puro,
@@ -2776,6 +2789,7 @@ Prefácio da Páscoa I (neste dia), p. 466.
 Quando se usa o Cânon Romano, dizem-se o Em Comunhão e o Aceitai, ó Pai próprios.
 
 ### Antífona da comunhão
+Cf. Jo 20,27
 
 Coloca aqui a tua mão e reconhece o lugar dos cravos,
 e não sejas incrédulo, mas fiel, aleluia.
@@ -2841,6 +2855,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Jo 20,19
 
 Jesus entrou e pondo-se no meio deles
 disse: A paz esteja convosco, aleluia.
@@ -2856,6 +2871,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (SEGUNDO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. Ap 19,7.6
 
 Alegremo-nos e exultemos, demos glória a Deus.
 O Senhor, nosso Deus, o Todo-poderoso passou a reinar, aleluia.
@@ -2879,6 +2895,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Cf. Lc 24,46.26
 
 Era necessário que o Cristo padecesse
 e ressuscitasse dos mortos
@@ -2898,6 +2915,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (SEGUNDO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. 5117,50; 21,23
 
 Eu vos louvarei, Senhor, entre os povos,
 e anunciarei o vosso nome aos meus irmãos, aleluia.
@@ -2921,6 +2939,7 @@ a testemunhemos pela prática das boas obras.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Cf. Jo 15,16.19
 
 Assim diz o Senhor:
 Eu vos escolhi do mundo
@@ -2939,6 +2958,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (SEGUNDO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Sl 67,8-9.20
 
 Ó Deus, quando saístes com o povo,
 caminhando à sua frente, habitando no meio deles,
@@ -2963,6 +2983,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Mt28,20
 
 Eis que estarei convosco todos os dias
 até o fim do mundo, aleluia.
@@ -2980,6 +3001,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (SEGUNDO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Ap 5,9-10
 
 Vós nos redimistes, Senhor, pelo vosso sangue,
 de todas as raças, línguas, povos e nações,
@@ -3005,6 +3027,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Rm4,25
 
 O Cristo Senhor foi entregue por causa de nossos pecados
 e foi ressuscitado para nossa justificação, aleluia.
@@ -3020,6 +3043,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (SEGUNDO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. 1Pd 2,9
 
 Povo adquirido por Deus,
 anunciai os grandes feitos
@@ -3055,6 +3079,7 @@ fazei de nós uma eterna oferenda para vós.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Cf. Jo 17,24
 
 Pai, aqueles que me destes
 estejam comigo, onde eu estou,
@@ -3075,6 +3100,7 @@ Por Cristo, nosso Senhor.
 
 ## TERCEIRO DOMINGO DA PÁSCOA
 ### Antífona da entrada
+Cf. Sl 65,1-2
 
 Aclamai a Deus, terra inteira,
 cantai salmos a seu nome,
@@ -3102,17 +3128,20 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Cf. Lc24,35
 
 Os discípulos reconheceram o Senhor Jesus
 na fração do pão, aleluia.
 
 À escolha para o ano B
+Lc24,46-47
 
 O Cristo sofrerá e ressuscitará dos mortos ao terceiro dia,
 e no seu nome serão anunciados a conversão
 e o perdão dos pecados a todas as nações, aleluia.
 
 À escolha para o ano C
+Cf. Jo21, 12-13
 
 Disse Jesus a seus discípulos: Vinde, comei!
 E tomou o pão e lhes deu, aleluia.
@@ -3153,6 +3182,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Jo 14, 27
 
 Deixo-vos a paz, a minha paz vos dou;
 mas não a dou como o mundo, diz o Senhor, aleluia.
@@ -3170,6 +3200,7 @@ Por Cristo, nosso Senhor.
 ## TERÇA-FEIRA (TERCEIRO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Ap 19,5; 12,10
 
 Louvai o nosso Deus,
 todos os seus servos e todos os que o temeis, pequenos e grandes,
@@ -3194,6 +3225,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Rm 6,8
 
 Se morremos com Cristo,
 cremos que também viveremos com ele, aleluia.
@@ -3210,6 +3242,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (TERCEIRO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Sl 70,8.23
 
 Vosso louvor é transbordante em minha boca,
 a alegria cantará sobre meus lábios, aleluia.
@@ -3252,6 +3285,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (TERCEIRO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Ex15,1-2
 
 Cantemos ao Senhor, pois fez brilhar a sua glória.
 O Senhor é minha força e meu canto,
@@ -3296,6 +3330,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (TERCEIRO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Ap 5,12
 
 O Cordeiro imolado é digno de receber
 o poder, a riqueza, a sabedoria e a força,
@@ -3336,6 +3371,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (TERCEIRO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cl 2,12
 
 Com Cristo fostes sepultados no Batismo;
 com ele também fostes ressuscitados,
@@ -3360,6 +3396,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Cf. Jo 17,20-21
 
 Pai, rogo por eles, para que sejam um em nós,
 a fim de que o mundo creia que tu me enviaste,
@@ -3376,6 +3413,7 @@ Por Cristo, nosso Senhor.
 
 ## QUARTO DOMINGO DA PÁSCOA
 ### Antífona da entrada
+Cf. Sl 32,5-6
 
 A terra está repleta da misericórdia do Senhor;
 por sua palavra os céus foram firmados, aleluia.
@@ -3442,6 +3480,7 @@ a quem destes motivo de tão grande júbilo.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Jo 20,19
 
 Jesus entrou e pondo-se no meio deles
 disse: A paz esteja convosco, aleluia.
@@ -3458,6 +3497,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (QUARTO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. Ap 19,7.6
 
 Alegremo-nos e exultemos, demos glória a Deus.
 O Senhor, nosso Deus, o Toda-poderoso passou a reinar,
@@ -3480,6 +3520,7 @@ seja causa de eterna alegria.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Cf. Lc 24,46.26
 
 Era necessário que o Cristo padecesse
 e ressuscitasse dos mortos
@@ -3499,6 +3540,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (QUARTO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Sl 17,50; 21,23
 
 Eu vos louvarei, Senhor, entre os povos,
 e anunciarei vosso nome aos meus irmãos, aleluia.
@@ -3522,6 +3564,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Cf. Jo 15,16.19
 
 Assim diz o Senhor:
 Eu vos escolhi do mundo
@@ -3540,6 +3583,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (QUARTO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Sl 67,8-9.20
 
 Ó Deus, quando saístes com o povo
 caminhando à sua frente, habitando no meio deles,
@@ -3562,6 +3606,7 @@ sejamos dignos dos sacramentos do vosso grande amor.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Mt28,20
 
 Eis que estarei convosco todos os dias
 até o fim do mundo, aleluia.
@@ -3579,6 +3624,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (QUARTO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Ap 5,9-10
 
 Vós nos redimistes, Senhor, pelo vosso sangue,
 de todas as raças, línguas, povos e nações,
@@ -3603,6 +3649,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 Antífona da comunhão O Cristo Senhor foi entregue por causa de nossos pecados
+Rm4,25
 e foi ressuscitado para nossa justificação, aleluia.
 
 ### Depois da comunhão
@@ -3616,6 +3663,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (QUARTO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. 1Pd 2,9
 
 Povo adquirido por Deus,
 anunciai os grandes feitos
@@ -3641,6 +3689,7 @@ fazei de nós uma eterna oferenda para vós.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Cf. Jo 17,24
 
 Pai, aqueles que me destes
 estejam comigo, onde eu estou,
@@ -3659,6 +3708,7 @@ Por Cristo, nosso Senhor.
 
 ## QUINTO DOMINGO DA PÁSCOA
 ### Antífona da entrada
+Cf. Sl 97,1-2
 
 Cantai ao Senhor um cântico novo,
 porque ele fez maravilhas!
@@ -3688,6 +3738,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Cf. Jo 15,1.5
 
 Eu sou a videira verdadeira
 e vós os ramos, diz o Senhor.
@@ -3729,6 +3780,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Jo 14, 27
 
 Deixo-vos a paz, a minha paz vos dou;
 mas não a dou como o mundo, diz o Senhor, aleluia.
@@ -3745,6 +3797,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (QUINTO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. Ap 19,5; 12,10
 
 Louvai o nosso Deus,
 todos os seus servos e todos os que o temeis, pequenos e
@@ -3770,6 +3823,7 @@ a quem destes motivo de tão grande júbilo.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Rm6,8
 
 Se morremos com Cristo,
 cremos que também viveremos com ele, aleluia.
@@ -3787,6 +3841,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (QUINTO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Sl 70,8.23
 
 Vosso louvor é transbordante em minha boca,
 a alegria cantará sobre meus lábios, aleluia.
@@ -3827,6 +3882,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (QUINTO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Ex 15,1-2
 
 Cantemos ao Senhor, pois fez brilhar a sua glória.
 O Senhor é minha força e meu canto,
@@ -3870,6 +3926,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (QUINTO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Ap 5,12
 
 O Cordeiro imolado é digno de receber
 o poder, a riqueza, a sabedoria e a força,
@@ -3907,6 +3964,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (QUINTO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cl 2,12
 
 Com Cristo fostes sepultados no Batismo;
 com ele também fostes ressuscitados,
@@ -3931,6 +3989,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Cf. Jo 17,20-21
 
 Pai, rogo por eles, para que sejam um em nós,
 a fim de que o mundo creia que tu me enviaste,
@@ -3947,6 +4006,7 @@ Por Cristo, nosso Senhor.
 
 ## SEXTO DOMINGO DA PÁSCOA
 ### Antífona da entrada
+Cf. Is 48,20
 
 Anunciai com gritos de alegria,
 proclamai até os confins da terra:
@@ -3973,6 +4033,7 @@ sejamos dignos dos sacramentos do vosso grande amor.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Jo 14,15-16
 
 Se me amais, guardareis os meus mandamentos, diz o Senhor.
 E eu rogarei ao Pai, e ele vos dará um outro Defensor,
@@ -4012,6 +4073,7 @@ a quem destes motivo de tão grande júbilo.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 ### Antífona da comunhão
+Jo 20,19
 
 Jesus entrou e pondo-se no meio deles
 disse: A paz esteja convosco, aleluia.
@@ -4028,6 +4090,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (SEXTO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. Ap 19,7-6
 
 Alegremo-nos e exultemos, demos glória a Deus.
 O Senhor, nosso Deus, o Toda-poderoso passou a reinar,
@@ -4051,6 +4114,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Cf. Lc 24,46.26
 
 Era necessário que o Cristo padecesse
 e ressuscitasse dos mortos
@@ -4074,6 +4138,7 @@ Nas regiões onde a Solenidade da Ascensão é transferida para o domingo seguin
 se celebra também à noite.
 
 ### Antífona da entrada
+Cf. Sl 17,50; 21,23
 
 Eu vos louvarei, Senhor, entre os povos,
 e anunciarei vosso nome aos meus irmãos, aleluia.
@@ -4097,6 +4162,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 Antífona da comunhão Assim diz o Senhor:
+Cf. Jo 15,16.19
 Eu vos escolhi do mundo
 e vos destinei para irdes e produzirdes fruto
 e o vosso fruto permaneça, aleluia.
@@ -4125,6 +4191,7 @@ Esta Missa se celebra na noite do dia que precede a Solenidade, antes ou depois 
 da Ascensão.
 
 ### Antífona da entrada
+Cf. Sl 67,33.35
 
 Reinos da terra, celebrai o nosso Deus, cantai-lhe salmos!
 Dai glória a Deus e exaltai o seu poder por sobre as nuvens,
@@ -4158,6 +4225,7 @@ Prefácio da Ascensão do Senhor, p. 471-472.
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 
 ### Antífona da comunhão
+Cf. Hb 10,12
 
 Oferecendo um único sacrifício pelos pecados,
 Cristo está sentado para sempre à direita de Deus, aleluia.
@@ -4198,6 +4266,7 @@ lf.Amém.
 
 ## MISSA DO DIA
 ### Antífona da entrada
+At 1,11
 
 Homens da Galileia,
 por que ficais aqui, parados, olhando para o céu?
@@ -4241,6 +4310,7 @@ Prefácio da Ascensão do Senhor, p. 471-472.
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 
 ### Antífona da comunhão
+Mt28,20
 
 Eis que estarei convosco todos os dias
 até o fim do mundo, aleluia.
@@ -4281,6 +4351,7 @@ desça sobre vós e permaneça para sempre.
 Nas regiões onde a Solenidade da Ascensão se celebra no domingo seguinte.
 
 ### Antífona da entrada
+Cf. Sl 67,8-9.20
 
 Ó Deus, quando saístes com o povo
 caminhando à sua frente, habitando no meio deles,
@@ -4303,6 +4374,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa, p. 466-470.
 
 ### Antífona da comunhão
+Mt28,20
 
 Eis que estarei convosco todos os dias
 até o fim do mundo, aleluia.
@@ -4319,6 +4391,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (SEXTO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Cf. Ap 5,9-10
 
 Vós nos redimistes, Senhor, pelo vosso sangue,
 de todas as raças, línguas, povos e nações,
@@ -4361,6 +4434,7 @@ Prefácio da Páscoa ou da Ascensão, p. 466-472.
 [p. 362]
 
 ### Antífona da comunhão
+Rm4,25
 
 O Cristo Senhor foi entregue por causa de nossos pecados
 e foi ressuscitado para nossa justificação, aleluia.
@@ -4376,6 +4450,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (SEXTO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. 1Pd 2,9
 
 Povo adquirido por Deus,
 anunciai os grandes feitos
@@ -4412,6 +4487,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 
 ### Antífona da comunhão
+Cf. Jo 17,24
 
 Pai, aqueles que me destes
 estejam comigo, onde eu estou,
@@ -4433,6 +4509,7 @@ Por Cristo, nosso Senhor.
 
 ## SÉTIMO DOMINGO DA PÁSCOA
 ### Antífona da entrada
+Cf. Sl 26,7-9
 
 Escutai, Senhor, a minha voz, porque vos chamo.
 Meu coração disse: Senhor, buscarei vossa face.
@@ -4460,6 +4537,7 @@ nos faça alcançar a glória do céu.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 ### Antífona da comunhão
+Jo 17,22
 
 Pai, eu te peço para que eles sejam um,
 como nós somos um, aleluia.
@@ -4479,6 +4557,7 @@ Pode-se usar a fórmula da Bênção Solene, p. 581.
 ## SEGUNDA-FEIRA (SÉTIMO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+At 1,8
 
 Recebereis o poder do Espírito Santo que descerá sobre vós,
 para serdes minhas testemunhas até os confins da terra,
@@ -4501,6 +4580,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 
 ### Antífona da comunhão
+Cf. Jo 14,18; 16,22
 
 Não vos deixarei órfãos, diz o Senhor:
 virei de novo a vós, e vosso coração se alegrará, aleluia.
@@ -4516,6 +4596,7 @@ Por Cristo, nosso Senhor.
 
 ## TERÇA-FEIRA (SÉTIMO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Ap 1,17-18
 
 Eu sou o Primeiro e o Último, aquele que vive.
 Estive morto, mas agora estou vivo para sempre, aleluia!
@@ -4540,6 +4621,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 
 Antífona da comunhão O Espírito Santo, que o Pai enviará em meu nome,
+Jo 14,26
 ele vos ensinará tudo
 e vos recordará tudo o que vos tenho dito,
 diz o Senhor, aleluia.
@@ -4556,6 +4638,7 @@ Por Cristo, nosso Senhor.
 
 ## QUARTA-FEIRA (SÉTIMO DOMINGO DA PÁSCOA)
 ### Antífona da entrada
+Cf. Sl 46,2
 
 Povos todos do universo, batei palmas,
 gritai a Deus aclamações de alegria, aleluia.
@@ -4581,6 +4664,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 
 ### Antífona da comunhão
+Jo 15,26-27
 
 Quando vier o Defensor que eu vos mandarei,
 o Espírito da Verdade, que procede do Pai,
@@ -4600,6 +4684,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (SÉTIMO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Hb4,16
 
 Aproximemo-nos, com toda a confiança, do trono da graça,
 para conseguirmos misericórdia
@@ -4625,6 +4710,7 @@ fazei de nós uma eterna oferenda para vós.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 ### Antífona da comunhão
+Jo 16,7
 
 Eu vos digo a verdade: é bom para vós que eu parta;
 se eu não for, não virá até vós o Defensor,
@@ -4643,6 +4729,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (SÉTIMO DOMINGO DA PÁSCOA)
 
 ### Antífona da entrada
+Ap 1,5-6
 
 Jesus nos ama,
 por seu sangue nos libertou dos nossos pecados
@@ -4669,6 +4756,7 @@ a vinda do Espírito Santo purifique as nossas consciências.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 Antífona da comunhão Quando vier o Espírito da Verdade,
+Jo 16,13
 ele vos conduzirá à plena verdade, diz o Senhor, aleluia.
 
 ### Depois da comunhão
@@ -4685,6 +4773,7 @@ Por Cristo, nosso Senhor.
 ## MISSA MATUTINA
 
 ### Antífona da entrada
+At 1,14
 
 Os discípulos perseveraram na oração em comum,
 junto com algumas mulheres
@@ -4709,6 +4798,7 @@ pois ele mesmo é a remissão de todos os pecados.
 Por Cristo, nosso Senhor.
 Prefácio da Páscoa ou da Ascensão, p. 466-472.
 ### Antífona da comunhão
+Jo 16,14
 
 O Espírito Santo me glorificará,
 porque receberá do que é meu
@@ -4735,6 +4825,7 @@ Pentecostes
 Esta Missa celebra-se na tarde do sábado, antes ou depois das I Vésperas do Domingo de
 Pentecostes.
 ### Antífona da entrada
+Rm5,5;cf.8,11
 
 O amor de Deus foi derramado em nossos corações
 pelo seu Espírito que habita em nós, aleluia.
@@ -4779,6 +4870,7 @@ Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 [p. 374]
 
 ### Antífona da comunhão
+Jo 7,37
 
 No último dia da festa, Jesus proclamou em voz alta:
 Se alguém tem sede, venha a mim e beba, aleluia.
@@ -4966,8 +5058,10 @@ Ide em paz e o Senhor vos acompanhe, aleluia, aleluia.
 ℟. Graças a Deus, aleluia, aleluia.
 ## MISSA DO DIA
 ### Antífona da entrada
+Cf. Sb 1,7
 
 Ou:
+Rm5,5; d. 8,11
 
 O Espírito do Senhor encheu a terra inteira;
 ele, que abrange todo o universo,
@@ -5036,6 +5130,7 @@ Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 ### Antífona da comunhão
+At 2,4.11
 
 Todos ficaram repletos do Espírito Santo
 anunciando as maravilhas de Deus, aleluia.

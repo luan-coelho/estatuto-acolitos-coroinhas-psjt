@@ -138,6 +138,7 @@ procissão até o altar, com canto (n. 6-7). Na Missa, observe-se o que foi dito
 
 Missa
 ### Antífona da entrada
+Cf. Sl 47,10-11
 
 Recebemos, Senhor, vossa misericórdia
 no meio do vosso templo.
@@ -198,6 +199,7 @@ proclamamos a vossa glória,
 cantando (dizendo) a uma só voz:
 Santo, Santo, Santo...
 ### Antífona da comunhão
+Cf. Lc 2,30-31
 
 Meus olhos viram vossa salvação
 que preparastes ante a face das nações.
@@ -476,6 +478,7 @@ princípio e fundamento visível da unidade da Igreja. A "Depositio Martyrum" (3
 "Nata/e Petri de Cathedra" a 22 de fevereiro.
 
 ### Antífona da entrada
+Lc 22,32
 
 O Senhor disse a Simão Pedro:
 Eu rezei por ti, para que tua fé não se apague.
@@ -504,6 +507,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos I, p. 498.
 
 ### Antífona da comunhão
+Cf. Mt 16,16.18
 
 Simão Pedro disse a Jesus:
 Tu és o Cristo, o Filho do Deus vivo.

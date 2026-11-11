@@ -166,6 +166,7 @@ O sonho de José, o justo
 [p. 689]
 
 ### Antífona da entrada
+Cf. Lc 12,42
 
 Eis o servo fiel e prudente,
 a quem o Senhor confiou a sua família.
@@ -197,12 +198,12 @@ Por Cristo, nosso Senhor.
 Prefácio:
 ## A MISSÃO DE SÃO JOSÉ
 
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-V. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
 
-V. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 
 Na verdade, é digno e justo,
@@ -239,6 +240,7 @@ Hosana nas alturas!
 [p. 691]
 
 ### Antífona da comunhão
+Cf. Mt 25,21
 
 Muito bem, servo bom e fiel,
 entra na alegria do teu Senhor.
@@ -292,6 +294,7 @@ Virgem Maria
 [p. 693]
 
 ### Antífona da entrada
+Hb 10,5-7
 
 Ao entrar no mundo, Cristo afirma:
 Eu vim, ó Deus, para fazer a tua vontade.
@@ -361,6 +364,7 @@ Hosana nas alturas!
 [p. 695]
 
 ### Antífona da comunhão
+Is 7,14
 
 Eis que uma virgem conceberá e dará à luz um filho;
 e lhe porá o nome de Emanuel.

@@ -11,8 +11,10 @@ manter viva, em vossa presença,
 a chama do amor.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Lc 10,42
 
 Ou:
+Mt25,6
 
 A virgem prudente escolheu a melhor parte,
 que não lhe será tirada (T.P. aleluia).
@@ -37,6 +39,7 @@ I. Para todas as categorias de santos
 A. Para vários santos
 
 ### Antífona da entrada
+Cf. Sl 144,10-11
 
 Todas as vossas obras vos glorifiquem, ó Senhor,
 e vossos santos com louvores vos bendigam;
@@ -61,7 +64,10 @@ e guardai-nos pela intercessão dos vossos santos,
 para servir dignamente ao vosso altar.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 67,4
 Ou:
+
+Lc 12,37
 
 Os justos esta o em festa na presença de Deus,
 exultam e transbordam de alegria (T.P. aleluia).
@@ -82,6 +88,7 @@ o penhor da eterna redenção.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Sl 63,11
 
 O justo se alegrará no Senhor
 e nele colocará a sua esperança;
@@ -107,6 +114,7 @@ vos seja agradável
 e nos purifique o corpo e o espírito.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jo 12,26
 
 Aquele que me serve, siga-me;
 e onde eu estiver,
@@ -120,6 +128,7 @@ concedei-nos participar dos bens eternos
 cujas primícias agora saboreamos.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Sl 91,13-14
 
 ### Coleta
 
@@ -149,6 +158,7 @@ e celebrarmos um sacrifício a vós agradável
 e a nós proveitoso.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 11,28
 
 Vinde a mim todos vós que estais cansados
 e fatigados sob o peso dos vossos fardos,
@@ -161,6 +171,8 @@ nos salve e nos confirme na luz da vossa verdade.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+
+Jr 17,7-8
 
 Bendito o homem que confia no Senhor,
 cuja esperança é o Senhor;
@@ -188,6 +200,8 @@ e nos obtenha a abundância da vossa graça.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
 
+Jo 15,9
+
 Como meu Pai me amou,
 assim também eu vos amei.
 Permanecei no meu amor, diz o Senhor (T.P. aleluia).
@@ -201,6 +215,7 @@ Por Cristo, nosso Senhor.
 B. Para um santo
 
 ### Antífona da entrada
+Cf. Sl 20,2-3
 
 Senhor, em vossa força o justo se alegra;
 quanto exulta de alegria em vosso auxílio!
@@ -226,9 +241,11 @@ concedei aos vossos fiéis
 os dons da unidade e da paz.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt16,24
 
 Ou, para aqueles que
 foram governantes:
+Mt 6,33
 
 Se alguém quer me seguir, renuncie a si mesmo,
 tome a sua cruz e me siga, diz o Senhor (T.P. aleluia).
@@ -245,6 +262,7 @@ Por Cristo, nosso Senhor.
 2.
 
 ### Antífona da entrada
+Cf. MI 2,6
 
 A lei da verdade estava em sua boca,
 e maldade não se achava em seus lábios.
@@ -270,6 +288,7 @@ Por Cristo, nosso Senhor.
 [p. 949]
 
 ### Antífona da comunhão
+Mt5,8-9
 
 Bem-aventurados os puros no coração,
 porque verão a Deus.
@@ -286,8 +305,10 @@ Por Cristo, nosso Senhor.
 II. Para monges e religiosos
 A. Para um abade
 ### Antífona da entrada
+Cf Sl 91, 1 3-14
 
 Ou:
+Cf. Sl 36,30-31
 
 O justo florescerá como a palmeira
 e crescerá como o cedro do Líbano,
@@ -318,8 +339,11 @@ Por Cristo, nosso Senhor.
 [p. 950]
 
 ### Antífona da comunhão
+Cf. Lc 12,42
 
 Ou:
+
+Mt 23,11
 
 Servo fiel e prudente,
 a quem o Senhor confiou a sua família
@@ -339,6 +363,7 @@ B. Para um monge
 ### Antífona da entrada
 
 Ou:
+Cf. Sl 70,8.23
 
 Onde irmãos reunidos glorificam a Deus,
 aí o Senhor dará a sua bênção (T.P. aleluia).
@@ -367,7 +392,9 @@ Por Cristo, nosso Senhor.
 [p. 951]
 
 ### Antífona da comunhão
+Cf. Lc 8,15
 Ou:
+Cf Sl 83,5
 
 Os que guardam a palavra de Deus
 num coração bom e generoso
@@ -383,6 +410,7 @@ vivamos com justa moderação.
 Por Cristo, nosso Senhor.
 C. Para uma monja
 ### Antífona da entrada
+Cf. 5151,10
 
 Como a oliveira verdejante na casa do Senhor,
 confio na clemência do meu Deus agora e para sempre
@@ -415,7 +443,9 @@ Por Cristo, nosso Senhor.
 [p. 952]
 
 ### Antífona da comunhão
+Cf. Sl 44,2
 Ou:
+Cf. Lc 10,42
 
 Transborda um poema do meu coração;
 vou cantar-vos, ó Rei, esta minha canção (T.P. aleluia).
@@ -433,6 +463,7 @@ Por Cristo, nosso Senhor.
 D. Para religiosos
 
 ### Antífona da entrada
+Cf. Sl 15,5
 Ou, para uma religiosa:
 Cf. Os 2,21-22
 
@@ -463,10 +494,12 @@ Por Cristo, nosso Senhor.
 [p. 953]
 
 Antífona da comunhão Em verdade vos digo:
+Cf. Mt 19,27-29
 vós que deixastes tudo e me seguistes
 recebereis cem vezes mais
 e tereis como herança a vida eterna (T.P. aleluia).
 Ou, para uma religiosa:
+Cf. Lm 3,24-25
 Minha herança é o Senhor:
 ele é bom para quem o procura (T.P. aleluia).
 
@@ -480,8 +513,10 @@ até o dia de Cristo Jesus.
 Que vive e reina pelos séculos dos séculos.
 
 ### Antífona da entrada
+Cf. Sl 23,5.6
 
 Ou:
+CL Sl 104,3"4
 
 Estes são os santos
 que receberam a bênção do Senhor,
@@ -513,7 +548,9 @@ e concedei que, livres dos impedimentos terrestres,
 tenhamos só em vós a nossa riqueza.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 33,9
 Ou:
+Mt5,3
 
 Provai e vede quão suave é o Senhor.
 Feliz o homem que tem nele o seu refúgio (T.P. aleluia).
@@ -532,8 +569,10 @@ Por Cristo, nosso Senhor.
 
 III. Para os que praticaram obras de misericórdia
 ### Antífona da entrada
+Cf. Mt 25,34.3640
 
 Ou:
+Cf. Sl 111,9
 
 Vinde, benditos do meu Pai, diz o Senhor.
 Estava doente e me visitastes.
@@ -567,7 +606,9 @@ ser confirmados, a exemplo de São N.,
 no amor a vós e ao próximo.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf.Jo 15,13
 Ou:
+Cf. Jo 13,35
 
 Ninguém tem maior amor
 do que aquele que dá a vida
@@ -597,6 +638,7 @@ IV. Para educadores
 ### Antífona da entrada
 Cf. Me 10,14
 Ou:
+Cf. Mt 5,19
 
 Deixai as crianças virem a mim, e não as impeçais;
 porque o reino de Deus pertence
@@ -623,7 +665,9 @@ e concedei que, pela participação neste mistério,
 nos tornemos testemunhas da vossa caridade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 18,3
 Ou:
+)o 8,12
 
 Se não vos converterdes,
 e não vos tornardes como crianças,
@@ -645,7 +689,9 @@ V. Para santas mulheres
 Para as santas mulheres mártires, p. 920.
 
 ### Antífona da entrada
+Cf. Pr 31,30.28
 Ou:
+Cf. Pr 31,20.27
 
 A mulher que teme o Senhor será louvada,
 seus filhos a proclamaram feliz,
@@ -680,6 +726,7 @@ na comemoração de Santa N.
 nos alcancem indulgência e salvação.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt 13,45-46
 
 O reino dos céus é como um negociante
 que procura pérolas preciosas;
@@ -697,6 +744,7 @@ demos copiosos frutos de boas obras.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Pr 14,1-2
 
 Eis a mulher sábia que edificou a sua casa
 e andou pelo caminho reto no temor do Senhor
@@ -735,6 +783,7 @@ a oferenda que, errí honra de Santa N.,
 devotamente vos apresentamos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 12,50
 
 Todo aquele que faz a vontade
 do meu Pai, que está nos céus,

@@ -3,6 +3,7 @@
 [p. 1142]
 
 Ou:
+Jo 19,34
 
 Um soldado abriu-lhe o lado com uma lança,
 e logo saiu sangue e água.
@@ -21,6 +22,7 @@ g. ESPÍRITO SANTO
 Esta Missa celebra-se com vestes sagradas de cor vermelha.
 
 ### Antífona da entrada
+Rm 5,5; cf. 8,11
 
 O amor de Deus foi derramado em nossos corações
 pelo seu Espírito que habita em nós.
@@ -74,6 +76,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. Sl 67,29-30
 
 De vosso santo templo, que está em Jerusalém,
 confirmai, ó Deus, o que fizestes por nós.
@@ -87,6 +90,7 @@ Por Cristo, nosso Senhor.
 [p. 1144]
 
 ### Antífona da entrada
+Cf. Jo 14,26; 15,26
 
 Quando vier o Espírito da verdade,
 ele vos ensinará toda a verdade, diz o Senhor.
@@ -155,6 +159,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Jo 15,26; 16,14
 
 O Espírito que procede do Pai
 me glorificará, diz o Senhor.
@@ -171,6 +176,7 @@ Por Cristo, nosso Senhor.
 [p. 1146]
 
 ### Antífona da entrada
+Lc 4,18
 
 O Espírito do Senhor está sobre mim,
 enviou-me para anunciar a boa-nova aos pobres,
@@ -205,6 +211,7 @@ santifique os dons que trazemos à vossa presença.
 Por Cristo, nosso Senhor.
 Prefácio do Espírito Santo I, p. 1143, ou II, p. 1144.
 ### Antífona da comunhão
+Cf. 51 103,30
 
 Enviai, Senhor, o vosso Espírito e tudo será criado,
 e renovareis a face da terra.

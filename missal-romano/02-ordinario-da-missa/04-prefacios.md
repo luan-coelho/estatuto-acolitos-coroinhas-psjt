@@ -166,9 +166,9 @@ Santo, Santo, Santo...
 daquelas que tenham prefácio relativo aos mistérios ou às Pessoas divinas; também nos dias de
 semana do Tempo do Natal.
 
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-V. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
 ℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
@@ -357,11 +357,11 @@ Hosana nas alturas!
 40. Este prefácio também pode ser usado na Quaresma, principalmente nos domingos, quando
 não se deve rezar outro prefácio mais apropriado.
 
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-V. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
-V. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -828,11 +828,11 @@ abaixo, p. 526.
 Este prefácio pode ser usado nos dias depois da Ascensão até o sábado que precede
 Pentecostes, nas Missas que não têm um prefácio próprio.
 
-'f. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-V. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
-V. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -909,11 +909,11 @@ Hosana nas alturas!
 
 53. Este prefácio também pode ser usado nos domingos do Tempo Comum.
 
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-V. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
-V. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -944,9 +944,9 @@ Hosana nas alturas!
 ## A SALVAÇÃO DA HUMANIDADE POR JESUS CRISTO FEITO HOMEM
 54. Este prefácio também pode ser usado nos domingos do Tempo Comum.
 
-'f. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 If Ele está no meio de nós.
-'f. Corações ao alto.
+℣. Corações ao alto.
 ij:. O nosso coração está em Deus.
 ℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
@@ -1090,11 +1090,11 @@ Hosana nas alturas!
 ## A SALVAÇÃO PELA OBEDIÊNCIA DE CRISTO
 58. Este prefácio também pode ser usado nos domingos do Tempo Comum.
 
-'f. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
 ℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
-'f. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -1237,11 +1237,11 @@ Hosana nas alturas!
 
 Este prefácio pode ser usado na Missa com Batismo.
 
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-V. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
-V. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -1546,11 +1546,11 @@ Este prefácio pode ser usado nas Missas com a celebração do Matrimônio e nos
 aniversários. Também podem ser usados outros prefácios do Matrimônio, às p. 1013, 1018,
 1022.
 
-'f. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
-'f. Corações ao alto.
+℣. Corações ao alto.
 ℟. O nosso coração está em Deus.
-'f. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação dar-vos graças,
@@ -2326,7 +2326,7 @@ Hosana nas alturas!
 76. Este prefácio deve ser usado nas Missas que não têm prefácio próprio e quando não se deve
 usar um prefácio do tempo.
 
-V. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
 ℣. Corações ao alto.
 ℟. O nosso coração está em Deus.

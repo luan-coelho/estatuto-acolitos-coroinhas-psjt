@@ -28,7 +28,9 @@ Todas as orações propostas para um homem sejam adaptadas para uma mulher mudan
 número.
 
 ### Antífona da entrada
+Cf. 5180,17
 Ou:
+Cf. Is 53,4
 
 CoLEíA
 

@@ -53,6 +53,7 @@ amanhã, consagre-se quantidade suficiente de pão nesta Missa.
 
 6.
 ### Antífona da entrada
+Cf. Gl 6,14
 
 Nós, porém, devemos gloriar-nos
 na cruz de nosso Senhor Jesus Cristo;
@@ -93,6 +94,8 @@ lava e enxuga-lhe os pés, auxiliado pelos ministros.
 
 1. Jesus, erguendo-se da ceia, jarro e bacia tomou,
 
+Cf. Jo 13,4-34
+
 lavou os pés dos discípulos, este exemplo nos deixou.
 Aos pés de Pedro inclinou-se: "Ó Mestre, não, por quem és!"
 "Não terás parte comigo se não lavar os teus pés."
@@ -126,6 +129,8 @@ mas vai andando nos caminhos do Senhor.
 para serem fielmente observados.
 5. Oxalá seja bem firme a minha vida*
 em cumprir vossa vontade e vossa lei!
+
+Cf. Jo 13,34
 
 [p. 248]
 
@@ -1088,6 +1093,7 @@ Adoramos, Senhor, vosso madeiro;
 vossa ressurreição nós celebramos.
 A alegria chegou ao mundo inteiro
 pela Cruz que nós hoje veneramos.
+Cf. Sl 66, 2-8
 - Que Deus nos dê a sua graça e sua bênção,*
 e sua face resplandeça sobre nós!
 - Que na terra se conheça o seu caminho,

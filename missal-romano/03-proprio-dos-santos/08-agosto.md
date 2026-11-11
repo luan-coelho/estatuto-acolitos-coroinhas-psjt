@@ -141,6 +141,7 @@ A Transfiguração do Senhor
 [p. 768]
 
 ### Antífona da entrada
+Cf. Mt 17,5
 
 Numa nuvem luminosa apareceu o Espírito Santo
 e a voz do Pai se fez ouvir:
@@ -208,6 +209,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. 1]0 3,2.
 
 Quando o Cristo se manifestar,
 seremos semelhantes a ele,
@@ -305,6 +307,7 @@ confirmai com a proteção da vossa graça
 aqueles que lutam em defesa da fé.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Lc 12,42
 
 Eis o servo fiel e prudente,
 aguem o Senhor confiou a sua família
@@ -385,6 +388,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Santos mártires, p. 502-503.
 
 ### Antífona da comunhão
+Cf. Jo 12,26
 
 Aquele que me serve, siga-me;
 e onde eu estiver,
@@ -471,6 +475,7 @@ Santo Antônio para cuidar dos aflitos e miseráveis. Foi canonizada pelo Papa F
 de outubro de 2019.
 
 ### Antífona da entrada
+ML 25,34-36-40
 
 Vinde, benditos do meu Pai, diz o Senhor.
 Eu estava doente e cuidastes de mim.
@@ -500,6 +505,7 @@ como vos foram agradáveis os méritos da sua vida,
 assim vos agrade o serviço do nosso culto.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 14,23
 
 Se alguém me ama, guardará a minha palavra, diz o Senhor;
 meu Pai o amará, e nós viremos
@@ -529,6 +535,7 @@ de dar sentido à vida e à morte.
 [p. 777]
 
 ### Antífona da entrada
+Mt25,3440
 
 Vinde, bendito5 do meu Pai, diz o Senhor.
 Em verdade eu vos digo que todas as vezes que fizestes isso
@@ -554,6 +561,7 @@ que, a exemplo de São Maximiliano Maria Kolbe 1
 aprendamos a vos oferecer a nossa vida.
 Por Cristo, nosso Senhor.
 • Antífona da comunhão
+Cf. ]o 15,13
 
 Ninguém tem maior amor
 do que aquele que dá a vida
@@ -619,6 +627,7 @@ Por Cristo, nosso Senhor.
 Prefácio próprio, como na Missa seguinte, p. 781.
 
 ### Antífona da comunhão
+Cf. Lc 11,27
 
 Feliz o ventre da Virgem Maria
 que trouxe o Filho do Pai eterno.
@@ -635,6 +644,7 @@ Por Cristo, nosso Senhor.
 Pode-se usar a fórmula da Bênção Solene, p. 585.
 ## MISSA DO DIA
 ### Antífona da entrada
+Cf. Ap 12,1
 
 Ou:
 
@@ -703,6 +713,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. Lc 1,48-49
 
 Desde agora as gerações hão de chamar-me de bendita.
 O Poderoso fez por mim maravilhas.
@@ -792,6 +803,7 @@ que se empenhou incansavelmente
 pela concórdia da vossa Igreja.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+)o 15,9
 
 Como meu Pai me amou,
 assim também eu vos amei.
@@ -852,6 +864,7 @@ do Cristo, é proposta como modelo e sinal de esperança para os cristãos que, 
 dignidade real do Senhor no Batismo, são chamados a reinar eternamente com ele.
 
 ### Antífona da entrada
+Cf. Sl 44,10
 
 A Rainha está à vossa direita
 com suas vestes de ouro,
@@ -877,6 +890,7 @@ que a vós se ofereceu na cruz como sacrifício sem mancha.
 Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria, p. 493-497.
 ### Antífona da comunhão
+Lc 1,45
 
 Bem-aventurada aquela que acreditou,
 porque será cumprido, o que o Senhor lhe prometeu.
@@ -933,6 +947,7 @@ Por Cristo, nosso Senhor.
 Prefácio das santas virgens e religiosos, p- 508
 
 ### Antífona da comunhão
+Fl 3,8-9
 
 Considero tudo como perda diante da vantagem suprema
 que consiste em conhecer a Cristo Jesus, meu Senhor.
@@ -961,6 +976,7 @@ messiânica: "Rabi, tu és o Filho de Deus, tu és o Rei de Israel" (Jo 1,43-51;
 do chamado de Natanael, celebraram-se as bodas de Caná.
 
 ### Antífona da entrada
+Cf. Sl 95,2-3
 
 Proclamai todos os dias a salvação de Deus,
 anunciai entre as nações a glória do Senhor.
@@ -988,6 +1004,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 
 ### Antífona da comunhão
+Lc 22,29-30
 
 Como o meu Pai me confiou o reino,
 eu também vos confio.
@@ -1107,6 +1124,7 @@ seja para nós sinal de unidade
 e vínculo de caridade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+ML 23,10 8
 
 Um só é o vosso Guia, Cristo;
 e todos vós sois irmãos, diz o Senhor.
@@ -1197,6 +1215,7 @@ Hosana nas alturas!
 [p. 794]
 
 ### Antífona da comunhão
+Jo 3, 27-30
 
 João respondeu:
 É necessário que ele cresça e eu diminua.

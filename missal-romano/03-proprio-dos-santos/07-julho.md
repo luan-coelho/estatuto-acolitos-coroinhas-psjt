@@ -14,6 +14,7 @@ Jeronimiano (séc. VI) comemora a trasladação de seu corpo para Edessa, Síria
 Turguia), no dia 3 de julho.
 
 ### Antífona da entrada
+Cf. Sl 117,2.8 2.1
 
 Vós sois o meu Deus e eu vos dou graças;
 vós sois o meu Deus e eu vos exalto:
@@ -43,6 +44,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 
 ### Antífona da comunhão
+Cf. Jo 20,27
 
 Coloca aqui a tua mão e reconhece o lugar dos cravos,
 e não sejas incrédulo, mas fiel.
@@ -153,6 +155,7 @@ Agonizante de Jesus. Superiora Geral até 1909, conduziu e promoveu a família r
 simplicidade e sabedoria. Foi canonizada em 19 de maio de 2002 pelo Papa São João Paulo II.
 
 ### Antífona da entrada
+Cf. Pr 4,18
 
 O caminho dos justos é como luz esplêndida
 que surge e cresce do amanhecer até o pleno dia.
@@ -230,6 +233,7 @@ e, no vosso servi '1 o, mereçamos alcançar
 os dons da unidade e da paz.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Lc 12,42
 
 Eis o servo fiel e prudente,
 a quem o Senhor confiou a sua família
@@ -315,6 +319,7 @@ no século XII, recolheram-se alguns eremitas com o intuito de dedicar-se dia e 
 de Deus sob o patrocínio da Bem-aventurada Virgem Maria.
 
 ### Antífona da entrada
+Cf. Sl 65,16
 
 Todos vós que a Deus temeis, vinde escutar:
 vou contar-vos todo o bem que ele me fez!
@@ -344,6 +349,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Bem·aventurada Virgem Maria I ou II, p. 493·494.
 
 ### Antífona da comunhão
+Cf. Lc 1,48-49
 
 Desde agora as gerações hão de chamar-me de bendita.
 
@@ -369,6 +375,7 @@ e nove companheiros que iam na mesma nau (31 portugueses e 8 espanhóis) foram t
 martirizados no mesmo dia ou no dia seguinte. Foram beatificados pelo Papa Pio IX em 1854.
 
 ### Antífona da entrada
+fl 2,10-ll
 
 Ao nome de Jesus, todo joelho se dobre no céu,
 na terra e abaixo da terra, e toda língua proclame:
@@ -395,6 +402,7 @@ que sustentou no martírio
 o Bem-aventurado Inácio de Azevedo e seus companheiros.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 12,24
 
 Se o grão de trigo que cai na terra não morre, fica só;
 mas, se morre, produz muito fruto.
@@ -461,6 +469,7 @@ dos Sírios, Bizantinos e Captas. O Papa Francisco, em 2016, elevou a memória l
 Maria Madalena à categoria de Festa para ressaltar a importância desta discípula fiel de Cristo,
 que demonstrou grande amor por ele e ele por ela: apóstola dos Apóstolos.
 ### Antífona da entrada
+Cf. Jo 20,17
 
 Disse o Senhor a Maria Madalena:
 Vai a meus irmãos e anuncia-lhes:
@@ -591,6 +600,7 @@ da transfiguração (Mt 17,1), da agonia no Getsêmani (Mt 26,37). Primeiro már
 Apóstolos, foi decapitado sob Herodes Agripa nos dias da Páscoa (At 12,2-3) pelo ano 44- Sua
 memória em 25 de julho é recordada pelo Martirológio Jeronimiano (séc VI)
 ### Antífona da entrada
+Cf Mt 4,18.z1
 
 Andando ao longo do mar da Galileia,
 Jesus viu Tiago, filho de Zebedeu,
@@ -666,6 +676,7 @@ e fazei que mereçamos participar da mesma bênção
 que prometestes a Abraão e à sua descendência.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 23,5
 
 Receberam a bênção do Senhor,
 e a misericórdia de Deus, seu Salvador.
@@ -685,6 +696,7 @@ imediato do sepulcro, sob a ordem daquele que aniquilou a morte. Em 2021, o Papa
 decidiu acrescentar à memória de Marta seus dois irmãos, Maria e Lázaro.
 
 ### Antífona da entrada
+Cf. Lc 10,38
 
 Jesus entrou num povoado
 e uma mulher chamada Marta
@@ -712,6 +724,7 @@ assim como vos agradou a sua generosa hospitalidade,
 também vos agrade o serviço do nosso culto.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jo 11,27
 
 Marta disse a Jesus:
 Tu és o Cristo, Filho do Deus vivo,
@@ -758,6 +771,7 @@ espiritual. Promoveu a catequese e o apostolado missionário e teve entre seus d
 Francisco Xavier.
 
 ### Antífona da entrada
+Fl 2,10-11
 
 Ao nome de Jesus, todo joelho se dobre no céu,
 na terra e abaixo da terra, e toda língua proclame:
@@ -784,6 +798,7 @@ instituídos como fonte de toda santidade,
 nos santifiquem verdadeiramente.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Lc 12,49
 
 Disse o Senhor: vim trazer fogo à terra;
 como gostaria que já estivesse aceso!

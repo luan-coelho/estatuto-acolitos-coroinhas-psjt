@@ -3,6 +3,7 @@
 [p. 1163]
 
 ### Antífona da comunhão
+Lc 22,29-30
 
 Como o meu Pai me confiou o reino,
 eu também vos confio.
@@ -48,6 +49,7 @@ Prefácio dos santos, p. 500-501.
 [p. 1164]
 
 ### Antífona da comunhão
+Mt 5,8-10
 
 Bem-aventurados os puros no coração,
 porque verão a Deus.

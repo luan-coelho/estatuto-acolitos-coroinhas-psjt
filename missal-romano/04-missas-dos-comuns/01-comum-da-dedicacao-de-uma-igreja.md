@@ -9,6 +9,7 @@ entre as Missas rituais (p. 1045-1052).
 ## NO ANIVERSÁRIO DA DEDICAÇÃO
 I. Na própria igreja dedicada
 ### Antífona da entrada
+Cf. Sl 67,36
 
 Deus em seu templo é admirável e a seu povo dá poder.
 Bendito seja o Senhor Deus, agora e sempre, amém
@@ -108,8 +109,10 @@ desça sobre vós e permaneça para sempre.
 ij'.Amém.
 II. Em outra igreja
 ### Antífona da entrada
+Cf. Ap 21,2
 
 Ou:
+Cf. Ap 21,3
 
 Diz-se o Glória.
 
@@ -186,7 +189,9 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. 1Pd 2,5
 Ou:
+Cf. Mt 21,13; Lc 11,10
 
 Como pedras vivas,
 formai um edifício espiritual,

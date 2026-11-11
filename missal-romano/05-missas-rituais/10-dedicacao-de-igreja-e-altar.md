@@ -10,7 +10,9 @@ no Natal do Senhor, na Epifania, na Ascensão, no domingo de Pentecostes, na Qua
 Cinzas, nos dias da Semana Santa e na Comemoração de todos os fiéis defuntos.
 
 ### Antífona da entrada
+Cf. Sl 67,6.7-36
 Ou:
+Cf. Sl 121,1
 
 Deus habita em seu santuário,
 reúne os fiéis em sua casa;
@@ -155,8 +157,10 @@ A assembleia aclama:
 
 Lembrai-vos, ó Pai, da vossa Igreja!
 ### Antífona da comunhão
+Cf. Mt 21,13; Lc 11,10
 
 Ou:
+Cf. Sl 127,3
 
 Minha casa será chamada casa de oração, diz o Senhor;
 nela todo aquele que pede, recebe;
@@ -209,8 +213,10 @@ domingos do Advento, da Quaresma e da Páscoa, celebra-se a Missa do dia, com ex
 oração sobre as oferendas e do Prefácio, que são intimamente vinculados ao rito de dedicação.
 
 ### Antífona da entrada
+Cf. Sl 83,10-11
 
 Ou:
+Cf. Sl 42,4
 Diz-se o Glória.
 
 Olhai, ó Deus, que sois a nossa proteção,
@@ -292,8 +298,10 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. Sl 83,4-5
 
 Ou:
+Cf. Sl 127,3
 
 O pássaro encontra abrigo
 e a andorinha um ninho para pôr os seus filhotes:

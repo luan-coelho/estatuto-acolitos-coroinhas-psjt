@@ -14,6 +14,7 @@ SOLENIDADE
 ## MISSA DA VIGÍLIA
 Esta Missa celebra-se na tarde do dia 24 de dezembro, antes ou depois das I Vésperas.
 ### Antífona da entrada
+Cf. Ex 16,6-7
 
 Hoje sabereis que o Senhor virá e nos salvará,
 e amanhã vereis a sua glória.
@@ -42,6 +43,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Natal, p. 455-457.
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 ### Antífona da comunhão
+Cf. Is 40,5
 
 Será revelada a glória do Senhor,
 e todo o universo verá a salvação do nosso Deus.
@@ -86,6 +88,7 @@ No Natal do Senhor, todos os sacerdotes podem celebrar ou concelebrar três Miss
 que sejam celebradas nas respectivas horas.
 
 ### Antífona da entrada
+Cf. Sl 2,7
 Ou:
 
 Foi assim que me falou o Senhor Deus:
@@ -121,6 +124,7 @@ Prefácio do Natal do Senhor I, p. 455.
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 
 ### Antífona da comunhão
+Cf. Jo 1,14
 
 O Verbo se fez carne, e vimos a sua glória.
 
@@ -161,6 +165,7 @@ ij'.Amém.
 ## MISSA DA AURORA
 
 ### Antífona da entrada
+Cf. Is 9,2.6; Lc 1,33
 
 Hoje a luz brilhará sobre nós,
 porque nasceu para nós o Senhor;
@@ -193,6 +198,7 @@ Prefácio do Natal, p. 455-457.
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 
 ### Antífona da comunhão
+Cf. Zc 9,9
 
 Exulta, filha de Sião,
 canta louvores, filha de Jerusalém!
@@ -236,6 +242,7 @@ desça sobre vós e permaneça para sempre.
 
 ## MISSA DO DIA
 ### Antífona da entrada
+Is 9,5
 
 Nasceu para nós um menino, foi-nos dado um filho;
 ele traz aos ombros a marca da realeza;
@@ -263,6 +270,7 @@ Prefácio do Natal, p. 455-457.
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 
 ### Antífona da comunhão
+Cf. Sl 97,3
 
 Os confins do universo contemplaram
 a salvação do nosso Deus.
@@ -309,6 +317,7 @@ nesta oitava, dia 30 de dezembro
 FESTA
 
 ### Antífona da entrada
+Lc 2,16
 
 Os pastores foram às pressas
 e encontraram Maria e José
@@ -339,6 +348,7 @@ Prefácio do Natal, p. 455-457.
 Quando se usa o Cânon Romano, diz-se o Em comunhão do Natal.
 
 Antífona da comunhão Nosso Deus foi visto na terra
+Cf. Br 3,38
 e com os homens conviveu.
 
 ### Depois da comunhão
@@ -356,6 +366,7 @@ Por Cristo, nosso Senhor.
 ## QUINTO DIA NA OITAVA DO NATAL
 
 ### Antífona da entrada
+Jo 3,16
 
 Pois Deus amou tanto o mundo,
 que deu o seu Filho unigênito,
@@ -385,6 +396,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Natal, p. 455-457Quando se usa o Cânon Romano, diz-se o Em comunhão do Natal.
 
 ### Antífona da comunhão
+Cf. Lc1,78
 
 Pela bondade e compaixão de nosso Deus,
 que sobre nós fará brilhar o Sol nascente.
@@ -404,6 +416,7 @@ Se não houver domingo dentro da oitava do Natal, celebra-se hoje a festa da Sag
 Jesus, Maria e José (cf. p. 134).
 
 ### Antífona da entrada
+Cf. Sb 18,14-15
 
 Quando um tranguilo silêncio envolvia todas as coisas
 e a noite chegava ao meio do seu curso,
@@ -432,6 +445,7 @@ Prefácio do Natal, p. 455-457.
 Quando se usa o Cânon Romano, diz-se o Em comunhão do Natal.
 
 ### Antífona da comunhão
+Jo 1,16
 
 De sua plenitude todos nós recebemos
 graça por graça.
@@ -451,6 +465,7 @@ Por Cristo, nosso Senhor.
 ## SÉTIMO DIA NA OITAVA DO NATAL
 
 ### Antífona da entrada
+Is 9,5
 
 Nasceu para nós um menino, foi-nos dado um filho;
 ele traz aos ombros a marca da realeza;
@@ -481,6 +496,7 @@ Prefácio do Natal, p. 455-457.
 Quando se usa o Cânon Romano, diz-se o Em comunhão do Natal.
 
 ### Antífona da comunhão
+1)0 4,9
 
 Deus enviou o seu Filho único ao mundo,
 para que tenhamos vida por meio dele.
@@ -502,6 +518,7 @@ Por Cristo, nosso Senhor.
 ### Antífona da entrada
 
 Ou:
+Cf. Is 9,2.6; Lc 1,33
 
 Salve, santa Mãe,
 vós destes à luz o Rei
@@ -538,6 +555,7 @@ Prefácio da Bem-aventurada Virgem Maria I (e na maternidade), p. 493.
 Quando se usa o Cânon Romano, diz-se o Em comunhão do Natal.
 
 Antífona da comunhão Jesus Cristo é o mesmo ontem e hoje
+Hb 13,8
 e por toda a eternidade.
 
 [p. 139]
@@ -577,6 +595,7 @@ propostos nas p. 146-157.
 
 ## SEGUNDO DOMINGO DEPOIS DO NATAL
 ### Antífona da entrada
+Cf. Sb 18,14-15
 
 Quando um tranquilo silêncio envolvia todas as coisas
 e a noite chegava ao meio do seu curso,
@@ -607,6 +626,7 @@ Por Cristo, nosso Senhor.
 Prefácio do Natal, p. 455-457-
 
 ### Antífona da comunhão
+Cf. Jo 1,12
 
 A todos que o acolheram,
 deu-lhes o poder
@@ -640,6 +660,7 @@ Esta Missa celebra-se na tarde do dia que precede a Solenidade, ou antes ou depo
 I Vésperas da Epifania.
 
 ### Antífona da entrada
+Cf. Br 5,5
 
 Levanta-te, Jerusalém, e olha para o oriente,
 e vê teus filhos reunidos do nascer ao pôr do sol.
@@ -669,6 +690,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Epifania do Senhor, p. 458.
 
 ### Antífona da comunhão
+Cf. Ap 21,23
 
 A claridade de Deus iluminou a cidade santa de Jerusalém
 e os povos andavam em sua luz.
@@ -712,6 +734,7 @@ ij>.Amém.
 ## MISSA DO DIA
 
 ### Antífona da entrada
+Cf. MI 3,1; 1Cr 29,12
 
 Eis que vem o Senhor dos senhores,
 em suas mãos, o reino, o poder e o império.
@@ -743,6 +766,7 @@ Prefácio da Epifania do Senhor, p. 458.
 Quando se usa o Cânon Romano, diz-se o Em comunhão próprio.
 
 Antífona da comunhão Vimos sua estrela no Oriente,
+Cf. Mt 2,2
 e viemos com presentes adorar o Senhor.
 
 ### Depois da comunhão
@@ -832,6 +856,7 @@ Antes da Solenidade da Epifania: Prefácio do Natal (p. 455-457); depois da Sole
 Epifania: Prefácio da Epifania (p. 458) ou do Natal (p. 455-457).
 
 ### Antífona da comunhão
+Jo 1,14
 
 Contemplamos a sua glória,
 glória que recebe do Pai como Filho unigênito,
@@ -885,6 +910,7 @@ Por Cristo, nosso Senhor.
 Antes da Solenidade da Epifania: Prefácio do Natal (p. 455-457); depois da Solenidade da
 Epifania: Prefácio da Epifania (p. 458) ou do Natal (p. 455-457).
 ### Antífona da comunhão
+Cf. Ef 2,4; Rm 8,3
 
 Pelo imenso amor com que nos amou,
 Deus mandou-nos o seu Filho
@@ -907,6 +933,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA (SEGUNDO DOMINGO DEPOIS DO NATAL)
 
 ### Antífona da entrada
+Is 9,1
 
 O povo que andava na escuridão viu uma grande luz;
 para os que habitavam nas sombras da morte,
@@ -943,6 +970,7 @@ Antes da Solenidade da Epifania: Prefácio do Natal (p. 455-457); depois da Sole
 Epifania: Prefácio da Epifania (p. 458) ou do Natal (p. 455-457).
 
 Antífona da comunhão A vida, que estava no Pai, manifestou-se
+Cf. 1)0 1,2
 e apareceu a nós.
 
 [p. 151]
@@ -960,6 +988,7 @@ Por Cristo, nosso Senhor.
 ## QUINTA-FEIRA (SEGUNDO DOMINGO DEPOIS DO NATAL)
 
 ### Antífona da entrada
+Cf. Jo 1,1
 
 No princípio e antes dos séculos o Verbo era Deus,
 e dignou-se nascer como Salvador do mundo.
@@ -997,6 +1026,7 @@ Antes da Solenidade da Epifania: Prefácio do Natal (p. 455-457); depois da Sole
 Epifania: Prefácio da Epifania (p. 458) ou do Natal (p. 455-457).
 
 ### Antífona da comunhão
+Jo 3,16
 
 Pois Deus amou tanto o mundo,
 que deu o seu Filho unigênito,
@@ -1017,6 +1047,7 @@ Por Cristo, nosso Senhor.
 ## SEXTA-FEIRA (SEGUNDO DOMINGO DEPOIS DO NATAL)
 
 ### Antífona da entrada
+Cf. Sl 111,4
 
 Para os retos de coração
 surgiu nas trevas uma luz:
@@ -1055,6 +1086,7 @@ Antes da Solenidade da Epifania: Prefácio do Natal (p. 455-457); depois da Sole
 Epifania: Prefácio da Epifania (p. 458) ou do Natal (p. 455-457).
 
 ### Antífona da comunhão
+1)0 4,9
 
 Foi assim que o amor de Deus se manifestou entre nós:
 Deus enviou o seu Filho único ao mundo,
@@ -1076,6 +1108,7 @@ Por Cristo, nosso Senhor.
 
 ## SÁBADO (SEGUNDO DOMINGO DEPOIS DO NATAL)
 ### Antífona da entrada
+Gl4,4-5
 
 Deus enviou o seu Filho, nascido de uma mulher,
 para que todos recebêssemos a filiação adotiva.
@@ -1114,6 +1147,7 @@ Antes da Solenidade da Epifania: Prefácio do Natal (p. 455-457); depois da Sole
 Epifania: Prefácio da Epifania (p. 458) ou do Natal (p. 455-457).
 
 ### Antífona da comunhão
+Jo1,16
 
 De sua plenitude todos nós recebemos
 graça por graça.
@@ -1137,6 +1171,7 @@ Quando a Solenidade da Epifania é transferida para o domingo, dia 7 ou 8 de jan
 Batismo do Senhor celebra-se na segunda-feira seguinte.
 
 ### Antífona da entrada
+Cf. Mt 3,16-17
 
 Batizado o Senhor, os céus se abriram
 e, como uma pomba, o Espírito pairou sobre ele.
@@ -1214,6 +1249,7 @@ Santo, Santo, Santo...
 [p. 160]
 
 ### Antífona da comunhão
+Cf. )o 1,32-34
 
 Eis aquele de quem João dizia:
 Eu vi, e dou testemunho:

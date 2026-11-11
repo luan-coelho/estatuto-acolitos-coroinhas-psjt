@@ -9,6 +9,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. Mt 25,21
 
 Muito bem, servo bom e fiel,
 entra na alegria do teu Senhor.
@@ -28,6 +29,7 @@ Se for oportuno, também pode ser celebrada a Missa da Solenidade, como no dia 1
 Esta Missa celebra-se com vestes sagradas de cor vermelha.
 
 ### Antífona da entrada
+Jo 15,16
 
 Não fostes vós que me escolhestes, diz o Senhor,
 mas fui eu que vos escolhi e vos designei

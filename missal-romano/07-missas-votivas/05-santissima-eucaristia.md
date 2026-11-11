@@ -3,6 +3,7 @@
 [p. 1137]
 
 ### Antífona da comunhão
+Jo 12,32
 
 E eu, quando for elevado da terra, diz o Senhor,
 atrairei todos a mim.
@@ -18,6 +19,7 @@ Vós que viveis e reinais pelos séculos dos séculos.
 Esta Missa celebra-se com vestes sagradas de cor branca.
 
 ### Antífona da entrada
+Cf. Sl 77,23-25
 
 O Senhor ordenou às nuvens lá dos céus,
 e as comportas das alturas fez abrir;

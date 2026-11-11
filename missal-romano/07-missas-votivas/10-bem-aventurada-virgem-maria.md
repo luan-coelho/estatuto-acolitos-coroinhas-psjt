@@ -10,6 +10,7 @@ Tempo litúrgico.
 
 Bem-aventurada Virgem Maria, Mãe da Igreja
 ### Antífona da entrada
+Cf. At 1,14
 
 Os discípulos perseveraram unânimes em oração
 com Maria, a Mãe de Jesus.
@@ -80,8 +81,11 @@ Santo, Santo, Santo...
 [p. 1149]
 
 ### Antífona da comunhão
+Cf. Jo 2,1.11
 
 Ou:
+
+Cf. Jo 19,26-27
 
 Houve um casamento em Caná da Galileia,
 e a mãe de Jesus estava lá.
@@ -103,6 +107,7 @@ Por Cristo, nosso Senhor.
 
 O Santíssimo Nome de Maria
 ### Antífona da entrada
+Cf. Jd 13,18-19
 
 O Senhor Deus vos abençoou, Virgem Maria,
 mais que a todas as mulheres da terra.
@@ -145,6 +150,7 @@ Que vive e reina pelos séculos dos séculos.
 Prefácio da Bem-aventurada Virgem Maria, p. 493-497.
 
 ### Antífona da comunhão
+Cf. Lc 1,26-27
 
 O anjo Gabriel foi enviado por Deus a uma virgem,
 e o nome da virgem era Maria.
@@ -162,6 +168,7 @@ Por Cristo, nosso Senhor.
 
 Santa Maria, Rainha dos Apóstolos
 ### Antífona da entrada
+Cf. At 1,14
 
 Os discípulos perseveraram unânimes em oração
 com Maria, a Mãe de Jesus.

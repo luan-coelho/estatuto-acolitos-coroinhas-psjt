@@ -6,6 +6,7 @@
 Esta Missa celebra-se com vestes sagradas de cor branca.
 
 ### Antífona da entrada
+Cf. Sl 102,20
 
 Bendizei ao Senhor, todos os seus anjos,
 poderosos executores de suas ordens,

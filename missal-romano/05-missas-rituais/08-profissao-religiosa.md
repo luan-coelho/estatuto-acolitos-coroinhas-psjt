@@ -12,6 +12,7 @@ mudando-se o número.
 1. Na primeira profissão religiosa
 
 ### Antífona da entrada
+Cf. Sl 39,8-9
 
 Eis que venho, Senhor, para fazer vossa vontade.
 Meu Deus, é isto que eu quero;
@@ -39,6 +40,7 @@ se transformem em abundantes frutos.
 Por Cristo, nosso Senhor.
 Prefácio próprio (p. 1038).
 ### Antífona da comunhão
+Mc3,35
 
 Quem faz a vontade de Deus,
 esse é meu irmão, minha irmã e minha mãe,
@@ -57,6 +59,7 @@ Por Cristo, nosso Senhor.
 2. Na profissão perpétua
 
 ### Antífona da entrada
+Cf. Sl 121,1-2
 
 Que alegria, quando ouvi que me disseram:
 Vamos à casa do Senhor!
@@ -247,6 +250,7 @@ A assembleia aclama:
 
 Lembrai-vos, ó Pai, da vossa Igreja!
 ### Antífona da comunhão
+Gl 2,19-20
 
 Com Cristo, eu fui pregado na cruz.
 Eu vivo, mas não eu, é Cristo que vive em mim
@@ -289,6 +293,7 @@ Pai, e Filho, e Espírito tic Santo.
 WAmém.
 
 ### Antífona da entrada
+Cf. Sl 65,13-14
 
 Em vossa casa entrarei com sacrifícios
 e cumprirei todos os votos que vos fiz,
@@ -322,6 +327,7 @@ Que vive e reina pelos séculos dos séculos.
 Prefácio e intercessões próprios (p. 1038-1041).
 
 Antífona da comunhão Provai e vede quão suave é o Senhor.
+Cf. Sl 33,9
 Feliz o homem que tem nele o seu refúgio (T.P. aleluia)!
 
 ### Depois da comunhão

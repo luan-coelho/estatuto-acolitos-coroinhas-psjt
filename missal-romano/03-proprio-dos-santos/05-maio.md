@@ -13,6 +13,7 @@ salvação (cf. GS 34). Pio XII, em 1955, instituiu esta memória litúrgica no 
 trabalhadores, universalmente celebrada a 1 º de maio.
 
 ### Antífona da entrada
+Cf. Sl 127,1-2
 
 Feliz és tu se temes o Senhor
 e trilhas seus caminhos!
@@ -84,6 +85,7 @@ Hosana nas alturas!
 [p. 708]
 
 ### Antífona da comunhão
+Cf. Cl 3,17
 
 Tudo que fizerdes, por palavras ou por obras,
 fazei-o em nome do Senhor,
@@ -187,6 +189,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 
 ### Antífona da comunhão
+Cf. J o 14,8-9
 
 Senhor, mostra-nos o Pai
 e isto nos basta.
@@ -286,6 +289,7 @@ e Pentecostes, o número doze que simboliza o novo Israel convocado dentre todos
 (At 1,15-26). Seu nome aparece na segunda relação dos santos do Cânon Romano.
 
 ### Antífona da entrada
+Jo 15,16
 
 Não fostes vós que me escolhestes, diz o Senhor,
 mas fui eu que vos escolhi e vos designei,
@@ -316,6 +320,8 @@ Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 
 ### Antífona da comunhão
+
+Jo 15,12
 
 Este é o meu mandamento:
 amai-vos uns aos outros,
@@ -480,6 +486,7 @@ formas de arte e de cultura. Catequista e guia espiritual de extraordinário tal
 torno de si uma sensação de alegria que brotava de sua união com Deus e de seu bom humor.
 
 ### Antífona da entrada
+Rm 5,5, cf. 8,11
 
 O amor de Deus foi derramado em nossos corações
 pelo seu Espírito que habita em nós (T.P. aleluia).
@@ -504,6 +511,7 @@ sempre nos dediquemos com alegria
 e ao serviço do próximo.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 15,9
 
 Como meu Pai me amou,
 assim também eu vos amei.
@@ -570,6 +578,7 @@ se cumpriram. João que estremece no seio materno inicia desde já sua missão d
 calendário litúrgico leva em conta a narração evangélica que coloca a Visitação no período dos
 três meses entre a Anunciação e o nascimento do Batista (Lc 1,56).
 ### Antífona da entrada
+Cf. Sl 65,16
 
 Todos vós que a Deus temeis, vinde escutar:
 vou contar-vos todo o bem que ele me fez! (T.P. aleluia).
@@ -596,6 +605,7 @@ da Santa Mãe do vosso Filho.
 Que vive e reina pelos séculos dos séculos.
 Prefácio da Bem-aventurada Virgem Maria II, p. 494.
 ### Antífona da comunhão
+Cf. Lc 1,48-49
 
 Desde agora as gerações hào de chamar-me de bendita.
 O Poderoso fez por mim maravilhas
@@ -623,6 +633,7 @@ a celebração desta memória para toda a Igreja, inserindo-a no Calendário Rom
 segunda-feira após Pentecostes.
 
 ### Antífona da entrada
+Cf. At 1,14
 
 Os discípulos perseveraram unânimes em oração
 com Maria, a Mãe de Jesus.
@@ -697,8 +708,11 @@ Santo, Santo, Santo...
 [p. 722]
 
 ### Antífona da comunhão
+Jo 2,1.11
 
 Ou:
+
+Cf. Jo 19,26-27
 
 Houve um casamento em Caná da Galileia.
 A mãe de Jesus estava presente.
@@ -728,6 +742,7 @@ profundidade. Maria, que guarda os fatos e as palavras do Senhor meditando-os em
 que esçUta e testemunha a mensagem do Senhor (cf. Lc 11,28).
 
 ### Antífona da entrada
+Cf. Sl 12,6
 
 ### Coleta
 
@@ -755,6 +770,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria I (E na memória), p. 493 ou II, p. 494.
 
 ### Antífona da comunhão
+Lc 2,19
 
 Maria guardava todos estes fatos
 e meditava sobre eles em seu coração.

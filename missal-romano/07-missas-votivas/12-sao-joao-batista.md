@@ -19,6 +19,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. Sl 137,1
 
 Perante os vossos Anjos vou cantar-vos, ó meu Deus!
 
@@ -34,6 +35,7 @@ dia 02 de outubro (p. 817-818).
 ## 12. SÃO JOÃO BATISTA
 Esta Missa celebra-se com vestes sagradas de cor branca.
 ### Antífona da entrada
+Lc 1,15.14
 
 Ele será grande diante do Senhor;
 desde o ventre de sua mãe será repleto do Espírito Santo,

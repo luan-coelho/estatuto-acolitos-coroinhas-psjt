@@ -3,6 +3,7 @@
 [p. 1133]
 
 ### Antífona da comunhão
+Gl4,6
 
 Porque sois filhos,
 Deus enviou aos vossos corações o Espírito do seu Filho,
@@ -23,8 +24,10 @@ Esta Missa, em que se usam vestes sagradas de cor branca, não pode ser celebrad
 da Páscoa.
 
 ### Antífona da entrada
+Cf. Jr 31,3; 1)0 2,2
 
 Ou:
+Cf. Sl 88,2
 
 ### Coleta
 

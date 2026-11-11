@@ -161,11 +161,11 @@ O povo:
 
 )1. O Senhor esteja convosco.
 
-V. Corações ao alto.
+℣. Corações ao alto.
 
 Ele está no meio de nós.
 
-V. Demos graças ao
+℣. Demos graças ao
 
 ℟. o nosso coração está em Deus.
 

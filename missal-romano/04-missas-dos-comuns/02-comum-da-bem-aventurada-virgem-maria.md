@@ -53,6 +53,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria I (nas Missas votivas: E na veneração), p. 493 ou II, III, IV
 
 ### Antífona da comunhão
+Cf. Lc 11,27
 
 Feliz o ventre da Virgem Maria
 que trouxe o Filho do Pai eterno.
@@ -97,6 +98,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria I (nas Missas votivas: E na veneração), p. 493 ou II,
 III, IV e V (p. 494-497).
 ### Antífona da comunhão
+Cf. Lc 1,49
 
 O Poderoso fez em mim maravilhas
 e Santo é o seu nome!
@@ -109,6 +111,7 @@ nos gloriemos com a plenitude da vossa graça
 e sintamos crescer continuamente em nós a salvação.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Jt 13,18-19
 
 ### Coleta
 
@@ -138,6 +141,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria I (nas Missas votivas: E na veneração), p. 493 ou II,
 III, IV e V (p. 494-497).
 ### Antífona da comunhão
+Cf. Lc 1,48
 
 Desde agora as gerações hão de chamar-me de bendita
 pois ele viu a pequenez de sua serva.
@@ -152,6 +156,7 @@ e recebido no sacramento.
 Ele, que vive e reina pelos séculos dos séculos.
 
 ### Antífona da entrada
+Cf. Sl 44,13.15.16
 
 Os grandes do povo vos pedem favores;
 virgens amigas vos formam cortejo;
@@ -196,6 +201,7 @@ mereçamos com ela participar do vosso amor eterno.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Lc 1,28-42
 
 Ave, Maria, cheia de graça, o Senhor é convosco;
 bendita sois vós entre as mulheres
@@ -224,6 +230,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria I (nas Missas votivas: E na veneração), p. 493 ou II,
 III, IV e V (p. 494-497).
 ### Antífona da comunhão
+Cf. Sl 86,3; Lc 1,49
 
 Coisas gloriosas dizem de vós, ó Virgem Maria,
 porque o Poderoso fez em vós maravilhas.
@@ -266,6 +273,7 @@ Prefácio da Bem-aventurada Virgem Maria I (nas Missas votivas: E na veneração
 III, IV e V (p. 494-497)
 
 ### Antífona da comunhão
+Cf. Sl 44,3
 
 Vossos lábios espalham a graça, o encanto,
 porque Deus para sempre vos deu sua bênção!
@@ -277,6 +285,7 @@ a exemplo da Bem-aventurada Virgem Maria;
 com ela, vos exaltemos com sincero louvor.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Lc 1,47-48
 
 O meu espírito exulta em Deus, meu Salvador,
 porque o Senhor olhou para a humildade de sua serva.
@@ -303,6 +312,7 @@ Prefácio da Bem-aventurada Virgem Maria I (nas Missas votivas: E na veneração
 III, IV e V (p. 494-497).
 
 ### Antífona da comunhão
+Lc 2,19
 
 Maria guardava todos esses fatos
 e meditava sobre eles em seu coração.
@@ -346,6 +356,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria I (nas Missas votivas: E na veneração), p. 493 ou II,
 III, IV e V (p. 494-497).
 ### Antífona da comunhão
+Cf. Lc 1,48
 
 Pois ele viu a pequenez de sua serva,
 desde agora as gerações hão de chamar-me de bendita.
@@ -360,8 +371,10 @@ mereçamos saborear sempre mais os frutos da vossa redenção.
 Por Cristo, nosso Senhor.
 II. No Tempo do Advento
 ### Antífona da entrada
+Cf. Is 45,8
 
 Ou:
+Cf. Lc 1,30-32
 
 ### Coleta
 
@@ -406,6 +419,7 @@ Ele, que vive e reina pelos séculos dos séculos.
 Prefácio da Bem-aventurada Virgem Maria I, p. 493 ou II, p. 494. Pode-se dizer também o
 Prefácio do Advento II ou IIA, p. 453-454.
 ### Antífona da comunhão
+Cf. Is 7,14
 
 A Virgem conceberá e dará à luz um filho;
 e ele será chamado Emanuel, Deus conosco.
@@ -464,6 +478,7 @@ Que vive e reina pelos séculos dos séculos.
 Prefácio da Bem-aventurada Virgem Maria I, p. 493 ou II, p. 494.
 
 ### Antífona da comunhão
+Cf. Lc 11,27
 
 Feliz o ventre da Virgem Maria
 que trouxe o Filho do Pai eterno.
@@ -480,6 +495,7 @@ sempre nos tornem participantes da divindade de vosso Filho.
 Que vive e reina pelos séculos dos séculos.
 IV. No Tempo Pascal
 ### Antífona da entrada
+Cf. Sl 29,12
 
 Transformastes o meu pranto em uma festa,
 meus farrapos em adornos de alegria, aleluia!

@@ -15,6 +15,7 @@ Por Cristo, nosso Senhor.
 Esta Missa celebra-se com vestes sagradas de cor vermelha.
 
 ### Antífona da entrada
+Cf. Ap 5,9-10
 
 Vós nos redimistes, Senhor, pelo vosso sangue,
 de todas as raças, línguas, povos e nações,

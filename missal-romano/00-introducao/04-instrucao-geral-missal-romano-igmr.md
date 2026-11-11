@@ -109,6 +109,7 @@ Enc. Mysterium Fidei, 3 de setembro de 1965: AAS
 junho de 1968, n. 24-26: AAS 60 (1968) p. 442-443;
 S. CONGREG. DOS RITOS, Jnstr. Eucharisticum
 Mysterium, de 25 de maio de 1967, n. 3f, 9: AAS 59
+(1967) p. 543,547.
 Cf. CONCÍLIO DE TRENTO, Sessão Xlll, u de outubro de 1551: DS 1635-1661.
 Cf. CONCÍLIO VATICANO II,Decreto sobre o ministério e a vida dos Presbíteros, Presbyterorum Ordinis,
 
@@ -386,6 +387,7 @@ Decreto sobre o ministério e a vida dos Presbíteros,
 Presbyterorum Ordinis, n. 5.
 Cf. CONCÍLIO VATICANO li, Constituição sobre a
 Sagrada Liturgia, Sacrosanctum Concilium, n. 14, 19,
+26, 28, 30.
 Cf. ibidem, n. 47.
 Cf. ibidem, n. 14.
 
@@ -4351,6 +4353,7 @@ Sagrada Liturgia, Sacrosanctum Concilium, n. 37-40.
 Cf. CONGREG. PARA O CULTO DIVINO E A
 DISCIPLINA DOS SACRAMENTOS, Instr. Varietates
 Legitimae, de 25 de janeiro de 1994, n. 54, 62-69: AAS
+87 (1995) p. 308-309, 311-313.
 •58 Cf. ibidem, n. 66-68: AAS 87 (1995) p. 313.
 •59 Cf. ibidem, n. 26-27: AAS 87 (1995) p. 298-299.
 

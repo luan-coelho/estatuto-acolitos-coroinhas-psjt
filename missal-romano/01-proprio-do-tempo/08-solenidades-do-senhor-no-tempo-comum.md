@@ -80,6 +80,7 @@ Hosana nas alturas!
 [p. 419]
 
 ### Antífona da comunhão
+Gl4,6
 
 Porque sois filhos,
 Deus enviou aos nossos corações o Espírito do seu Filho,
@@ -102,6 +103,7 @@ O uinta-feira depois da Santíssima Trindade
 SOLENIDADE
 Onde a Solenidade do Santíssimo Corpo e Sangue de Cristo não for dia de preceito na quinta-feira, ela será celebrada, como no seu dia próprio, no domingo depois da Santíssima Trindade.
 ### Antífona da entrada
+Cf. Sl 80,17
 
 O Senhor os alimentou com a flor do trigo
 e com o mel do rochedo os saciou.
@@ -129,6 +131,7 @@ místicamente simbolizados por estas oferendas.
 Por Cristo, nosso Senhor.
 Prefácio da Sanlíssima Eucaristia II ou l, p. 486-487.
 ### Antífona da comunhão
+Jo 6,56
 
 Quem come a minha carne e bebe o meu sangue,
 permanece em mim e eu nele, diz o Senhor.
@@ -156,6 +159,7 @@ Sexta-feira após o 2 º domingo depois de Pentecostes
 SOLENIDADE
 
 ### Antífona da entrada
+Cf. Sl 32,11.19
 
 Os desígnios do Coração do Senhor
 perduram de geração em geração,
@@ -227,8 +231,11 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Jo 7,37-38
 
 Ou:
+
+Jo 19,34
 
 Assim diz o Senhor;
 Se alguém tem sede, venha a mim e beba.
@@ -257,6 +264,7 @@ NOSSO SENHOR JESUS CRISTO,
 SOLENIDADE
 
 ### Antífona da entrada
+Ap 5,12; 1,6
 
 O Cordeiro imolado é digno de receber
 o poder, a riqueza, a sabedoria e a força,
@@ -267,7 +275,7 @@ Diz-se o Glória.
 
 ### Coleta
 Deus eterno e todo-poderoso,
-que guiscstcs restaurar todas as coisas
+que quisestes restaurar todas as coisas
 em vosso amado Filho, Rei do universo,
 concedei benigno que todas as criaturas,
 libertas da escravidão,
@@ -294,10 +302,10 @@ Prefácio:
 ℣. O Senhor esteja convosco.
 ℟. Ele está no meio de nós.
 
-'f. Corações ao alto.
+℣. Corações ao alto.
 
-S,. O nosso coração está em Deus.
-V. Demos graças ao Senhor, nosso Deus.
+℟. O nosso coração está em Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 ℟. É nosso dever e nossa salvação.
 Na verdade, é digno e justo,
 é nosso dever e salvação
@@ -332,6 +340,7 @@ Hosana nas alturas!
 [p. 427]
 
 ### Antífona da comunhão
+Cf. Sl 28,10-11
 
 O Senhor em seu trono reinará para sempre;
 o Senhor abençoará o seu povo na paz.

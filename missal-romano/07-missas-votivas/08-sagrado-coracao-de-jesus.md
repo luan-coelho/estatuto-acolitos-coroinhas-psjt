@@ -19,6 +19,7 @@ Que vive e reina pelos séculos dos séculos.
 Esta Missa celebra-se com vestes sagradas de cor branca.
 
 ### Antífona da entrada
+Cf. Sl 32,11.19
 
 Os desígnios do Senhor são para sempre
 para da morte libertar as suas vidas
@@ -75,6 +76,8 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+
+Jo 7,37-38
 
 Assim diz o Senhor:
 Se alguém tem sede, venha a mim e beba.

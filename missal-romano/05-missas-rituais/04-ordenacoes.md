@@ -10,7 +10,9 @@ cuja paixão nos abriu as portas do paraíso,
 por vossa graça, conduza vosso servo N. ao prêmio eterno.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 6,54
 Ou:
+Cl 1,24
 
 Quem come a minha carne e bebe o meu sangue,
 tem a vida eterna, diz o Senhor;
@@ -38,6 +40,7 @@ celebra-se a Missa do dia. As vestes sagradas serão da cor da Missa celebrada, 
 
 Na Ordenação de um Bispo
 ### Antífona da entrada
+Cf. Lc 4,18
 
 Diz-se o Glória.
 
@@ -269,6 +272,7 @@ se unem à nossa oferta,
 o povo que vos pertence
 e aqueles que vos procuram de coração sincero.
 ### Antífona da comunhão
+Jo 17,17-18
 
 Pai santo, consagra-os na verdade.
 Como tu me enviaste ao mundo,
@@ -360,6 +364,7 @@ Pai+ e Filho+ e Espírito ✠ Santo.
 ℟. Amém.
 Na ordenação de vários Bispos
 ### Antífona da entrada
+Cf. Lc 4,18
 
 O Espírito do Senhor repousa sobre mim;
 ele me consagrou com a unção,
@@ -543,6 +548,8 @@ e aqueles que vos procuram de coração sincero.
 
 ### Antífona da comunhão
 
+Jo 17,17-18
+
 Pai santo, consagra-os na verdade.
 Como tu me enviaste ao mundo,
 assim também eu os enviei ao mundo, diz o Senhor
@@ -637,6 +644,7 @@ celebra-se a Missa do dia. As vestes sagradas serão da cor da Missa celebrada, 
 
 Na Ordenação de vários presbíteros
 ### Antífona da entrada
+]r 3,15
 
 Diz-se o Glória.
 
@@ -816,6 +824,7 @@ ij'..Amém.
 
 Na Ordenação de um presbítero
 ### Antífona da entrada
+Cf. Jr 3,15
 Diz-se o Glória.
 
 Eu vos darei pastores segundo o meu coração,
@@ -1000,6 +1009,7 @@ celebra-se a Missa do dia. As vestes sagradas serão da cor da Missa celebrada, 
 
 Na Ordenação de vários diáconos
 ### Antífona da entrada
+Jo 12,26
 
 Se alguém me guer servir, siga-me,
 e onde eu estou estará também o meu servo,
@@ -1134,6 +1144,7 @@ se unem à nossa oferta,
 o povo que vos pertence
 e aqueles que vos procuram de coração sincero.
 ### Antífona da comunhão
+Mt 20,28
 
 O Filho do homem não veio para ser servido,
 mas para servir e dar a sua vida
@@ -1178,6 +1189,7 @@ Pai + e Filho + e Espírito + Santo.
 
 Na Ordenação de um diácono
 ### Antífona da entrada
+Jo 12,26
 
 Se alguém me quer servir, siga-me,
 e onde eu estou estará também o meu servo,
@@ -1313,6 +1325,7 @@ se unem à nossa oferta,
 o povo que vos pertence
 e aqueles que vos procuram de coração sincero.
 ### Antífona da comunhão
+Mt20,28
 
 O Filho do homem não veio para ser servido,
 mas para servir e dar a sua vida
@@ -1360,6 +1373,7 @@ da Quaresma e da Páscoa, um dia da Oitava da Páscoa ou uma festa de Apóstolos
 celebra-se a Missa do dia. As vestes sagradas serão da cor da Missa celebrada, ou branca ou festiva.
 
 ### Antífona da entrada
+Jo 12,26
 
 Se alguém me quer servir, siga-me,
 e onde eu estou estará também o meu servo,
@@ -1495,6 +1509,7 @@ se unem à nossa oferta,
 o povo que vos pertence
 e aqueles que vos procuram de coração sincero.
 ### Antífona da comunhão
+Jo 17,17-18
 
 Pai santo, consagra-os na verdade.
 Como tu me enviaste ao mundo,

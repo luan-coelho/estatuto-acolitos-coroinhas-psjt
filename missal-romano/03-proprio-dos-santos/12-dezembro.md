@@ -12,6 +12,7 @@ com as grandes culturas orientais, adaptando-o, com douto sentido apostólico, �
 várias populações da Índia e do Japão. Faleceu quando chegava para difundir a mensagem de
 Cristo na China.
 ### Antífona da entrada
+Cf. Sl 17,50; 21,23
 
 Eu vos louvarei, Senhor, entre os povos,
 e anunciarei o vosso nome aos meus irmãos.
@@ -36,6 +37,7 @@ dando testemunho eficaz do Evangelho,
 corramos com nossos irmãos e irmãs ao vosso encontro.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt10,27
 
 O que vos digo na escuridão, dizei-o à luz do dia;
 o que escutais ao pé do ouvido,
@@ -133,6 +135,7 @@ que iluminou Santo Ambrósio
 para difundir sempre a vossa glória.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 1,2-3
 
 Quem medita dia e noite na lei do Senhor
 dará seu fruto no devido tempo.
@@ -167,6 +170,7 @@ isenta de toda mancha de pecado, pelo Espírito Santo como que plasmada e feita 
 a serpente, Maria é a Virgem que conceberá e dará à luz um filho cujo nome será Emanuel.
 O dogma da Imaculada Conceição foi proclamado por Pio IX em 1854.
 ### Antífona da entrada
+Is 61,10
 
 Exulto de alegria no Senhor
 e minha alma regozija-se em meu Deus;
@@ -355,6 +359,7 @@ colocadas sobre o vosso altar.
 Por Cristo, nosso Senhor.
 Prefácio da Bem-aventurada Virgem Maria I (E na festa de N. Sra. de Guadalupe), p. 493 ou II,
 ### Antífona da comunhão
+Cf. Is 7,14
 
 A Virgem conceberá e dará à luz um filho;
 e ele será chamado Emanuel, Deus-conosco.
@@ -401,6 +406,7 @@ Espiritual" e "A Chama Viva de Amor". Entre as mais altas vozes do lírico espan
 "do nada e do tudo", guia sábio de gerações de almas para a contemplação e a união com Deus.
 
 ### Antífona da entrada
+Gl 6,14
 
 Quanto a mim,
 que eu me glorie somente da cruz do Senhor nosso, Jesus Cristo.
@@ -428,6 +434,7 @@ e concedei-nos imitar em nossa vida
 os mistérios da paixão do Senhor que celebramos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt16,24
 
 Se alguém quer me seguir, renuncie a si mesmo,
 tome a sua cruz e me siga, diz o Senhor.
@@ -518,6 +525,7 @@ as oferendas de nossa devoção.
 Por Cristo, nosso Senhor.
 Prefácio do Natal do Senhor, p. 455-457.
 ### Antífona da comunhão
+Cf. At 7,59
 
 Apedrejavam Estêvão, que exclamava:
 Senhor Jesus, acolhe o meu espírito.
@@ -579,6 +587,7 @@ que na última Ceia revelastes ao vosso apóstolo João.
 Por Cristo, nosso Senhor.
 Prefácio do Natal, p. 455-457.
 ### Antífona da comunhão
+Cf. Jo 1,14.16
 
 O Verbo se fez carne e veio morar entre nós,
 e de sua plenitude todos nós recebemos.
@@ -630,6 +639,7 @@ Prefácio do Natal, p. 455-457.
 [p. 883]
 
 ### Antífona da comunhão
+Cf. Ap 14,4
 
 Estes são os que foram resgatados do meio da humanidade
 como primeira oferta a Deus e ao Cordeiro.

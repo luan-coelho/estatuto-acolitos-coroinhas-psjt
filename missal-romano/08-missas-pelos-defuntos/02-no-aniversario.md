@@ -18,6 +18,7 @@ ocorrendo uma memória facultativa.
 
 A. Fora do Tempo Pascal
 ### Antífona da entrada
+Ap 21,4
 
 Deus enxugará toda lágrima dos seus olhos.
 A morte não existirá mais,
@@ -47,6 +48,7 @@ Prefácio dos defuntos, p. 518-522.
 [p. 1175]
 
 ### Antífona da comunhão
+Cf. Jo 11,25; 3,36; 5,24
 
 Eu sou a ressurreição e a vida, diz o Senhor.
 Quem crê em mim tem a vida eterna,
@@ -102,6 +104,7 @@ seja apagada pelo vosso perdão misericordioso.
 Por Cristo, nosso Senhor.
 C. No Tempo Pascal
 ### Antífona da entrada
+Cf. Rm 8,11
 
 Deus, que ressuscitou Jesus dentre os mortos,
 dará vida também aos nossos corpos mortais,
@@ -128,6 +131,7 @@ aquele que banhastes nas águas batismais.
 Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 ### Antífona da comunhão
+Jo 6,51-52
 
 Eu sou o pão vivo descido do céu, diz o Senhor.
 Quem comer deste pão viverá eternamente.

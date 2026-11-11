@@ -97,17 +97,20 @@ Enquanto isso, entoa-se um dos cantos seguintes ou outro canto apropriado.
 
 Fora do Tempo Pascal
 Antífona 1
+Cf. Sl 50,9
 
 Aspergi-me e serei puro do pecado,
 e mais branco do que a neve ficarei.
 
 Antífona 2
+Ez36,25-26
 
 Derramarei sobre vós uma água pura.
 Eu vos purificarei de todas as impurezas.
 Eu vos darei um coração novo, diz o Senhor.
 
 Hino
+Cf. 1Pd 1,3-5
 
 Bendito seja Deus,
 o Pai de nosso Senhor Jesus Cristo.
@@ -122,6 +125,7 @@ no último dia!
 
 No Tempo Pascal
 Antífona 1
+Cf. Ez47,1-2.9
 
 Vi a água saindo do lado direito do templo, aleluia!
 E todos a quem chega esta água
@@ -148,6 +152,7 @@ Senhor, eu vos peço, ouvi-me, escutai-me!
 Repete-se a antífona.
 
 Antífona 2
+Cf. Sf 3,8; Ez36,25
 
 No dia da minha ressurreição, diz o Senhor, aleluia,
 congregarei as nações e reunirei os reinos
@@ -156,11 +161,13 @@ e derramarei sobre vós água pura, aleluia.
 [p. 1227]
 
 Antífona3
+Cf. Dn 3,77.79
 
 Fontes e nascentes, bendizei o Senhor!
 E o que se move nas águas, bendizei o Senhor, aleluia.
 
 Antífona4
+1Pd 2,9
 
 Raça escolhida, o sacerdócio do reino, a nação santa,
 para proclamar as obras admiráveis

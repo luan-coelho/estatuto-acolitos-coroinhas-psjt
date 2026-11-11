@@ -28,6 +28,7 @@ Por Cristo, nosso Senhor.
 Esta Missa celebra-se com vestes sagradas de cor vermelha.
 
 ### Antífona da entrada
+Cf. Gl 6,14
 
 Nós, porém, devemos gloriar-nos
 

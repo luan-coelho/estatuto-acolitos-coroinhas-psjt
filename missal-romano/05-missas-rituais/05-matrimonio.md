@@ -42,6 +42,7 @@ circunstâncias.
 [p. 1012]
 
 ### Antífona da entrada
+Cf. Sl 19,3.5
 
 Do seu santuário o Senhor vos envie seu auxílio
 e de Sião vos proteja.
@@ -197,6 +198,7 @@ Em seguida, os esposos e todos os presentes se dão, conforme os costumes locais
 paz, comunhão e caridade.
 
 ### Antífona da comunhão
+Cf. Ef 5,25.27
 
 Cristo amou a Igreja e se entregou por ela,
 para apresentá-la a si mesmo como esposa santa e
@@ -238,6 +240,7 @@ Pai e Filho + e Espírito Santo.
 [p. 1017]
 
 ### Antífona da entrada
+Cf. Sl 89,14.17
 
 Saciados de manhã com a vossa misericórdia, Senhor,
 exultamos de alegria todos os dias de nossa vida.
@@ -376,6 +379,7 @@ Em seguida, os esposos e todos os presentes se dão, conforme os costumes locais
 paz, comunhão e caridade.
 
 ### Antífona da comunhão
+Cf. ]o 13,34
 
 Eu vos dou um novo mandamento:
 que vos ameis uns aos outros,
@@ -415,6 +419,7 @@ lf.Amém.
 
 e
 ### Antífona da entrada
+Cf. Sl 144,2.9
 
 Todos os dias haverei de bendizer-vos,
 hei de louvar o vosso nome para sempre.
@@ -546,6 +551,7 @@ Em seguida, os esposos e todos os presentes se dão, conforme os costumes locais
 paz, comunhão e caridade.
 
 ### Antífona da comunhão
+Cf. Sl 33,2.9
 
 Bendirei o Senhor Deus, em todo tempo,
 seu louvor estará sempre em minha boca.

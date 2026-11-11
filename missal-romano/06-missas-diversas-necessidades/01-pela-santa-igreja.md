@@ -6,6 +6,7 @@
 ## 1. PELA IGREJA
 
 ### Antífona da entrada
+Cf. Ef 1,9-10
 
 Deus nos fez conhecer o mistério de sua vontade:
 recapitular em Cristo todas as coisas, no céu e na terra.
@@ -34,6 +35,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Domingos do Tempo Comum VIII, p. 481.
 
 ### Antífona da comunhão
+Ap 22,17.20
 
 O Espírito e a Esposa dizem: Vem!
 Amém! Vem, Senhor Jesus!
@@ -51,6 +53,7 @@ Por Cristo, nosso Senhor.
 [p. 1056]
 
 ### Antífona da entrada
+Ap7,9
 
 Vi uma multidão imensa
 de gente de todas as nações, tribos, povos e línguas,
@@ -85,8 +88,10 @@ Que vive e reina pelos séculos dos séculos.
 Prefácio dos Domingos do Tempo Comum VIII, p. 481.
 
 ### Antífona da comunhão
+Jo 19,34
 
 Ou:
+Ap7,12
 
 Um soldado abriu-lhe o lado com uma lança,
 e logo saiu sangue e água.
@@ -109,11 +114,14 @@ Por Cristo, nosso Senhor.
 
 e
 ### Antífona da entrada
+Mt 18,20
 
 Onde dois ou três estiverem reunidos em meu nome,
 eu estou aí, no meio deles, diz o Senhor.
 
 Ou:
+
+Rm 12,5
 
 Embora muitos,
 somos em Cristo um só corpo
@@ -159,6 +167,7 @@ para que, exercendo as atividades temporais,
 edifique, na liberdade, o vosso reino eterno.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Jo 17,20-21
 
 Pai, rogo por eles, para que sejam um em nós,
 a fim de que o mundo creia que tu me enviaste,
@@ -186,6 +195,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Domingos do Tempo Comum VIII, p. 481.
 
 ### Antífona da comunhão
+)o 15,5
 
 Aquele que permanece em mim, e eu nele,
 esse produz muito fruto;
@@ -205,6 +215,7 @@ Por Cristo, nosso Senhor.
 E
 Pela Igreja particular
 ### Antífona da entrada
+Ap 1,5-6
 
 A Jesus, que nos ama,
 que por seu sangue nos libertou dos nossos pecados
@@ -238,6 +249,7 @@ Prefácio dos Domingos do Tempo Comum VIII, p. 481.
 [p. 1060]
 
 ### Antífona da comunhão
+Ap 3,20
 
 Eis que estou à porta e bato, diz o Senhor;
 se alguém ouvir minha voz e abrir a porta,
@@ -261,6 +273,7 @@ Esta Missa se celebra, com vestes sagradas de cor branca, no aniversário da ele
 houver celebrações especiais, desde que não ocorra em domingo do Advento, da Quaresma e da
 Páscoa, como também em Solenidades, Quarta-feira de Cinzas ou Semana Santa.
 ### Antífona da entrada
+Mt16,18-19
 
 Tu és Pedro
 e sobre esta pedra construirei a minha Igreja;
@@ -320,6 +333,7 @@ unida ao nosso Papa N.,
 que lhe destes como pastor.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 21,15.17
 
 Simão, filho de João, tu me amas mais do que estes?
 Senhor, tu sabes tudo; tu sabes que eu te amo.
@@ -344,6 +358,7 @@ onde houver celebrações especiais, desde que não ocorra em domingo do Advento
 e da Páscoa, como também em Solenidades, Quarta-feira de Cinzas ou Semana Santa.
 
 ### Antífona da entrada
+Cf. Ez 34,11.23-24
 
 ### Coleta
 
@@ -401,6 +416,7 @@ aquele que, do meio de vosso povo,
 suscitastes como sumo sacerdote.
 Por Cristo, nosso Senhor.
 Antífona da comunhão O Filho do homem não veio para ser servido,
+Mt20,28
 mas para servir e dar a sua vida
 como resgate em favor de muitos.
 
@@ -417,6 +433,7 @@ alcance o prêmio eterno.
 Por Cristo, nosso Senhor.
 ## 4. PARA A ELEIÇÃO DO PAPA OU DO BISPO
 ### Antífona da entrada
+Cf.1 Sm 2,35
 
 Farei surgir para mim um sacerdote fiel
 que agirá segundo o meu coração e a minha vontade;
@@ -441,6 +458,7 @@ dai-nos a alegria de ver à frente da santa Igreja
 um pastor agradável ao vosso coração.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 15,16
 
 Eu que vos escolhi
 e vos designei para irdes e para que produzais fruto
@@ -460,6 +478,7 @@ a verdade do Evangelho.
 Por Cristo, nosso Senhor.
 ## 5. PARA UM CONCÍLIO OU UM SÍNODO
 ### Antífona da entrada
+Cf. Cl 3,14-15
 
 Revesti-vos, sobretudo, do amor
 que é o vínculo da perfeição.
@@ -514,6 +533,7 @@ Por Cristo, nosso Senhor.
 
 ## 6. PELOS SACERDOTES
 ### Antífona da entrada
+Cf. Lc4,18
 
 O Espírito do Senhor repousa sobre mim;
 ele me consagrou com a unção,
@@ -554,6 +574,7 @@ e produza em vossa Igreja
 frutos que permaneçam.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 17,17-18
 
 Pai santo, consagra-os na verdade;
 a tua palavra é verdade.
@@ -574,6 +595,7 @@ Por Cristo, nosso Senhor.
 ## 7. PELO PRÓPRIO SACERDOTE CELEBRANTE
 Especialmente por um sacerdote que exerce o ministério pastoral.
 ### Antífona da entrada
+Cf. CI 1,25.28
 
 Eu me tornei ministro da Igreja
 de acordo com a missão divina
@@ -603,6 +625,7 @@ para que não falte ao pastor a obediência do rebanho
 nem ao rebanho o cuidado do pastor.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 15,9
 
 Como meu Pai me amou,
 assim também eu vos amei.
@@ -620,6 +643,7 @@ com a ação e a palavra,
 ao conhecimento da vossa graça.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Sl 15,2.5
 
 Digo ao Senhor: Somente vós sois meu Senhor,
 nenhum bem eu posso achar fora de vós.
@@ -645,6 +669,7 @@ sempre me ofereça em oblação espiritual
 agradável aos vossos olhos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Lc 22,28-30
 
 Disse Jesus aos que permaneceram com ele em suas provações:
 confio a vós o reino, para comerdes e beberdes à minha mesa.
@@ -662,6 +687,7 @@ Por Cristo, nosso Senhor.
 
 No aniversário da própria ordenação
 ### Antífona da entrada
+Jo 15,16
 
 Não fostes vós que me escolhestes, diz o Senhor,
 mas fui eu que vos escolhi e vos designei
@@ -734,6 +760,7 @@ e concedei que, ao oferecer nossa vida como oblação espiritual,
 sejamos enriquecidos de zelo e humildade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Lc 12,37
 
 Felizes os empregados que o Senhor
 encontrar acordados quando chegar.
@@ -752,6 +779,7 @@ para a vossa glória e a salvação dos que creem.
 Por Cristo, nosso Senhor.
 g. PELAS VOCAÇÕES ÀS SAGRADAS ORDENS
 ### Antífona da entrada
+Mt 9,38
 
 Pedi, pois, ao dono da messe
 que envie trabalhadores para a sua colheita.
@@ -773,6 +801,7 @@ para que se multipliquem os dispensadores dos vossos mistérios
 e perseverem sempre no vosso amor.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+1)0 3,16
 
 Nisto conhecemos o amor:
 Jesus deu a sua vida por nós.
@@ -794,6 +823,7 @@ Por Cristo, nosso Senhor.
 ## 10. PELOS LEIGOS
 
 ### Antífona da entrada
+Mt 13,33
 
 O reino dos céus é como o fermento
 que uma mulher pega
@@ -827,8 +857,10 @@ Por Cristo, nosso Senhor.
 [p. 1074]
 
 ### Antífona da comunhão
+Cf. Sl 99,2
 
 Ou:
+Jo 15,8
 
 Aclamai o Senhor, ó terra inteira,
 servi ao Senhor com alegria,
@@ -960,6 +992,7 @@ sejam recebidos no banquete celeste.
 Por Cristo, nosso Senhor.
 ## 12. PELA FAMÍLIA
 ### Antífona da entrada
+Ef 6,2-3
 
 Honra teu pai e tua mãe - é o primeiro mandamento
 que vem acompanhado de uma promessa:
@@ -984,6 +1017,7 @@ e vos suplicamos que firmeis nossas famílias na vossa graça,
 conservando-as na vossa paz.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Is 49, 15
 
 Pode a mulher esquecer-se do filho pequeno?
 Se ela se esquecer,
@@ -1000,6 +1034,7 @@ possamos conviver eternamente com ela no céu.
 Por Cristo, nosso Senhor.
 ## 13. PELOS RELIGIOSOS
 ### Antífona da entrada
+Cf. Sl 36,3-4
 
 Confia no Senhor e faze o bem
 e sobre a terra habitarás em segurança.
@@ -1024,7 +1059,9 @@ para que, vos oferecendo fielmente os seus votos,
 sirvam de coração sincero à vossa majestade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+1Rs 19,7
 Ou:
+Ap 22,17.20
 
 O anjo do Senhor disse a Elias:
 Levanta-te e come!
@@ -1045,6 +1082,7 @@ que vive e reina pelos séculos dos séculos.
 No 25 ou 50 aniversário de profissão religiosa
 
 ### Antífona da entrada
+Cf. Sl 39,8-9
 
 Eis que venho, Senhor,
 para fazer vossa vontade.
@@ -1071,6 +1109,7 @@ dignai-vos conformá-lo(a) cada vez mais
 à imagem do vosso Filho amado.
 Que vive e reina pelos séculos dos séculos.
 ### Antífona da comunhão
+Cf. Sl 41,2
 
 Assim como a corça suspira pelas águas correntes,
 suspira igualmente minh'alma por vós, ó meu Deus!
@@ -1087,6 +1126,7 @@ prossiga alegremente no caminho iniciado que leva até vós.
 Por Cristo, nosso Senhor.
 ## 14- PELAS VOCAÇÕES À VIDA RELIGIOSA
 ### Antífona da entrada
+Mt 19,21
 
 Se tu gueres ser perfeito,
 vai, vende tudo o que tens, dá o dinheiro aos pobres.
@@ -1123,6 +1163,7 @@ Por Cristo, nosso Senhor.
 [p. 1081]
 
 ### Antífona da comunhão
+Cf. Mt 19,27-29
 
 Em verdade vos digo:
 vós que deixastes tudo e me seguistes
@@ -1147,6 +1188,7 @@ somente os bens que não passam.
 Por Cristo, nosso Senhor.
 ## 15. PARA PROMOVER A CONCÓRDIA
 ### Antífona da entrada
+At4,32-33
 
 ### Coleta
 
@@ -1188,6 +1230,7 @@ obtenhamos o dom da caridade que nos fizestes esperar.
 Por Cristo, nosso Senhor.
 Prefácio da unidade dos cristãos, p. 1086.
 ### Antífona da comunhão
+Cf. Jo 17,20-21
 
 Pai, rogo por eles, para que sejam um em nós,
 a fim de que o mundo creia que tu me enviaste,
@@ -1251,8 +1294,10 @@ Pode-se rezar uma das duas Orações Eucarísticas sobre a Reconciliação, p. 6
 [p. 1084]
 
 ### Antífona da comunhão
+Mt 11,28
 
 Ou:
+Jo 16,24
 
 Vinde a mim todos vós que estais cansados
 e fatigados sob o peso dos vossos fardos,
@@ -1278,6 +1323,8 @@ Esta Missa pode ser rezada quando se realizam celebrações especiais pela unida
 que não ocorra num domingo do Advento, da Quaresma ou da Páscoa, ou em alguma Solenidade.
 
 ### Antífona da entrada
+
+Jo 10,14-15
 
 Eu sou o bom pastor.
 Conheço as minhas ovelhas,
@@ -1368,6 +1415,7 @@ sinal da nossa união convosco,
 realize a unidade na vossa Igreja
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Sl 105,47
 
 Salvai-nos, Senhor nosso Deus,
 e do meio das nações nos congregai,
@@ -1410,6 +1458,7 @@ Por Cristo, nosso Senhor.
 Prefácio próprio, p. 1086.
 
 ### Antífona da comunhão
+Cf. Cl 3,14-15
 
 Revesti-vos, sobretudo, do amor
 que é o vínculo da perfeição.
@@ -1425,6 +1474,7 @@ Por Cristo, nosso Senhor.
 
 e
 ### Antífona da entrada
+Ef 4,4-6
 
 Há um só corpo e um só Espírito,
 como também é uma só a esperança à qual fostes chamados.
@@ -1466,6 +1516,7 @@ todos os que foram unidos por um só Batismo.
 Por Cristo, nosso Senhor.
 Prefácio próprio, p. 1086.
 ### Antífona da comunhão
+Jo 17,21.23
 
 Para que todos sejam um,
 como tu, Pai, estás em mim e eu em ti,
@@ -1490,6 +1541,7 @@ de modo especial a obra das missões, exceto num domingo do Advento, da Quaresma
 Páscoa ou em alguma Solenidade.
 
 ### Antífona da entrada
+Cf. 51 66,2-3
 
 Deus se compadeça de nós e nos abençoe;
 sua face resplandeça sobre nós
@@ -1534,6 +1586,7 @@ e se ofereça, em toda a parte, do nascer ao pôr do sol,
 um sacrifício único à vossa majestade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Mt28,20
 
 Ensinai todas as nações
 a observar tudo o que vos tenho ordenado,
@@ -1549,6 +1602,7 @@ que, com este auxílio de salvação eterna,
 cresça sempre mais a verdadeira fé.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Sl 95,3-4
 
 Manifestai a sua glória entre as nações
 e entre os povos do universo seus prodígios!
@@ -1577,6 +1631,7 @@ assim como, pela salvação do mundo inteiro,
 aceitastes a gloriosa paixão do vosso Filho.
 Que vive e reina pelos séculos dos séculos.
 ### Antífona da comunhão
+Cf. Sl 116,1-2
 
 Ou:
 Me 16,15
@@ -1598,8 +1653,10 @@ realizada na cruz pelo vosso Filho.
 Que vive e reina pelos séculos dos séculos.
 ## 19. PELOS CRISTÃOS PERSEGUIDOS
 ### Antífona da entrada
+Cf. Sl 73,20.19.22.23
 
 Ou:
+Cf. At 12,5
 
 Lembrai-vos, Senhor, da vossa aliança,
 e nunca esgueçais a vida dos vossos pobres.
@@ -1630,8 +1687,10 @@ e a certeza de terem seus nomes
 inscritos entre os eleitos no céu.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt5,11-12
 
 Ou:
+Mt 10,32
 
 Bem r aventurados sois vós, quando vos injuriarem
 e perseguirem, por causa de mim, diz o Senhor.
@@ -1656,7 +1715,9 @@ Por Cristo, nosso Senhor.
 
 ## 20. NUMA REUNIÃO ESPIRITUAL OU PASTORAL
 ### Antífona da entrada
+Cf. Mt 18,19.20
 Ou:
+Cf. Cl 3,14-15
 
 Onde dois ou três estiverem reunidos em meu nome,
 eu estou aí, no meio deles, diz o Senhor.

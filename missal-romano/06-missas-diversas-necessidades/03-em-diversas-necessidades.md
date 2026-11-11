@@ -16,6 +16,7 @@ por todos os séculos dos séculos.
 ## III. EM DIVERSAS NECESSIDADES
 ## 38. PELO PERDÃO DOS PECADOS
 ### Antífona da entrada
+Cf. Sb 11,23.24.26
 
 Ó Deus, vós tendes compaixão de todos
 e não rejeitais nada que criastes;
@@ -53,6 +54,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Domingos do Tempo Comum IV, p. 477.
 
 ### Antífona da comunhão
+Lc 15,10
 
 Haverá alegria entre os Anjos de Deus
 por um só pecador que se converte.
@@ -125,6 +127,7 @@ Por Cristo, nosso Senhor.
 
 ## 40. PARA PEDIR A CARIDADE
 ### Antífona da entrada
+Ez36,26-28
 
 Assim diz o Senhor:
 Arrancarei do vosso corpo o coração de pedra
@@ -164,6 +167,7 @@ com a doçura da perfeita caridade.
 Por Cristo, nosso Senhor.
 ## 41. PELOS PARENTES E AMIGOS
 ### Antífona da entrada
+Cf. Sl 121,6.8
 
 Rogai que viva em paz Jerusalém
 e em segurança os que te amam.
@@ -194,6 +198,7 @@ a graça da vossa bênção celeste
 e cheguem à glória da felicidade eterna.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 12,50
 
 Todo aquele que faz a vontade do meu Pai,
 que está nos céus, esse é meu irmão,
@@ -210,6 +215,7 @@ mereçamos chegar felizes diante da vossa face.
 Por Cristo, nosso Senhor.
 ## 42. POR AQUELES QUE NOS AFLIGEM
 ### Antífona da entrada
+Lc 6,27-28
 
 Amai os vossos inimigos
 e fazei o bem aos que vos odeiam,
@@ -239,6 +245,7 @@ pela qual, quando ainda éramos vossos inimigos,
 fomos reconciliados convosco.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 5,9-10
 
 Bem-aventurados os que promovem a paz,
 porque serão chamados filhos de Deus.
@@ -254,6 +261,7 @@ e assim vos sejamos agradáveis.
 Por Cristo, nosso Senhor.
 ## 43. PELOS SUBMETIDOS AO CATIVEIRO
 ### Antífona da entrada
+Cf. Sl 87,2.-3
 
 A vós clamo, Senhor, sem cessar todo o dia
 e de noite se eleva élté vós meu gemido.
@@ -281,6 +289,7 @@ concedei que vossos servos se vejam livres do cativeiro
 e gozem sempre de liberdade de espírito.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. 51 68,31-34
 
 Cantando eu louvarei o vosso nome
 e agradecido exultarei de alegria!
@@ -316,8 +325,10 @@ perseguidos, p. 1092.
 
 ## 45. PELOS ENFERMOS
 ### Antífona da entrada
+Cf. Sl 6,3-4
 
 Ou:
+Cf. Is 53,4
 
 ### Coleta
 
@@ -362,6 +373,7 @@ para que nos alegremos com a recuperação
 daqueles cuja saúde em perigo agora nos preocupa.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cl 1,24
 
 Procuro completar na minha própria carne
 o que falta das tribulações de Cristo,
@@ -378,8 +390,10 @@ a vossa santa Igreja.
 Por Cristo, nosso Senhor.
 ## 46. PELOS AGONIZANTES
 ### Antífona da entrada
+Rm 14,7-8
 
 Ou:
+Cf. Is 53,4
 
 Ninguém dentre nós vive para si mesmo
 ou morre para si mesmo.
@@ -424,8 +438,10 @@ Por esta oferenda, purificai-o de todos os seus pecados,
 a fim de que alcance o descanso eterno no céu.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cl 1,24
 
 Ou:
+Jo 6,54
 
 Procuro completar na minha própria carne
 o que falta das tribulações de Cristo,
@@ -446,6 +462,7 @@ e merecer entrar com os vossos anjos na vida eterna.
 Por Cristo, nosso Senhor.
 ## 47. PARA PEDIR A GRAÇA DE UMA BOA MORTE
 ### Antífona da entrada
+Cf. Sl 22,4
 
 Mesmo que eu passe pelo vale tenebroso,
 nenhum mal eu temerei;
@@ -473,6 +490,7 @@ e, por vossa graça, participar da ressurreição de Jesus Cristo.
 Que vive e reina pelos séculos dos séculos.
 Prefácio Comum V, p. 513 ou VI, p. 514.
 ### Antífona da comunhão
+Rm 14,7-8
 
 Ninguém dentre nós vive para si mesmo
 ou morre para si mesmo.
@@ -483,6 +501,7 @@ Portanto, vivos ou mortos, pertencemos ao Senhor.
 [p. 1123]
 
 Ou:
+Lc 21,36
 
 Ficai atentos e orai a todo momento,
 a fim de terdes força
@@ -519,6 +538,7 @@ não percamos os dons que nos destes
 e alcancemos os bens eternos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 11,28
 
 Vinde a mim todos vós que estais cansados
 e fatigados sob o peso dos vossos fardos,
@@ -534,6 +554,7 @@ e assim, salvos em todo o nosso ser,
 nos alegremos com a plenitude da redenção.
 Por Cristo, nosso Senhor.
 ### Antífona da entrada
+Cf. Sl 43,26
 
 Levantai-vos, ó Senhor, e socorrei-nos,
 libertai-nos pela vossa compaixão!
@@ -557,6 +578,7 @@ e transformai em agradável sacrifício
 a amargura do sofrimento que suportamos.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Jo 16,23-24
 
 Se pedirdes ao Pai alguma coisa em meu nome, ele vo-la dará.
 Pedi, e recebereis,
@@ -610,6 +632,7 @@ que justamente merecemos por nossos pecados.
 Por Cristo, nosso Senhor.
 ## 49. EM AÇÃO DE GRAÇAS
 ### Antífona da entrada
+Ef 5,19-20
 
 Cantai e celebrai o Senhor de todo o vosso coração.
 Em todo o tempo e a propósito de tudo
@@ -637,6 +660,7 @@ porque nos libertastes das nossas aflições.
 Por Cristo, nosso Senhor.
 Prefácio Comum IV, p. 512.
 ### Antífona da comunhão
+Cf. Sl 137,1
 
 Ó Senhor, de coração eu vos dou graças
 porque ouvistes as palavras dos meus lábios.
@@ -644,6 +668,7 @@ porque ouvistes as palavras dos meus lábios.
 [p. 1127]
 
 Ou:
+Cf. Sl 115,12-13
 
 Que poderei retribuir ao Senhor Deus
 por tudo aquilo que ele fez em meu favor?

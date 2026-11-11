@@ -119,6 +119,7 @@ perdoai-lhe e purificai-o pelo dom da vossa misericórdia.
 Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 ### Antífona da comunhão
+Fl 3,20-21
 
 Aguardamos o nosso Salvador, o Senhor, Jesus Cristo.
 Ele transformará o nosso corpo humilhado
@@ -174,6 +175,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 
 ### Antífona da comunhão
+Jo 11,25-26
 
 Eu sou a ressurreição e a vida, diz o Senhor.
 Quem crê em mim, mesmo que morra, viverá.
@@ -223,6 +225,7 @@ Por Cristo, nosso Senhor.
 E. Nas exéquias de uma criança batizada
 
 ### Antífona da entrada
+Mt25,34
 
 Vinde, benditos do meu Pai, diz o Senhor.
 Recebei como herança o reino que meu Pai vos preparou
@@ -251,6 +254,7 @@ mereçam abraçá-la felizes em vosso reino.
 Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 ### Antífona da comunhão
+Cf. Rm 6,4.8
 
 Sepultados com Cristo na morte pelo Batismo,
 cremos que também viveremos com ele (T.P. aleluia).
@@ -301,6 +305,7 @@ No entanto, se parecer oportuno também celebrar a Missa, usem-se os textos que 
 Cuide-se, porém, na catequese, que a doutrina da necessidade do Batismo não seja obscurecida
 na mente dos fiéis.
 ### Antífona da entrada
+Ap 21,4
 
 Deus enxugará toda lágrima dos seus olhos.
 A morte não existirá mais,
@@ -341,6 +346,7 @@ pela ternura de vossa paterna bondade.
 Por Cristo, nosso Senhor.
 Prefácio dos defuntos, p. 518-522.
 ### Antífona da comunhão
+Is 25,8
 
 O Senhor Deus eliminará para sempre a morte
 e enxugará as lágrimas de todas as faces.

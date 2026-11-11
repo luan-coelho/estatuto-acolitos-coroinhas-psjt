@@ -53,7 +53,7 @@ e a comunhão do Espírito Santo
 
 estejam convosco.
 
-B:. Bendito seja Deus,
+℟. Bendito seja Deus,
 
 Pai
 
@@ -73,7 +73,7 @@ Ou (saudação reservada ao bispo):
 
 ℣. A paz esteja con
 
-B:. Bendito seja Deus,
+℟. Bendito seja Deus,
 
 VOS - CO.
 
@@ -760,7 +760,7 @@ Santo,
 Ritos finais
 ## BÊNÇÃO FINAL
 
-V. O Senhor esteja con
+℣. O Senhor esteja con
 
 vos - co.
 

@@ -39,6 +39,7 @@ permitidas Missas rituais. As orações devem ser adaptadas, mudando-se o númer
 tratar de uma só virgem.
 
 ### Antífona da entrada
+Cf. Sl 104,4-5
 Diz-se o Glória.
 
 Procurai o Senhor Deus e seu poder,
@@ -121,6 +122,7 @@ se unem à nossa oferta,
 o povo que vos pertence
 e aqueles que vos procuram de coração sincero.
 ### Antífona da comunhão
+Cf. Sl 41,2.
 
 Assim como a corça suspira pelas águas correntes,
 suspira igualmente minh'alma por vós, ó meu Deus'

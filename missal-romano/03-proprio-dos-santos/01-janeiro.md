@@ -18,6 +18,7 @@ Constantinopla em 381. Grande teólogo e homem de governo, revelou em suas obras
 e poéticas a inteligência e a experiência do Cristo vivo e operante nos santos mistérios.
 
 ### Antífona da entrada
+Cf. Edo 44, 1 5 1 4
 
 Proclam€mos povos a sabedoria dos santos
 e a Igreja celebre os seus louvores;
@@ -66,6 +67,7 @@ propagador dessa devoção. A festa, aprovada para a Ordem dos Franciscanos (153
 estendida a toda a Igreja sob o pontificado de Inocêncio Xlll (1721)
 
 ### Antífona da entrada
+Fl 2,10-11
 
 Ao nome de Jesus, todo joelho se dobre no céu,
 na terra e abaixo da terra, e toda língua proclame:
@@ -94,6 +96,7 @@ Por Cristo, nosso Senhor.
 [p. 661]
 
 ### Antífona da comunhão
+Cf. Sl 8,2
 
 Senhor, nosso Deus,
 como é admirável vosso nome em toda a terra'
@@ -156,6 +159,7 @@ de seu tempo, colaborou para o bem comum com as autoridades eclesiásticas e civ
 os captas, sírios e bizantinos lembram o seu "dia natalício" a 17 de janeiro.
 
 ### Antífona da entrada
+Cf. Sl 91,13-14
 
 O justo florescerá como a palmeira
 e crescerá como o cedro do Líbano,
@@ -185,6 +189,7 @@ Por Cristo, nosso Senhor.
 [p. 663]
 
 ### Antífona da comunhão
+Cf. Mt 19,21
 
 Se queres ser perfeito,
 vai, vende o que tens e dá o dinheiro aos pobres;
@@ -321,6 +326,7 @@ de Cristo, em favor do seu Corpo que é a Igreja" (Cl 1,24). Esta celebração, 
 no séc. VIII, entrou no Calendário Romano pelo fim do séc. X.
 
 ### Antífona da entrada
+Cf. 2Tm 1,12; 4,8
 
 Sei em quem acreditei,
 e estou certo de que ele é poderoso
@@ -350,6 +356,7 @@ Prefácio dos Apóstolos I, p. 498.
 [p. 667]
 
 ### Antífona da comunhão
+Cf. Gl 2,20
 
 Vivo na fé no Filho de Deus,
 que me amou e se entregou por mim.
@@ -370,6 +377,7 @@ discípulos são destinatários de três cartas "pastorais" do Apóstolo, que de
 primeiros elementos dos ministérios na Igreja.
 
 ### Antífona da entrada
+Cf. Sl 95,3-4
 
 Manifestai a sua glória entre as nações
 

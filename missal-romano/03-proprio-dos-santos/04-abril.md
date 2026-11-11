@@ -238,6 +238,7 @@ sempre floresça em vossa Igreja.
 Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos II, p. 499.
 ### Antífona da comunhão
+Mt28,20
 
 Eis que estarei convosco todos os dias,
 até o fim do mundo, diz o Senhor, aleluia.
@@ -338,6 +339,7 @@ possamos com maior fervor render-vos graças,
 ó Deus vivo e verdadeiro.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. 1)0 1,7
 
 Deus é luz. Se caminhamos na luz,
 estamos em comunhão uns com os outros,

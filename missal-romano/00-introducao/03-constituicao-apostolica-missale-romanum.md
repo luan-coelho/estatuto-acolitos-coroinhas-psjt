@@ -183,6 +183,7 @@ Nosso Predecessor São Pio V, promulgando a
 
 Cf. Ibidem, n. 53.
 Cf. Ibidem, n. 51.
+Cf. Am 8,11.
 
 [p. 17]
 

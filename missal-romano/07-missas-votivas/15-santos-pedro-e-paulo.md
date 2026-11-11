@@ -13,6 +13,7 @@ Por Cristo, nosso Senhor.
 Prefácio dos Apóstolos, p. 498-499.
 
 ### Antífona da comunhão
+Mt 19,28
 
 Vós, que me seguistes,
 havereis de sentar-vos em doze tronos,

@@ -3,8 +3,10 @@
 [p. 936]
 
 ### Antífona da comunhão
+Cf. Lc 10,1.9
 
 Ou:
+Cf. Mt 13,8.23
 
 O Senhor enviou os discípulos para anunciar
 de cidade em cidade:
@@ -27,6 +29,7 @@ Por Cristo, nosso Senhor.
 Cf. Eclo 15,5
 
 Ou:
+Cf. Sl 36,30-31
 
 ### Coleta
 
@@ -59,7 +62,9 @@ fazei que, por sua exortação, também nós
 nos entreguemos totalmente ao vosso louvor.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Lc 12,42
 Ou:
+Cf. Sl 1,2-3
 
 Servo fiel e prudente,
 a quem o Senhor confiou a sua família
@@ -76,6 +81,7 @@ aprendam a vossa verdade e a realizem pela caridade.
 Por Cristo, nosso Senhor.
 
 ### Antífona da entrada
+Cf. Dn 12,3
 Ou:
 Cf. Eclo 44,15.14
 

@@ -25,6 +25,7 @@ Durante a procissão o sacerdote poderá usar pluvial em vez de casula.
 2.
 
 Antífona
+Cf. Mt 21,9
 
 Hosana ao Filho de Davi!
 Bendito o que vem em nome do Senhor!
@@ -77,6 +78,8 @@ O sacerdote, sem nada dizer, asperge os ramos com água benta.
 da entrada do Senhor em Jerusalém, segundo um dos quatro Evangelistas. Se for oportuno
 pode-se usar incenso.
 "Bendito o que vem em nome do Senhor".
+
+Mt 21,1-11
 
 + Proclamação do Evangelho de Jesus Cristo segundo Mateus.
 Naquele tempo,
@@ -157,6 +160,7 @@ Palavra da Salvação.
 
 Ou:
 
+Jo 12,12-16
 ✠ Proclamação do Evangelho de Jesus Cristo segundo João.
 Naquele tempo,
 a grande multidão que tinha subido para a festa
@@ -183,6 +187,7 @@ Palavra da Salvação.
 
 ANoC:
 
+Lc 19,28-40
 "r4 Proclamação do Evangelho de Jesus Cristo segundo Lucas.
 Naquele tempo,
 Jesus caminhava à frente dos discípulos,
@@ -383,6 +388,7 @@ Em outras Missas nas quais não houver canto de entrada, o sacerdote, logo que c
 o venera, saúda a assembleia e recita a antífona da entrada, prosseguindo a Missa como de
 costume.
 18. Antífona da entrada
+Cf. Jo 12,1.12-13; Sl 23,9-10
 
 Seis dias antes da festa da Páscoa,
 quando o Senhor veio à cidade de Jerusalém,
@@ -464,6 +470,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 25. Antífona da comunhãoMeu Pai,
+Mt 26,42
 se este cálice não pode passar sem que eu o beba,
 seja feita a tua vontade!
 ### Depois da comunhão
@@ -489,6 +496,7 @@ Ele, que vive e reina pelos séculos dos séculos.
 ## SEGUNDA-FEIRA DA SEMANA SANTA
 
 ### Antífona da entrada
+Cf. Sl 34,1-2; Sl 139,8
 
 Julgai, Senhor, meus acusadores,
 combatei aqueles que me combatem.
@@ -514,6 +522,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor II, p. 465.
 
 Antífona da comunhão · De mim não oculteis a vossa face
+Cf. Sl 101,3
 no dia em que estou angustiado!
 Inclinai o vosso ouvido para mim,
 ao invocar-vos atendei-me sem demora!
@@ -546,6 +555,7 @@ Por Cristo, nosso Senhor.
 ## TERÇA-FEIRA DA SEMANA SANTA
 
 ### Antífona da entrada
+Cf. Sl 26,12
 
 Não me entregueis, Senhor, às mãos dos que me perseguem,
 pois contra mim se levantaram falsas testemunhas,
@@ -570,6 +580,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor II, p. 465.
 
 ### Antífona da comunhão
+Rm 8,32
 
 Deus não poupou seu próprio Filho,
 mas o entregou por todos nós.
@@ -597,6 +608,7 @@ Por Cristo, nosso Senhor.
 ## QUARTA-FEIRA DA SEMANA SANTA
 
 ### Antífona da entrada
+Cf. Fl 2,10.8.11
 
 Ao nome de Jesus todo joelho se dobre
 no céu, na terra e abaixo da terra,
@@ -620,6 +632,7 @@ Por Cristo, nosso Senhor.
 Prefácio da Paixão do Senhor II, p. 465.
 
 ### Antífona da comunhão
+Mt20,28
 
 O Filho do homem não veio para ser servido,
 mas para servir e dar a sua vida
@@ -671,6 +684,7 @@ liturgia da Palavra.
 
 6.
 ### Antífona da entrada
+Ap 1,6
 
 Jesus Cristo fez de nós um reino,
 sacerdotes para seu Deus e Pai,
@@ -1089,6 +1103,7 @@ Hosana nas alturas!
 13.
 
 ### Antífona da comunhão
+Cf. Sl 88,2
 
 Cantarei eternamente as misericórdias do Senhor;
 de geração em geração anunciarei vossa verdade.

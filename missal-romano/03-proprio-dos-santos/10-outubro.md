@@ -17,6 +17,7 @@ pelos Apóstolos do Evangelho. Com São Francisco Xavier, é patrona das missõe
 Paulo II declarou-a doutora da Igreja em 19 de outubro de 1997.
 
 ### Antífona da entrada
+Cf. Dt 32,10-12
 
 O Senhor cercou-a de cuidados e a instruiu;
 guardou-a como a pupila dos seus olhos.
@@ -44,6 +45,7 @@ como vos foram agradáveis os méritos da sua vida,
 assim também vos agrade o serviço do nosso culto.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 18,3
 
 Se não vos converterdes,
 e não vos tornardes como crianças,
@@ -67,6 +69,7 @@ face do Pai que está nos céus (Mt 18,10). Esta celebração foi introduzida no
 em 1615.
 
 ### Antífona da entrada
+Cf. Dn 3,58
 
 Anjos do Senhor, bendizei ao Senhor;
 louvai-o e exaltai-o pelos séculos sem fim!
@@ -123,6 +126,7 @@ Hosana nas alturas!
 Bendito o que vem em nome do Senhor!
 Hosana nas alturas!
 ### Antífona da comunhão
+Cf. Sl 137,1
 
 Perante os vossos Anjos vou cantar-vos, ó meu Deus!
 
@@ -154,6 +158,7 @@ dia 5 de março de 2000, chamou-os "Protomártires do Brasil". Foram canonizados
 pelo Papa Francisco em 15 de outubro de 2017.
 
 ### Antífona da entrada
+Ap7, 1 4
 
 Esses são os que vieram da grande tribulação.
 Lavaram e alvejaram as suas roupas no sangue do Cordeiro.
@@ -178,6 +183,8 @@ concedei a graça de permanecer firmes
 na confissão do vosso nome.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+
+Jo 12,24
 
 Se o grão de trigo que cai na terra não morre,
 ele continua só um grão de trigo;
@@ -235,6 +242,7 @@ Por Cristo, nosso Senhor.
 [p. 821]
 
 ### Antífona da comunhão
+Mt5,3
 
 Bem-aventurados os pobres no espírito,
 pois deles é o reino dos céus.
@@ -288,6 +296,7 @@ dai-nos, igualmente renovados,
 oferecer este sacrifício de reparação.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Mt 11,29
 
 Tomai sobre vós o meu jugo e aprendei de mim,
 porque sou manso e humilde de coração,
@@ -346,6 +355,7 @@ Rosário. Esta celebração é um convite a todos os fiéis para que meditem os 
 em companhia da Virgem Maria, que foi associada de modo muito especial à encarnação, vida
 pública, paixão e ressurreição do Filho de Deus.
 ### Antífona da entrada
+Cf. Lc 1,28-42
 
 ### Coleta
 
@@ -374,6 +384,7 @@ Ele, que vive e reina pelos séculos dos séculos.
 Prefácio da Bem-aventurada Virgem Maria I (E na memória), p. 493 ou II, p. 494.
 
 ### Antífona da comunhão
+Lc 1,31
 
 Eisgue conceberás e darás à luz um filho,
 aguem porás o nome de Jesus.
@@ -470,6 +481,7 @@ pelos pescadores
 [p. 827]
 
 ### Antífona da entrada
+Is 61,10
 
 Exulto de alegria no Senhor
 e minha alma regozija-se em meu Deus;
@@ -543,6 +555,7 @@ Hosana nas alturas!
 [p. 829]
 
 ### Antífona da comunhão
+Cf. Pr 31,28.15
 
 Seus filhos se erguem, para proclamá-la Bem-aventurada.
 Ela se levanta antes da aurora
@@ -591,6 +604,7 @@ eclesial. Deixou na sua autobiografia e nos seus escritos de espiritualidade um 
 profunda experiência mística. São Paulo VI declarou-a doutora da Igreja em 27 de setembro de
 1970.
 ### Antífona da entrada
+Cf. Sl 41,2-3
 
 Assim como a corça suspira, pelas águas correntes,
 suspira igualmente minh' alma por vós, ó meu Deus!
@@ -613,6 +627,7 @@ como Santa Teresa soube agradar-vos,
 consagrando-se inteiramente a vós.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 88,2
 
 Ó Senhor, eu cantarei eternamente o vosso amor,
 de geração em geração eu cantarei vossa verdade.
@@ -673,6 +688,7 @@ sinfonia de unidade e concórdia. Sua memória é celebrada pelos sírios aos 17
 em que é recordada num breviário do fim do séc. IV. Seu nome está no Cânon Romano.
 
 ### Antífona da entrada
+Cf. Gl 2,19-20
 
 Com Cristo estou pregado na cruz;
 eu vivo, mas já não sou eu: é Cristo que vive em mim;
@@ -724,6 +740,7 @@ com os pobres. No livro dos Atos dos Apóstolos, traça o retrato ideal da Igrej
 ensinamento dos Apóstolos, na caridade fraterna, na fração do pão e na oração (At 2,42). Sua
 memória é celebrada em 18 de outubro tanto no Oriente como no Ocidente.
 ### Antífona da entrada
+Is 52,7
 
 Como são belos, andando sobre os montes,
 os pés de quem anuncia e prega a paz,
@@ -754,6 +771,7 @@ Prefácio dos Apóstolos II, p. 499.
 [p. 834]
 
 ### Antífona da comunhão
+Cf. Lc 10,1.9
 
 O Senhor enviou os discípulos para anunciar
 de cidade em cidade:
@@ -781,6 +799,7 @@ solicitação de Dom Pedro I, pelo Papa Leão XII, em 31 de maio de 1826. Dom Pe
 como patrono da cidade de Petrópolis.
 
 ### Antífona da entrada
+Cf. Gl 6,14
 
 Nós, porém, devemos gloriar-nos
 na cruz de nosso Senhor Jesus Cristo;
@@ -810,6 +829,7 @@ tocando com suas mãos puríssimas,
 ofereceu à vossa majestade.
 Por Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Sl 33,9
 
 Provai e vede quão suave é o Senhor!
 Feliz o homem que tem nele o seu refúgio!
@@ -1031,6 +1051,7 @@ Prefácio dos Apóstolos, p. 498-499.
 
 Antífona da comunhão Se alguém me ama, guardará a minha palavra, diz o Senhor;
 meu Pai o amará, e nós viremos
+Jo 14, 23
 e faremos nele a nossa morada.
 
 ### Depois da comunhão

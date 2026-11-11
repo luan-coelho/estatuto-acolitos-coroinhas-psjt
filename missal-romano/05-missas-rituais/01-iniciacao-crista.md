@@ -20,6 +20,7 @@ sob os números 1 a 4 da tabela dos dias litúrgicos Pode celebrar-se também a 
 feira da 4ª semana da Quaresma (p- 202)
 
 ### Antífona da entrada
+Cf. Sl 104,3-4
 
 ### Coleta
 
@@ -50,6 +51,7 @@ e perdoados os pecados dos que esperam em vós.
 Por Cristo, nosso Senhor.
 Prefácio do respectivo Tempo.
 ### Antífona da comunhão
+Ef 1,7
 
 Pelo sangue de Cristo, nós somos libertados.
 Nele, as nossas faltas são perdoadas,
@@ -75,8 +77,10 @@ Evangelho de Lázaro, como se propõe para o 3º, 4º e 5 º domingos da Quaresm
 
 No primeiro escrutínio
 ### Antífona da entrada
+Cf. Ez 36,23-26
 
 Ou:
+Cf. Is 55,1
 
 Quando por meio de vós mostrar minha santidade
 eu vos tomarei dentre as nações.
@@ -142,6 +146,7 @@ os padrinhos e madrinhas desses eleitos,
 para que, por palavra e exemplo,
 os conduzam à vida nova em Cristo, nosso Senhor.
 ### Antífona da comunhão
+Cf. Jo 4,14
 
 Daquele que beber da água que eu darei,
 diz o Senhor, brotará uma fonte que jorra para a vida eterna.
@@ -155,6 +160,7 @@ Por Cristo, nosso Senhor.
 
 No segundo escrutínio
 ### Antífona da entrada
+Cf. Sl 24,15-16
 
 Tenho os olhos sempre fitas no Senhor,
 pois ele tira os meus pés das armadilhas.
@@ -184,6 +190,7 @@ usa a Oração Eucarística I, reza-se o Aceitai, ó Pai próprio, corno no 1º 
 [p. 965]
 
 ### Antífona da comunhão
+Cf. Jo 9,11-38
 
 O Senhor ungiu os meus olhos.
 Eu fui, lavei-me,
@@ -200,6 +207,7 @@ Por Cristo, nosso Senhor.
 
 No terceiro escrutínio
 ### Antífona da entrada
+Cf. Sl 17,5.7
 
 Ondas da morte me envolveram totalmente,
 e as torrentes da maldade me aterraram;
@@ -227,6 +235,7 @@ Nas Orações Eucarísticas, os padrinhos e madrinhas sejam mencionados como aci
 e, quando se usa a Oração Eucarística 1, reza-se o Aceitai, ó Pai, próprio, como no 1º escrutínio
 
 ### Antífona da comunhão
+Jo 11,26
 
 Todo aquele que vive e crê em mim
 jamais morrerá, diz o Senhor.
@@ -253,6 +262,7 @@ Nesta Missa, omite-se o Ato Penitencial, o Senhor, tende piedade e a profissão 
 entanto, o Glória.
 
 ### Antífona da entrada
+Cf. Ef 4,24
 
 Revesti-vos do homem novo,
 criado à imagem de Deus,
@@ -283,6 +293,7 @@ Batismo (p. 484); fora dele, o Prefácio dos Domingos do Tempo Comum I (p. 474).
 ® Para menção dos neobatizados, os textos encontram-se inseridos nas Orações Eucarísticas I,
 II, III e IV.
 ### Antífona da comunhão
+Cf. 1)0 3,1
 
 Vede que grande presente de amor o Pai nos deu:
 sermos chamados filhos de Deus, e nós o somos
@@ -296,6 +307,7 @@ até chegarmos, por uma ardente caridade,
 à estatura perfeita do Corpo de Cristo.
 Que vive e reina pelos séculos dos séculos.
 ### Antífona da entrada
+Cf. Tt3,5.7
 
 Deus nos salvou, mediante o banho da regeneração
 e renovação do Espírito Santo,
@@ -329,6 +341,7 @@ Para menção dos neobatizados, os textos encontram-se inseridos nas Orações E
 II, III e IV.
 
 ### Antífona da comunhão
+Cf. 1)0 3,2
 
 Desde já somos filhos de Deus,
 mas nem sequer se manifestou o que seremos!
@@ -347,6 +360,7 @@ administração da Confirmação, nos dias em que se permitem as Missas rituais.
 mas se omite a profissão de fé.
 
 ### Antífona da entrada
+Ez 36,25a.26
 
 Derramarei sobre vós uma água pura.
 Eu vos darei um coração novo
@@ -387,6 +401,7 @@ Por Cristo, nosso Senhor.
 Pode-se rezar o Prefácio do Sacramento da Crisma (p. 485) ou um Prefácio do Espírito Santo
 ® Para menção dos crismados, os textos encontram-se inseridos nas Orações Eucarísticas I, II, III e IV.
 ### Antífona da comunhão
+Cf. Hb 6,4
 
 Vós que um dia fostes iluminados,
 que saboreastes o dom do céu e tomastes parte no Espírito Santo,
@@ -446,6 +461,7 @@ lf.Amém.
 [p. 971]
 
 ### Antífona da entrada
+Cf. Rm 5,5; 8,11
 
 O amor de Deus foi derramado em nossos corações
 pelo seu Espírito que habita em nós (T.P. aleluia).
@@ -473,6 +489,7 @@ Pode-se rezar o Prefácio do Sacramento da Crisma (p. 485) ou um Prefácio do Es
 III e IV.
 
 ### Antífona da comunhão
+Cf. Sl 33,6.9
 
 Aproximai-vos do Senhor e sereis iluminados:
 provai e vede quão suave ele é (T.P. aleluia).

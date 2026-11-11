@@ -8,13 +8,13 @@
 Este prefácio não pode ser substituído por outro, porque introduz a Oração
 Eucarística cuja estrutura apresenta um resumo da História da Salvação.
 
-'f. O Senhor esteja convosco.
+℣. O Senhor esteja convosco.
 
 ℟. Ele está no meio de nós.
-'f. Corações ao alto.
+℣. Corações ao alto.
 
 ℟. O nosso coração está em Deus.
-'f. Demos graças ao Senhor, nosso Deus.
+℣. Demos graças ao Senhor, nosso Deus.
 
 ℟. É nosso dever e nossa salvação.
 

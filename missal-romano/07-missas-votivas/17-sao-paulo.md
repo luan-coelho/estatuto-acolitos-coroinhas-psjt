@@ -3,6 +3,7 @@
 [p. 1161]
 
 ### Antífona da comunhão
+Cf. Mt 16,16.18
 
 Simão Pedro disse a Jesus:
 Tu és o Cristo, o Filho do Deus vivo.
@@ -24,6 +25,7 @@ Por Cristo, nosso Senhor.
 Esta Missa celebra-se com vestes sagradas de cor vermelha.
 
 ### Antífona da entrada
+2Tm 1,12; 4,8
 
 Sei em quem coloquei a minha fé.
 E tenho a certeza de que ele é capaz

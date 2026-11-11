@@ -71,6 +71,8 @@ c)
 para o amor de Deus e a constância de Cristo,
 esteja convosco.
 
+2Ts 3,5
+
 d)
 ®O Deus da esperança,
 que nos cumula de toda alegria e paz em nossa fé,
@@ -87,10 +89,17 @@ para obedecer a Jesus Cristo
 e participar da bênção da aspersão do seu sangue,
 graça e paz vos sejam concedidas abundantemente.
 
+Rm 15,13
+
+Ef 6,23
+1Pd 1,1-2
+
 g)
 @ A graça e a paz
 daquele que é, que era e que vem,
 estejam convosco.
+
+Ap 1,8
 
 O povo responde:
 
