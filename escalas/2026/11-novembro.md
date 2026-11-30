@@ -16,7 +16,7 @@ Recados usados para montar a [escala de novembro](11-novembro.html). As regras g
 | Pedro Henrique e Luiz Gustavo | Não podem em 01/11 | Sem escala em 01/11 |
 | Pedro Oliveira | Se possível, 15 e 22 à noite; a mãe confirmou também 07/11 | Escalado em 07, 15 e 22 |
 | Pietro | Fora no fim de semana de 07 e 08 e em 15; Enem | Sem escala em 07, 08 e 15 |
-| Sara | 31/10, 03, 05, 08, 15, 17, 19, 22 e 29; confirmou também 01/11 à noite | "De manhã" foi aplicado a todos os domingos da lista. 26/11 ainda a confirmar |
+| Sara | 31/10, 03, 05, 08, 15, 17, 19, 22 e 29; confirmou também 01/11 à noite | "De manhã" foi aplicado a todos os domingos da lista. Em 26/11, Yasmim serviu no lugar dela |
 | Sofia | A mãe confirmou o sábado 07/11 | Escalada em 07/11 às 17:00 |
 | Vitória | Não pode em 01/11 | Sem escala em 01/11 |
 | Yan | Viagem em 01 e 02/11 | Sem escala em 01 e 02/11 |
@@ -25,7 +25,7 @@ Recados usados para montar a [escala de novembro](11-novembro.html). As regras g
 
 - A escala deste arquivo é a versão final, revisada pela Coordenação. Ela mantém a missa das 7:30 de 01/11, que já aconteceu, só para registro. O PDF enviado aos servidores começa às 18:30 de 01/11.
 - A Coordenação conferiu e aceitou os dias seguidos, as funções repetidas e o número de missas de cada um.
-- Sara em 26/11 ainda precisa de confirmação.
+- Em 26/11, Yasmim serviu no Microfone no lugar de Sara, conforme o PDF final enviado aos servidores.
 
 ## Missas especiais do mês
 
