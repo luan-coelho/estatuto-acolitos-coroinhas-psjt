@@ -1,22 +1,34 @@
 # Escalas de serviço
 
-Cada escala mensal fica em `escalas/<ano>/<mês com dois dígitos>-<nome do mês>.html`, por exemplo [`2026/11-novembro.html`](2026/11-novembro.html). Os recados de disponibilidade de cada mês ficam ao lado, em um arquivo `.md` com o mesmo nome.
+Cada escala mensal fica em `escalas/<ano>/<mês com dois dígitos>-<nome do mês>.html`, por exemplo [`2026/11-novembro.html`](2026/11-novembro.html). Cada mês também tem, ao lado, um arquivo `.md` com o mesmo nome, por exemplo [`2026/12-dezembro.md`](2026/12-dezembro.md). Ele reúne o que vale só naquele mês:
 
-Este arquivo reúne as preferências da Coordenação para montar as escalas.
+- as missas do mês, com a celebração litúrgica e o número de servidores;
+- os pontos de atenção, como a virada do mês e as missas especiais;
+- as pendências a confirmar com a Pastoral Litúrgica e com as famílias;
+- os recados de disponibilidade e como cada um foi aplicado.
+
+Este arquivo reúne as regras gerais da Coordenação, que valem para todos os meses. Quando o arquivo do mês diz algo diferente, vale o arquivo do mês.
 
 ## Missas
 
 - Terças e quintas, às 19:30.
 - Domingos, às 7:30 e às 18:30.
-- Primeira sexta-feira do mês (Sagrado Coração de Jesus) e primeiro sábado do mês (Imaculado Coração de Maria).
+- Primeira sexta-feira do mês (Sagrado Coração de Jesus) e primeiro sábado do mês (Imaculado Coração de Maria). Confira o horário do sábado a cada mês: em novembro/2026, foi às 17:00.
 - A missa de domingo à noite é sempre às 18:30, mesmo quando a escala da Pastoral Litúrgica indicar outro horário.
-- A escala da Pastoral Litúrgica do mês indica as missas extras, como Finados.
+- A escala da Pastoral Litúrgica do mês indica as missas extras, como Finados, Imaculada Conceição e Natal. Quando uma solenidade cai em dia de missa comum, confira se a missa das 19:30 continua ou se muda de horário.
 
 ## Regras de montagem
 
 1. Luan é o coordenador e não entra na lista. Ele só aparece quando ele mesmo indicar, por exemplo como cerimoniário.
-2. Missas de semana levam 2 servidores e, quando possível, 3. Missas especiais, como Finados, podem levar mais.
-3. Missas solenes (domingos e solenidades, como Todos os Santos) seguem a procissão de entrada e a liturgia eucarística:
+2. Missas de semana levam 2 servidores e, quando possível, 3. Missas especiais, como Finados, podem levar mais:
+
+   | Servidores | Funções |
+   |---|---|
+   | 2 | Missal, Microfone/Credência |
+   | 3 | Missal, Microfone, Credência |
+   | 4 | Missal, Microfone, Turíbulo, Naveta |
+
+3. Missas solenes (domingos e solenidades, como Todos os Santos, Imaculada Conceição e Natal) seguem a procissão de entrada e a liturgia eucarística:
    - Cruz, levada por coroinha ou acólito;
    - Turíbulo, de preferência com acólito;
    - Naveta;
@@ -30,13 +42,13 @@ Este arquivo reúne as preferências da Coordenação para montar as escalas.
    | 7 | Missal, Microfone, Turíbulo, Naveta, Credência/Cruz, Tochas (par) |
 
 5. Com 5 servidores ou mais, não se usa `<Ministro>` na cruz. Abaixo disso, a cruz fica com `<Ministro>`.
-6. Turíbulo somente com quem já recebeu treinamento. Em novembro/2026, Maria Paula e Pedro Henrique, coroinhas, também tinham treinamento.
+6. Turíbulo somente com quem já recebeu treinamento. Entre os coroinhas, Maria Paula e Pedro Henrique já têm treinamento. Atualize esta regra quando outro coroinha for treinado.
 7. Consulte a escala da Pastoral Litúrgica e, quando possível, escale os filhos nas mesmas datas das mães. Não é obrigatório.
 8. Respeite as disponibilidades informadas. Quem não informou pode ser distribuído livremente. Uma confirmação da própria pessoa ou da família vale mais que o recado geral.
 9. Distribua de forma equilibrada, para dar oportunidade a todos: em geral, 3 ou 4 missas por pessoa no mês. Disponibilidade não é obrigação: quem pode todas as quintas ou todos os domingos de manhã não precisa ser escalado em todos.
-10. Evite dias de missa seguidos, como terça e quinta, domingo e terça ou quinta e domingo. Vale a exceção quando a própria pessoa ou a família pede as datas.
-11. Faça rodízio de funções. A mesma pessoa não repete a função em dois serviços seguidos e, sempre que possível, não a repete no mês. Em funções combinadas, como Missal/Tocha, vale a função do altar.
-12. Quem só serve em dias de semana alterna as semanas quando possível. Se só houver dias de semana disponíveis, pode servir em semanas seguidas, como Lucas.
+10. Evite dias de missa seguidos, como terça e quinta, domingo e terça ou quinta e domingo. Vale a exceção quando a própria pessoa ou a família pede as datas. A regra vale também na virada do mês: quem serviu no último dia de missa do mês anterior evita o primeiro dia do mês seguinte.
+11. Faça rodízio de funções. A mesma pessoa não repete a função em dois serviços seguidos e, sempre que possível, não a repete no mês. Em funções combinadas, como Missal/Tocha, vale a função do altar. Na virada do mês, confira a última função de cada um no mês anterior.
+12. Quem só serve em dias de semana alterna as semanas quando possível. Se só houver dias de semana disponíveis, pode servir em semanas seguidas.
 13. A Coordenação revisa a escala e decide as exceções. O que ela confirmar prevalece sobre estas regras.
 
 ## Formato
@@ -48,6 +60,7 @@ Este arquivo reúne as preferências da Coordenação para montar as escalas.
 - Cada nome leva o selo **A** (acólito) ou **C** (coroinha).
 - Depois da tabela vêm as nove Orientações do docx, com o título e os rótulos em vermelho.
 - Durante a revisão, a escala tem um quadro de pendências e uma tabela de conferência por pessoa. A versão final e o PDF saem sem esses dois.
+- Se a escala sair depois do início do mês, as missas que já aconteceram ficam no HTML só como registro. O PDF enviado aos servidores começa na próxima missa.
 - O PDF é impresso a partir do HTML em A4, em fluxo contínuo e sem espaço em branco entre os dias. Uma missa pode continuar na página seguinte, mas o cabeçalho do dia e a linha do horário nunca ficam sozinhos no fim da página. O PDF não é guardado no repositório.
 
 ## Membros
