@@ -15,6 +15,7 @@ Este arquivo reúne as regras gerais da Coordenação, que valem para todos os m
 - Domingos, às 7:30 e às 18:30.
 - Primeira sexta-feira do mês (Sagrado Coração de Jesus) e primeiro sábado do mês (Imaculado Coração de Maria). Confira o horário do sábado a cada mês: em novembro/2026, foi às 17:00.
 - A missa de domingo à noite é sempre às 18:30, mesmo quando a escala da Pastoral Litúrgica indicar outro horário.
+- Quando o horário de uma missa ainda não é conhecido, a escala usa 19:30, sem "a confirmar", "manhã" ou "noite".
 - A escala da Pastoral Litúrgica do mês indica as missas extras, como Finados, Imaculada Conceição e Natal. Quando uma solenidade cai em dia de missa comum, confira se a missa das 19:30 continua ou se muda de horário.
 
 ## Regras de montagem
@@ -40,14 +41,15 @@ Este arquivo reúne as regras gerais da Coordenação, que valem para todos os m
    | 5 | Missal/Tocha, Microfone/Cruz, Turíbulo, Naveta, Credência/Tocha |
    | 6 | Missal/Tocha, Microfone, Turíbulo, Naveta, Credência/Tocha, Cruz |
    | 7 | Missal, Microfone, Turíbulo, Naveta, Credência/Cruz, Tochas (par) |
+   | 8 | Missal, Microfone, Turíbulo, Naveta, Credência, Cruz, Tochas (par) |
 
-5. Com 5 servidores ou mais, não se usa `<Ministro>` na cruz. Abaixo disso, a cruz fica com `<Ministro>`.
+5. Com 5 servidores ou mais, não se usa `<Ministro>` na cruz. Abaixo disso, a cruz fica com `<Ministro>`. Nesse caso a escala traz a linha `<Ministro>` com a função Cruz, e os servidores mantêm tochas e credência: com 4, Missal/Tocha, Microfone/Credência/Tocha, Turíbulo e Naveta.
 6. Turíbulo somente com quem já recebeu treinamento. Entre os coroinhas, Maria Paula e Pedro Henrique já têm treinamento. Atualize esta regra quando outro coroinha for treinado.
 7. Consulte a escala da Pastoral Litúrgica e, quando possível, escale os filhos nas mesmas datas das mães. Não é obrigatório.
 8. Respeite as disponibilidades informadas. Quem não informou pode ser distribuído livremente. Uma confirmação da própria pessoa ou da família vale mais que o recado geral.
 9. Distribua de forma equilibrada, para dar oportunidade a todos: em geral, 3 ou 4 missas por pessoa no mês. Disponibilidade não é obrigação: quem pode todas as quintas ou todos os domingos de manhã não precisa ser escalado em todos.
 10. Evite dias de missa seguidos, como terça e quinta, domingo e terça ou quinta e domingo. Vale a exceção quando a própria pessoa ou a família pede as datas. A regra vale também na virada do mês: quem serviu no último dia de missa do mês anterior evita o primeiro dia do mês seguinte.
-11. Faça rodízio de funções. A mesma pessoa não repete a função em dois serviços seguidos e, sempre que possível, não a repete no mês. Em funções combinadas, como Missal/Tocha, vale a função do altar. Na virada do mês, confira a última função de cada um no mês anterior.
+11. Faça rodízio de funções. A mesma pessoa não repete a função em dois serviços seguidos e, sempre que possível, não a repete no mês. Em funções combinadas, como Missal/Tocha, vale a função do altar. Na virada do mês, confira a última função de cada um no mês anterior. Confira também todas as funções do mês anterior, pela escala final em PDF: cada um deve passar, sempre que possível, por funções que não fez nele.
 12. Quem só serve em dias de semana alterna as semanas quando possível. Se só houver dias de semana disponíveis, pode servir em semanas seguidas.
 13. A Coordenação revisa a escala e decide as exceções. O que ela confirmar prevalece sobre estas regras.
 
@@ -56,7 +58,7 @@ Este arquivo reúne as regras gerais da Coordenação, que valem para todos os m
 - O modelo segue o docx das escalas anteriores. O título fica em verde: "PASTORAL DOS ACÓLITOS E COROINHAS - PSJT" e "ESCALA DO MÊS DE …/ano".
 - O vitral de São Judas Tadeu aparece no alto de todas as páginas, e a logo da paróquia fica acima do título. As duas imagens estão em [`assets/`](assets/).
 - Cada dia tem um cabeçalho em vermelho com a data e a celebração litúrgica, por exemplo "08/11/2026 - XXXII Domingo do Tempo Comum".
-- Colunas: horário, Coroinha e Função. A coluna Função fica centralizada.
+- Colunas: horário, Coroinha e Função. Os títulos "Coroinha" e "Função" ficam em negrito, e a coluna Função fica centralizada.
 - Cada nome leva o selo **A** (acólito) ou **C** (coroinha).
 - Depois da tabela vêm as nove Orientações do docx, com o título e os rótulos em vermelho.
 - Durante a revisão, a escala tem um quadro de pendências e uma tabela de conferência por pessoa. A versão final e o PDF saem sem esses dois.
