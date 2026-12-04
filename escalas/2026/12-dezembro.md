@@ -8,7 +8,7 @@ As missas de domingo e as solenidades seguem as funções das missas solenes (re
 
 | Data | Dia | Celebração | Horário | Servidores |
 |---|---|---|---|---|
-| 05/12 | Sábado | 1º sábado do mês, Imaculado Coração de Maria | 17:00 | 2 |
+| 05/12 | Sábado | 1º sábado do mês, Imaculado Coração de Maria | 17:00 | 3 |
 | 06/12 | Domingo | II Domingo do Advento | 7:30 e 18:30 | 6 e 5 |
 | 08/12 | Terça | Solenidade da Imaculada Conceição de Nossa Senhora | 12:00 (missa) e 19:30 (celebração com o diácono, sem turíbulo) | Luan, Douglas e Ana Júlia às 12:00; 3 às 19:30 |
 | 10/12 | Quinta | II semana do Advento | 19:30 | 2 |
@@ -59,7 +59,7 @@ A escala já tinha sido enviada aos servidores quando chegaram estes pedidos. En
 | Pedido | Como foi aplicado |
 |---|---|
 | Tirar Eliza de 13/12 | Saiu de 13/12 às 7:30. Ana Júlia entrou na vaga |
-| José Antônio em 20/12 e no sábado 05/12, 17:00 | 05/12 em Microfone/Credência, com Ana Júlia; 20/12 às 18:30, na Cruz |
+| José Antônio em 20/12 e no sábado 05/12, 17:00 | 05/12 na Credência, com Ana Júlia e Sara; 20/12 às 18:30, na Cruz |
 | Aline em 24 e 31/12 | 24/12 nas Tochas; 31/12 em Missal/Tocha |
 | Yasmim em 13/12 na Cruz, em 24 e em 27/12 | 13/12 às 18:30 na Cruz; 24/12 nas Tochas; 27/12 às 18:30 no Turíbulo |
 | Ana Júlia onde faltar coroinha | 05/12 no Missal; 13/12 às 7:30 em Microfone/Cruz; 27/12 às 18:30 na Naveta |
@@ -67,11 +67,11 @@ A escala já tinha sido enviada aos servidores quando chegaram estes pedidos. En
 - **Cruz.** Onde entrou alguém na Cruz (13/12 18:30 e 20/12 18:30), saiu a linha do Ministro.
 - **31/12 com 4.** Lucas no Turíbulo com Magno na Naveta, e o Ministro na Cruz. Aline ficou em Missal/Tocha e Maria Paula em Microfone/Credência/Tocha. Os três coroinhas ficam com função que ainda não tinham feito em dezembro.
 - **24/12 com 8.** Cada missa tem só duas tochas. Aline e Yasmim ficam nas Tochas; Pedro Oliveira fica só no Missal e Maria Paula só na Credência.
-- **03/12 cancelada.** A missa de 03/12 saiu da escala. Sara, que só podia nesse dia, ficou sem missa em dezembro. Lucas ficou com 15 e 31/12.
+- **03/12 cancelada.** A missa de 03/12 saiu da escala. Sara, que só podia nesse dia, entrou em 05/12 no Microfone, a pedido da Coordenação. Lucas ficou com 15 e 31/12.
 - **15/12 invertido.** Sem o Missal de 03/12, Lucas repetiria Microfone/Credência, a última função dele em novembro (19/11). A Coordenação inverteu: Lucas no Missal e Vitória em Microfone/Credência. Vitória fica com o Microfone em 08 e 15/12. É a única troca de função de quem já tinha a escala.
 - **José Antônio em 20/12.** Ficou às 18:30 porque às 7:30 as cinco funções já estavam ocupadas. Miguel não serve nesse dia.
 - **Ana Júlia.** Não entrou em 20/12 às 18:30 nem em 31/12.
-- **Troca em cadeia.** Para José Antônio não repetir o Missal de 22/11: em 05/12 ele fica em Microfone/Credência e Ana Júlia no Missal; em 08/12 Ana Júlia vai para a Naveta; em 13/12 Allana vai para a Naveta e Ana Júlia para Microfone/Cruz. A única repetição que sobra é a de Vitória no Microfone, em 08 e 15/12.
+- **Troca em cadeia.** Para José Antônio não repetir o Missal de 22/11: em 05/12 ele fica na Credência e Ana Júlia no Missal; em 08/12 Ana Júlia vai para a Naveta; em 13/12 Allana vai para a Naveta e Ana Júlia para Microfone/Cruz. A única repetição que sobra é a de Vitória no Microfone, em 08 e 15/12.
 - **Dias seguidos a pedido (regra 10).** José Antônio em 05 e 06/12; Yasmim em 24, 25 e 27/12.
 - **Turíbulo.** Yasmim vai duas vezes (06/12 e 27/12), para a missa de 27/12 à noite não ficar sem.
 - **Quantidade.** Yasmim ficou com 7 missas; José Antônio com 6; Aline, Ana Júlia, Luiz Gustavo, Magno, Maria Paula e Pedro Henrique com 5.
@@ -122,7 +122,7 @@ Conforme o PDF final de novembro, mais a missa das 7:30 de 01/11, que ficou só 
 
 - [ ] Escala da Pastoral Litúrgica de dezembro, para escalar os filhos com as mães (regra 7).
 - [x] 08/12 às 12:00: Luan no Missal, Douglas no Turíbulo e Ana Júlia na Naveta, conforme a Coordenação.
-- [ ] 05/12 às 17:00: só 2 servidores. Confirmar se a missa do 1º sábado precisa de mais gente.
+- [ ] 05/12 às 17:00: 3 servidores. Confirmar se a missa do 1º sábado precisa de mais gente.
 - [ ] José Antônio em 20/12: escalado às 18:30, na Cruz. Confirmar o horário com ele.
 - [ ] 08/12 às 19:30: confirmar se a celebração leva os 3 servidores escalados.
 - [ ] Horários de 24/12, 31/12 e 01/01. Ficaram em 19:30.
@@ -157,7 +157,7 @@ Recados usados para montar a escala. Uma confirmação da própria pessoa ou da 
 | Pedro Miguel | Coordenação: só em 24/12 | Escalado em 24/12 |
 | Pedro Oliveira | "Dias 08, 13 manhã, 20 noite, 24". Depois, a mãe: "Não colocar o Pedro no dia 08, por favor. Nós não poderemos ir meio dia. Vou em outra paróquia à noite." | Escalado em 13 de manhã, 20 à noite e 24. Fora de 08/12 |
 | Pietro | 06 ou 13/12 só de manhã; provável viagem de 22/12 a 02/01; se for no fim de ano, de preferência na virada | Escalado em 06/12 às 7:30, 10 e 17. Serviu em 29/11, então não entra em 03/12. Fora de 22/12 em diante. Sem turíbulo |
-| Sara | Fora de Palmas de 06/12 a 09/01; em dezembro pode no dia 03/12 | Sem missa em dezembro: a de 03/12 foi cancelada |
+| Sara | Fora de Palmas de 06/12 a 09/01; em dezembro pode no dia 03/12 | A de 03/12 foi cancelada. Escalada em 05/12 às 17:00, a pedido da Coordenação |
 | Sofia | "Missas de domingo, de manhã, durante a semana, mesmo esquema" | Escalada na terça 08 às 19:30, com Vitória, e nos domingos 13, 20 e 27, de manhã |
 | Vitória | "Pode ser escalada até dia 18/12. Missas de terças e domingos" | Escalada nas terças 08, às 19:30, e 15 |
 | Yan | "Todos os domingos pela manhã" | Escalado em 06, 20 e 27, às 7:30 |
